@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="th" data-theme="light" data-accent="sky">
+<html lang="th" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,13 +13,13 @@
       /* Liquid Glass — Light Default Palette */
       --bg-base: #eef3fa;
       --bg-base-rgb: 238, 243, 250;
-      --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.76) 0%, rgba(255, 255, 255, 0.44) 100%);
-      --glass-bg-strong: linear-gradient(155deg, rgba(255, 255, 255, 0.88) 0%, rgba(244, 248, 255, 0.72) 100%);
-      --glass-card: linear-gradient(160deg, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0.48) 100%);
-      --glass-pill: rgba(255, 255, 255, 0.58);
-      --glass-pill-hover: rgba(255, 255, 255, 0.88);
-      --glass-input: rgba(255, 255, 255, 0.65);
-      --glass-border: rgba(255, 255, 255, 0.86);
+      --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0.46) 100%);
+      --glass-bg-strong: linear-gradient(155deg, rgba(255, 255, 255, 0.9) 0%, rgba(244, 248, 255, 0.76) 100%);
+      --glass-card: linear-gradient(160deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.5) 100%);
+      --glass-pill: rgba(255, 255, 255, 0.62);
+      --glass-pill-hover: rgba(255, 255, 255, 0.9);
+      --glass-input: rgba(255, 255, 255, 0.66);
+      --glass-border: rgba(255, 255, 255, 0.88);
       --glass-border-soft: rgba(15, 23, 42, 0.08);
       --glass-specular: inset 0 1.5px 1px rgba(255, 255, 255, 0.96), inset 0 -1px 0 rgba(15, 23, 42, 0.05);
       --glass-shadow: 0 16px 42px rgba(31, 51, 92, 0.1), 0 4px 12px rgba(31, 51, 92, 0.05);
@@ -27,7 +27,7 @@
 
       --text-primary: #0f172a;
       --text-secondary: rgba(15, 23, 42, 0.68);
-      --text-muted: rgba(15, 23, 42, 0.45);
+      --text-muted: rgba(15, 23, 42, 0.44);
 
       --accent: #0284c7;
       --accent-2: #4f46e5;
@@ -38,32 +38,32 @@
       --danger: #f43f5e;
       --warn: #f59e0b;
 
-      --blur-xl: blur(42px) saturate(210%);
-      --blur-lg: blur(32px) saturate(195%);
-      --blur-md: blur(20px) saturate(180%);
+      --blur-xl: blur(40px) saturate(200%);
+      --blur-lg: blur(30px) saturate(190%);
+      --blur-md: blur(18px) saturate(175%);
       --radius-sm: 14px;
       --radius-md: 20px;
       --radius-lg: 26px;
       --radius-pill: 999px;
       --gallery-cols: 4;
       --layout-max: 1800px;
-      --layout-gutter: clamp(12px, 2vw, 28px);
+      --layout-gutter: clamp(14px, 2.2vw, 30px);
 
       --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Prompt', 'Noto Sans Thai', sans-serif;
       --font-body: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Noto Sans Thai', 'Prompt', sans-serif;
       --spring: cubic-bezier(0.22, 1, 0.36, 1);
 
-      --orb-1: rgba(56, 189, 248, 0.42);
-      --orb-2: rgba(167, 139, 250, 0.34);
-      --orb-3: rgba(251, 146, 60, 0.22);
-      --orb-4: rgba(52, 211, 153, 0.26);
+      --orb-1: rgba(56, 189, 248, 0.38);
+      --orb-2: rgba(167, 139, 250, 0.32);
+      --orb-3: rgba(251, 146, 60, 0.2);
+      --orb-4: rgba(52, 211, 153, 0.24);
     }
 
     [data-theme="dark"] {
       --bg-base: #060911;
       --bg-base-rgb: 6, 9, 17;
       --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.115) 0%, rgba(255, 255, 255, 0.038) 100%);
-      --glass-bg-strong: linear-gradient(155deg, rgba(24, 31, 48, 0.82) 0%, rgba(12, 16, 28, 0.72) 100%);
+      --glass-bg-strong: linear-gradient(155deg, rgba(22, 29, 46, 0.86) 0%, rgba(11, 15, 27, 0.78) 100%);
       --glass-card: linear-gradient(160deg, rgba(255, 255, 255, 0.095) 0%, rgba(255, 255, 255, 0.03) 100%);
       --glass-pill: rgba(255, 255, 255, 0.095);
       --glass-pill-hover: rgba(255, 255, 255, 0.18);
@@ -76,12 +76,12 @@
 
       --text-primary: #f6f8fc;
       --text-secondary: rgba(235, 240, 252, 0.74);
-      --text-muted: rgba(210, 220, 240, 0.48);
+      --text-muted: rgba(210, 220, 240, 0.46);
 
-      --orb-1: rgba(56, 189, 248, 0.32);
-      --orb-2: rgba(129, 140, 248, 0.3);
-      --orb-3: rgba(244, 114, 182, 0.2);
-      --orb-4: rgba(45, 212, 191, 0.18);
+      --orb-1: rgba(56, 189, 248, 0.3);
+      --orb-2: rgba(129, 140, 248, 0.28);
+      --orb-3: rgba(244, 114, 182, 0.18);
+      --orb-4: rgba(45, 212, 191, 0.16);
     }
 
     * {
@@ -98,7 +98,7 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
-      transition: background 0.42s var(--spring), color 0.3s ease;
+      transition: background 0.35s var(--spring), color 0.25s ease;
     }
 
     body {
@@ -133,9 +133,9 @@
       position: absolute;
       border-radius: 50%;
       filter: blur(95px);
-      opacity: 0.9;
+      opacity: 0.88;
       will-change: transform;
-      animation: drift 22s ease-in-out infinite alternate;
+      animation: drift 24s ease-in-out infinite alternate;
     }
 
     .orb-1 {
@@ -147,43 +147,60 @@
       width: 52vw; height: 52vw; max-width: 680px; max-height: 680px;
       top: 10%; right: -14%;
       background: radial-gradient(circle, var(--orb-2) 0%, transparent 70%);
-      animation-delay: -7s; animation-duration: 27s;
+      animation-delay: -7s; animation-duration: 28s;
     }
     .orb-3 {
       width: 48vw; height: 48vw; max-width: 620px; max-height: 620px;
       bottom: -20%; left: 22%;
       background: radial-gradient(circle, var(--orb-3) 0%, transparent 70%);
-      animation-delay: -13s; animation-duration: 24s;
+      animation-delay: -13s; animation-duration: 25s;
     }
     .orb-4 {
       width: 36vw; height: 36vw; max-width: 480px; max-height: 480px;
       bottom: 16%; right: 16%;
       background: radial-gradient(circle, var(--orb-4) 0%, transparent 70%);
-      animation-delay: -4s; animation-duration: 20s;
+      animation-delay: -4s; animation-duration: 21s;
     }
 
     @keyframes drift {
       0% { transform: translate3d(0, 0, 0) scale(1); }
-      50% { transform: translate3d(3%, -3.5%, 0) scale(1.06); }
+      50% { transform: translate3d(3%, -3.5%, 0) scale(1.05); }
       100% { transform: translate3d(-3%, 4%, 0) scale(0.96); }
     }
 
     /* =====================================================================
-     * FULL-BLEED AMBIENT HEADER BACKDROP (Progressive Blur + Smooth Fade)
+     * CRISP FULL-BLEED HEADER BACKDROP (No Blur — Bottom-Edge Fade 100%→0%)
+     * Dynamically spans down to the Toolbar (All/Fav & Masonry/Grid)
      * ===================================================================== */
     .page-hero-backdrop {
       position: absolute;
       top: 0;
       left: 0;
       right: 0;
-      height: clamp(390px, 54vh, 560px);
+      height: var(--hero-backdrop-height, clamp(620px, 78vh, 920px));
       z-index: 0;
       overflow: hidden;
       pointer-events: none;
       opacity: 0;
-      transition: opacity 0.45s var(--spring);
-      -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 44%, rgba(0, 0, 0, 0.72) 68%, rgba(0, 0, 0, 0.24) 86%, transparent 100%);
-      mask-image: linear-gradient(to bottom, #000 0%, #000 44%, rgba(0, 0, 0, 0.72) 68%, rgba(0, 0, 0, 0.24) 86%, transparent 100%);
+      transition: opacity 0.35s var(--spring);
+      -webkit-mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 81%,
+        rgba(0, 0, 0, 0.85) 86%,
+        rgba(0, 0, 0, 0.48) 92%,
+        rgba(0, 0, 0, 0.14) 97%,
+        transparent 100%
+      );
+      mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 81%,
+        rgba(0, 0, 0, 0.85) 86%,
+        rgba(0, 0, 0, 0.48) 92%,
+        rgba(0, 0, 0, 0.14) 97%,
+        transparent 100%
+      );
     }
 
     .page-hero-backdrop.active {
@@ -207,41 +224,10 @@
       will-change: transform;
     }
 
-    /* Top crisp layer that softens down around mid-way */
-    .hero-bg-layer.sharp {
-      -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 32%, rgba(0, 0, 0, 0.35) 62%, transparent 86%);
-      mask-image: linear-gradient(to bottom, #000 0%, #000 32%, rgba(0, 0, 0, 0.35) 62%, transparent 86%);
-    }
-
-    /* Progressive dreamy blur layer blending down toward the album title */
-    .hero-bg-layer.blurred {
-      inset: -24px;
-      -webkit-mask-image: linear-gradient(to bottom, transparent 16%, rgba(0, 0, 0, 0.85) 52%, rgba(0, 0, 0, 0.65) 78%, transparent 100%);
-      mask-image: linear-gradient(to bottom, transparent 16%, rgba(0, 0, 0, 0.85) 52%, rgba(0, 0, 0, 0.65) 78%, transparent 100%);
-    }
-
-    .hero-bg-layer.blurred img {
-      filter: blur(22px) saturate(130%);
-    }
-
-    /* Smooth atmospheric veil blending into page background */
-    .hero-bg-veil {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        180deg,
-        rgba(var(--bg-base-rgb), 0.06) 0%,
-        rgba(var(--bg-base-rgb), 0.16) 42%,
-        rgba(var(--bg-base-rgb), 0.62) 72%,
-        rgba(var(--bg-base-rgb), 0.94) 90%,
-        rgba(var(--bg-base-rgb), 1) 100%
-      );
-    }
-
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.32); border-radius: 99px; }
-    ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.54); }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.28); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.5); }
 
     .glass-surface {
       background: var(--glass-bg);
@@ -251,53 +237,80 @@
       box-shadow: var(--glass-specular), var(--glass-shadow);
     }
 
-    /* Live Share Preview Floating Banner */
-    .preview-banner {
+    /* =====================================================================
+     * FLOATING TOP ISLAND
+     * - Always visible in Edit Mode
+     * - Auto-hides upward in Viewer & Preview Modes (reveals on top hover)
+     * ===================================================================== */
+    .topbar-hover-zone {
       position: fixed;
-      bottom: 20px;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 26px;
+      z-index: 54;
+      background: transparent;
+      display: none;
+    }
+
+    .topbar-peek-pill {
+      position: fixed;
+      top: 7px;
       left: 50%;
-      transform: translateX(-50%);
-      z-index: 95;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 9px 12px 9px 18px;
+      transform: translate3d(-50%, 0, 0);
+      z-index: 55;
+      width: 54px;
+      height: 5px;
       border-radius: var(--radius-pill);
-      background: rgba(15, 23, 42, 0.88);
-      backdrop-filter: var(--blur-xl);
-      -webkit-backdrop-filter: var(--blur-xl);
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      box-shadow: inset 0 1px 0.5px rgba(255, 255, 255, 0.3), 0 20px 48px rgba(0, 0, 0, 0.45);
-      color: #f8fafc;
-      font-size: 0.84rem;
-      font-weight: 500;
-      white-space: nowrap;
-      animation: slideUpCenter 0.28s var(--spring);
+      background: rgba(148, 163, 184, 0.55);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+      cursor: pointer;
+      display: none;
+      transition: opacity 0.24s ease, transform 0.26s var(--spring), background 0.2s ease, width 0.24s var(--spring);
     }
 
-    .preview-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--success);
-      box-shadow: 0 0 10px var(--success);
-      flex-shrink: 0;
+    .topbar-peek-pill:hover {
+      width: 72px;
+      background: var(--accent);
     }
 
-    @keyframes slideUpCenter {
-      from { opacity: 0; transform: translate(-50%, 16px) scale(0.95); }
-      to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+    body.topbar-autohide .topbar-hover-zone,
+    body.topbar-autohide .topbar-peek-pill {
+      display: block;
     }
 
-    /* Fluid Balanced Navigation Bar */
+    body.topbar-autohide.topbar-open .topbar-peek-pill {
+      opacity: 0;
+      pointer-events: none;
+      transform: translate3d(-50%, -10px, 0);
+    }
+
     .topbar-wrap {
-      position: sticky;
+      position: fixed;
       top: 12px;
-      z-index: 50;
-      width: 100%;
-      max-width: var(--layout-max);
-      margin: 12px auto 0;
-      padding: 0 var(--layout-gutter);
+      left: 50%;
+      z-index: 60;
+      width: calc(100% - var(--layout-gutter) * 2);
+      max-width: calc(var(--layout-max) - var(--layout-gutter) * 2);
+      transform: translate3d(-50%, 0, 0);
+      opacity: 1;
+      pointer-events: auto;
+      will-change: transform, opacity;
+      transition: transform 0.34s var(--spring), opacity 0.22s ease;
+    }
+
+    body.topbar-autohide .topbar-wrap {
+      transform: translate3d(-50%, calc(-100% - 30px), 0);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    body.topbar-autohide.topbar-open .topbar-wrap {
+      transform: translate3d(-50%, 0, 0);
+      opacity: 1;
+      pointer-events: auto;
     }
 
     .topbar {
@@ -312,18 +325,18 @@
       backdrop-filter: var(--blur-xl);
       -webkit-backdrop-filter: var(--blur-xl);
       border: 1px solid var(--glass-border);
-      box-shadow: var(--glass-specular), var(--glass-shadow);
+      box-shadow: var(--glass-specular), 0 20px 50px rgba(15, 23, 42, 0.16);
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
     }
 
     .brand-title {
       font-family: var(--font-display);
-      font-size: 1.18rem;
+      font-size: 1.15rem;
       font-weight: 700;
       letter-spacing: -0.025em;
       line-height: 1;
@@ -337,7 +350,7 @@
     .mode-pill {
       font-size: 0.72rem;
       font-weight: 600;
-      padding: 5px 12px;
+      padding: 4px 11px;
       border-radius: var(--radius-pill);
       border: 1px solid var(--glass-border);
       background: var(--glass-pill);
@@ -351,8 +364,8 @@
 
     .mode-pill::before {
       content: '';
-      width: 7px;
-      height: 7px;
+      width: 6.5px;
+      height: 6.5px;
       border-radius: 50%;
       background: var(--accent);
       box-shadow: 0 0 8px var(--accent);
@@ -370,65 +383,42 @@
       flex-wrap: wrap;
     }
 
-    /* Sliding Theme Switch (Light / Dark) */
-    .theme-slider {
-      position: relative;
-      width: 72px;
-      height: 36px;
-      border-radius: var(--radius-pill);
-      padding: 3px;
-      background: var(--glass-pill);
-      border: 1px solid var(--glass-border);
-      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    /* Live Share Preview Floating Banner */
+    .preview-banner {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 95;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      cursor: pointer;
-      transition: background 0.3s ease;
+      gap: 12px;
+      padding: 8px 10px 8px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: var(--blur-xl);
+      -webkit-backdrop-filter: var(--blur-xl);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: inset 0 1px 0.5px rgba(255, 255, 255, 0.28), 0 18px 44px rgba(0, 0, 0, 0.42);
+      color: #f8fafc;
+      font-size: 0.82rem;
+      font-weight: 500;
+      white-space: nowrap;
+      animation: slideUpCenter 0.26s var(--spring);
+    }
+
+    .preview-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 10px var(--success);
       flex-shrink: 0;
     }
 
-    .theme-slider:hover { background: var(--glass-pill-hover); }
-
-    .theme-slider-icon {
-      width: 28px;
-      height: 28px;
-      display: grid;
-      place-items: center;
-      z-index: 2;
-      transition: color 0.3s ease, transform 0.3s var(--spring);
-      color: var(--text-muted);
-    }
-
-    .theme-slider-icon svg { width: 15px; height: 15px; }
-
-    .theme-slider-thumb {
-      position: absolute;
-      top: 3px;
-      left: 3px;
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: linear-gradient(145deg, #ffffff 0%, #e2e8f0 100%);
-      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.2), inset 0 1px 1px rgba(255, 255, 255, 1);
-      transition: transform 0.38s var(--spring), background 0.35s ease, box-shadow 0.35s ease;
-      z-index: 1;
-    }
-
-    [data-theme="light"] .theme-slider .icon-light {
-      color: #d97706;
-      transform: scale(1.06);
-    }
-
-    [data-theme="dark"] .theme-slider-thumb {
-      transform: translateX(36px);
-      background: linear-gradient(145deg, #334155 0%, #0f172a 100%);
-      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.34);
-    }
-
-    [data-theme="dark"] .theme-slider .icon-dark {
-      color: #7dd3fc;
-      transform: scale(1.06);
+    @keyframes slideUpCenter {
+      from { opacity: 0; transform: translate(-50%, 16px) scale(0.95); }
+      to { opacity: 1; transform: translate(-50%, 0) scale(1); }
     }
 
     /* Buttons */
@@ -440,9 +430,9 @@
       gap: 7px;
       padding: 8px 15px;
       border-radius: var(--radius-pill);
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      transition: transform 0.25s var(--spring), background 0.22s ease, box-shadow 0.25s var(--spring);
+      transition: transform 0.22s var(--spring), background 0.18s ease, box-shadow 0.22s var(--spring);
       white-space: nowrap;
       border: 1px solid transparent;
     }
@@ -491,8 +481,8 @@
     .btn-ghost { color: var(--text-secondary); }
     .btn-ghost:hover { background: var(--glass-pill); color: var(--text-primary); }
 
-    .btn-icon { width: 36px; height: 36px; padding: 0; }
-    .btn-sm { padding: 6px 13px; font-size: 0.78rem; }
+    .btn-icon { width: 35px; height: 35px; padding: 0; }
+    .btn-sm { padding: 6px 13px; font-size: 0.77rem; }
 
     /* Main Fluid Container */
     .container {
@@ -501,22 +491,31 @@
       width: 100%;
       max-width: var(--layout-max);
       margin: 0 auto;
-      padding: 20px var(--layout-gutter) 96px;
+      padding: 84px var(--layout-gutter) 96px;
+      transition: padding-top 0.3s var(--spring);
+    }
+
+    body.topbar-autohide .container {
+      padding-top: 30px;
     }
 
     /* ================================================================
-     * HERO SECTION (Seamless Over Ambient Faded Backdrop)
+     * HERO SECTION (Generous Showcase Space Over Crisp Header Backdrop)
      * ================================================================ */
     .hero-wrapper {
       position: relative;
-      margin-bottom: 20px;
-      padding: 6px 2px;
-      transition: padding-top 0.4s var(--spring);
+      margin-bottom: 22px;
+      padding: 8px 2px;
+      transition: padding-top 0.36s var(--spring);
     }
 
     body.has-hero-backdrop .hero-wrapper {
-      padding-top: clamp(135px, 21vh, 230px);
+      padding-top: clamp(270px, 42vh, 440px);
       margin-bottom: 24px;
+    }
+
+    body.topbar-autohide.has-hero-backdrop .hero-wrapper {
+      padding-top: clamp(320px, 48vh, 500px);
     }
 
     .hero-content {
@@ -535,7 +534,7 @@
     /* Editable Inputs (Edit Mode Only) */
     .album-title-input {
       font-family: var(--font-display);
-      font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+      font-size: clamp(1.65rem, 3vw, 2.55rem);
       font-weight: 700;
       letter-spacing: -0.025em;
       background: transparent;
@@ -545,12 +544,17 @@
       margin-left: -10px;
       width: 100%;
       max-width: 820px;
-      transition: all 0.22s var(--spring);
+      transition: all 0.2s var(--spring);
     }
 
     body.has-hero-backdrop .album-title-input,
     body.has-hero-backdrop .album-title-static {
-      text-shadow: 0 2px 18px rgba(var(--bg-base-rgb), 0.72);
+      text-shadow: 0 2px 18px rgba(var(--bg-base-rgb), 0.88), 0 1px 4px rgba(var(--bg-base-rgb), 0.72);
+    }
+
+    body.has-hero-backdrop .album-subtitle-input,
+    body.has-hero-backdrop .album-subtitle-static {
+      text-shadow: 0 1px 14px rgba(var(--bg-base-rgb), 0.9), 0 1px 3px rgba(var(--bg-base-rgb), 0.7);
     }
 
     .album-title-input:hover,
@@ -572,7 +576,7 @@
       margin-top: 2px;
       width: 100%;
       max-width: 820px;
-      transition: all 0.22s var(--spring);
+      transition: all 0.2s var(--spring);
     }
 
     .album-subtitle-input:hover,
@@ -582,13 +586,13 @@
       border-color: var(--glass-border);
     }
 
-    /* Static Non-Clickable Text (Share Preview & Viewer Mode Only) */
+    /* Static Non-Clickable Text (Preview & Viewer Mode) */
     .album-title-static {
       font-family: var(--font-display);
-      font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+      font-size: clamp(1.65rem, 3vw, 2.55rem);
       font-weight: 700;
       letter-spacing: -0.025em;
-      line-height: 1.25;
+      line-height: 1.24;
       color: var(--text-primary);
       max-width: 860px;
       cursor: default;
@@ -631,17 +635,19 @@
 
     .stat-chip strong { color: var(--text-primary); font-weight: 700; }
 
-    /* Smart Paste Panel */
+    /* ================================================================
+     * MINIMAL SMART PASTE PANEL (Icon-First + 2 Clean Action Buttons)
+     * ================================================================ */
     .paste-panel {
       border-radius: var(--radius-lg);
-      padding: 18px 20px;
+      padding: 16px 18px;
       margin-bottom: 18px;
-      transition: transform 0.25s var(--spring), border-color 0.25s ease, box-shadow 0.25s ease;
+      transition: transform 0.24s var(--spring), border-color 0.22s ease, box-shadow 0.22s ease;
     }
 
     .paste-panel.drag-over {
       border-color: var(--accent);
-      transform: scale(1.005);
+      transform: scale(1.004);
       box-shadow: 0 0 0 4px var(--accent-soft), var(--glass-shadow);
     }
 
@@ -650,24 +656,16 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 12px;
-      flex-wrap: wrap;
+      margin-bottom: 11px;
     }
 
     .paste-title {
       display: flex;
       align-items: center;
-      gap: 9px;
-      font-family: var(--font-display);
-      font-size: 0.94rem;
-      font-weight: 600;
-    }
-
-    .paste-header-actions {
-      display: flex;
-      align-items: center;
       gap: 8px;
-      flex-wrap: wrap;
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 600;
     }
 
     .paste-input-wrap {
@@ -676,23 +674,27 @@
       align-items: stretch;
     }
 
-    .paste-textarea {
+    .paste-field-wrap {
+      position: relative;
       flex: 1;
-      min-height: 70px;
-      max-height: 200px;
+      display: flex;
+    }
+
+    .paste-textarea {
+      width: 100%;
+      min-height: 76px;
+      max-height: 190px;
       resize: vertical;
       background: var(--glass-input);
       border: 1px solid var(--glass-border);
       border-radius: 18px;
       padding: 12px 15px;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       line-height: 1.5;
       color: var(--text-primary);
-      box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.06);
-      transition: border-color 0.22s ease, box-shadow 0.22s ease;
+      box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.05);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
-
-    .paste-textarea::placeholder { color: var(--text-muted); }
 
     .paste-textarea:focus {
       outline: none;
@@ -700,51 +702,90 @@
       box-shadow: 0 0 0 4px var(--accent-soft);
     }
 
+    .paste-visual-hint {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      pointer-events: none;
+      color: var(--text-muted);
+      transition: opacity 0.2s ease, transform 0.2s var(--spring);
+    }
+
+    .paste-visual-hint.hidden-hint {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+
+    .paste-hint-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      background: var(--glass-pill);
+      border: 1px solid var(--glass-border-soft);
+      display: grid;
+      place-items: center;
+      color: var(--text-secondary);
+    }
+
+    .paste-hint-icon svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .paste-hint-sep {
+      font-size: 0.8rem;
+      opacity: 0.55;
+      font-weight: 600;
+    }
+
     .paste-actions-col {
       display: flex;
       flex-direction: column;
       gap: 8px;
-      min-width: 170px;
+      min-width: 152px;
     }
 
     .paste-actions-col .btn { flex: 1; }
 
     .paste-footer {
-      margin-top: 10px;
+      margin-top: 9px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
       flex-wrap: wrap;
-      font-size: 0.77rem;
+      font-size: 0.76rem;
       color: var(--text-secondary);
     }
 
-    .drive-tip { display: flex; align-items: center; gap: 7px; }
+    .drive-tip { display: flex; align-items: center; gap: 6px; }
     .drive-tip strong { color: var(--text-primary); font-weight: 600; }
 
     .detected-preview {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 6px;
       font-weight: 600;
       color: var(--success);
       background: rgba(16, 185, 129, 0.14);
-      border: 1px solid rgba(16, 185, 129, 0.34);
-      padding: 4px 12px;
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      padding: 3px 11px;
       border-radius: var(--radius-pill);
     }
 
     .loading-bar {
       margin-top: 10px;
-      padding: 9px 14px;
+      padding: 8px 14px;
       border-radius: var(--radius-sm);
       background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.32);
+      border: 1px solid rgba(56, 189, 248, 0.3);
       display: flex;
       align-items: center;
       gap: 10px;
-      font-size: 0.81rem;
+      font-size: 0.8rem;
     }
 
     .spinner {
@@ -752,14 +793,15 @@
       border: 2.2px solid rgba(128, 128, 128, 0.3);
       border-top-color: var(--accent);
       border-radius: 50%;
-      animation: spin 0.75s linear infinite;
+      animation: spin 0.7s linear infinite;
       flex-shrink: 0;
     }
 
     @keyframes spin { to { transform: rotate(360deg); } }
 
-    /* Toolbar */
+    /* Minimal Clean Toolbar (All/Fav & Masonry/Grid) */
     .toolbar {
+      position: relative;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -775,40 +817,6 @@
       flex-wrap: wrap;
     }
 
-    .search-box {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
-
-    .search-box svg {
-      position: absolute;
-      left: 13px;
-      width: 15px; height: 15px;
-      color: var(--text-muted);
-      pointer-events: none;
-    }
-
-    .search-input {
-      background: var(--glass-bg);
-      backdrop-filter: var(--blur-md);
-      -webkit-backdrop-filter: var(--blur-md);
-      border: 1px solid var(--glass-border);
-      box-shadow: var(--glass-specular);
-      border-radius: var(--radius-pill);
-      padding: 8px 14px 8px 36px;
-      font-size: 0.83rem;
-      width: 220px;
-      transition: all 0.25s var(--spring);
-    }
-
-    .search-input:focus {
-      outline: none;
-      border-color: var(--accent);
-      width: 270px;
-      box-shadow: 0 0 0 3px var(--accent-soft);
-    }
-
     .segmented {
       display: inline-flex;
       background: var(--glass-bg);
@@ -822,7 +830,7 @@
     }
 
     .segmented button {
-      padding: 6px 12px;
+      padding: 6px 13px;
       border-radius: var(--radius-pill);
       font-size: 0.79rem;
       font-weight: 500;
@@ -830,7 +838,7 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      transition: all 0.22s var(--spring);
+      transition: all 0.2s var(--spring);
     }
 
     .segmented button svg { width: 15px; height: 15px; }
@@ -842,7 +850,7 @@
       font-weight: 600;
     }
 
-    /* Gallery Layouts */
+    /* Gallery Layouts (Masonry & Grid Only) */
     .gallery-container { min-height: 260px; }
 
     .gallery-masonry {
@@ -872,28 +880,6 @@
     .gallery-grid .photo-media { aspect-ratio: 4 / 3; }
     .gallery-grid .photo-media img { width: 100%; height: 100%; object-fit: cover; }
 
-    .gallery-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .gallery-list .photo-card {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 9px;
-    }
-
-    .gallery-list .photo-media {
-      width: 120px; height: 82px;
-      border-radius: 13px;
-      flex-shrink: 0;
-    }
-
-    .gallery-list .photo-media img { width: 100%; height: 100%; object-fit: cover; }
-    .gallery-list .photo-footer { flex: 1; padding: 0 8px; border-top: none; }
-
     /* Clean Photo Card */
     .photo-card {
       position: relative;
@@ -904,7 +890,9 @@
       box-shadow: var(--glass-specular), var(--glass-shadow);
       border-radius: var(--radius-md);
       overflow: hidden;
-      transition: transform 0.3s var(--spring), box-shadow 0.3s var(--spring);
+      transition: transform 0.28s var(--spring), box-shadow 0.28s var(--spring);
+      content-visibility: auto;
+      contain-intrinsic-size: 260px;
     }
 
     .photo-card:hover {
@@ -927,7 +915,8 @@
       display: block;
       width: 100%;
       height: auto;
-      transition: transform 0.5s var(--spring), opacity 0.35s ease;
+      transition: transform 0.45s var(--spring);
+      will-change: transform;
     }
 
     .photo-card:hover .photo-media img { transform: scale(1.028); }
@@ -937,7 +926,7 @@
       inset: 0;
       background: linear-gradient(90deg, rgba(148,163,184,0.08) 25%, rgba(148,163,184,0.2) 50%, rgba(148,163,184,0.08) 75%);
       background-size: 200% 100%;
-      animation: shimmer 1.4s infinite;
+      animation: shimmer 1.3s infinite;
       pointer-events: none;
     }
 
@@ -963,8 +952,8 @@
     }
 
     .photo-error-box svg { width: 26px; height: 26px; color: var(--accent); }
-    .photo-error-title { font-size: 0.83rem; font-weight: 600; }
-    .photo-error-desc { font-size: 0.73rem; color: var(--text-secondary); max-width: 230px; }
+    .photo-error-title { font-size: 0.82rem; font-weight: 600; }
+    .photo-error-desc { font-size: 0.72rem; color: var(--text-secondary); max-width: 220px; }
     .photo-error-actions { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin-top: 4px; }
 
     .photo-iframe-wrap { width: 100%; height: 250px; background: #000; }
@@ -983,7 +972,7 @@
     .photo-info { min-width: 0; flex: 1; }
 
     .photo-name {
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       font-weight: 500;
       white-space: nowrap;
       overflow: hidden;
@@ -1005,7 +994,7 @@
       display: grid;
       place-items: center;
       color: var(--text-secondary);
-      transition: all 0.2s var(--spring);
+      transition: all 0.18s var(--spring);
     }
 
     .mini-btn:hover {
@@ -1022,41 +1011,41 @@
     /* Empty State */
     .empty-state {
       text-align: center;
-      padding: 56px 24px;
+      padding: 52px 24px;
       border-radius: var(--radius-lg);
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
     }
 
     .empty-icon {
-      width: 62px; height: 62px;
-      border-radius: 20px;
+      width: 58px; height: 58px;
+      border-radius: 19px;
       background: var(--accent-grad);
       color: #fff;
       display: grid;
       place-items: center;
-      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.5), 0 14px 30px var(--accent-soft);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.5), 0 14px 28px var(--accent-soft);
     }
 
-    .empty-icon svg { width: 30px; height: 30px; }
-    .empty-state h3 { font-family: var(--font-display); font-size: 1.2rem; }
-    .empty-state p { max-width: 520px; font-size: 0.87rem; color: var(--text-secondary); }
-    .empty-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 6px; }
+    .empty-icon svg { width: 28px; height: 28px; }
+    .empty-state h3 { font-family: var(--font-display); font-size: 1.15rem; }
+    .empty-state p { max-width: 420px; font-size: 0.85rem; color: var(--text-secondary); }
+    .empty-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 4px; }
 
     /* Lightbox (Zero-Delay Instant Swap) */
     .lightbox {
       position: fixed;
       inset: 0;
       z-index: 120;
-      background: rgba(5, 8, 16, 0.88);
-      backdrop-filter: blur(36px) saturate(180%);
-      -webkit-backdrop-filter: blur(36px) saturate(180%);
+      background: rgba(5, 8, 16, 0.9);
+      backdrop-filter: blur(34px) saturate(180%);
+      -webkit-backdrop-filter: blur(34px) saturate(180%);
       display: flex;
       flex-direction: column;
       color: #f6f8fc;
-      animation: fadeIn 0.16s ease;
+      animation: fadeIn 0.14s ease;
     }
 
     @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
@@ -1080,7 +1069,7 @@
     .lb-title-group { display: flex; align-items: center; gap: 12px; min-width: 0; }
 
     .lb-counter {
-      font-size: 0.76rem; font-weight: 600;
+      font-size: 0.75rem; font-weight: 600;
       padding: 4px 11px;
       border-radius: var(--radius-pill);
       background: rgba(255, 255, 255, 0.14);
@@ -1090,7 +1079,7 @@
 
     .lb-filename {
       font-family: var(--font-display);
-      font-size: 0.93rem; font-weight: 500;
+      font-size: 0.92rem; font-weight: 500;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
       max-width: 380px;
     }
@@ -1105,7 +1094,7 @@
       color: #f6f8fc;
       font-size: 0.8rem; font-weight: 500;
       display: inline-flex; align-items: center; gap: 6px;
-      transition: all 0.18s var(--spring);
+      transition: all 0.16s var(--spring);
     }
 
     .lb-btn:hover { background: rgba(255, 255, 255, 0.22); transform: translateY(-1px); }
@@ -1136,9 +1125,9 @@
       object-fit: contain;
       border-radius: 12px;
       box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
-      transition: transform 0.1s ease-out;
       transform-origin: center center;
       pointer-events: none;
+      will-change: transform;
     }
 
     .lb-iframe-stage {
@@ -1158,7 +1147,7 @@
       border: 1px solid rgba(255, 255, 255, 0.24);
       color: #fff;
       display: grid; place-items: center;
-      transition: all 0.18s var(--spring);
+      transition: all 0.16s var(--spring);
       z-index: 5;
     }
 
@@ -1178,7 +1167,7 @@
     .lb-thumb {
       width: 58px; height: 42px; border-radius: 9px; overflow: hidden;
       flex-shrink: 0; opacity: 0.45; border: 2px solid transparent;
-      transition: all 0.18s var(--spring);
+      transition: all 0.16s var(--spring);
       background: rgba(255, 255, 255, 0.08); cursor: pointer;
     }
 
@@ -1194,7 +1183,7 @@
       -webkit-backdrop-filter: blur(18px);
       display: flex; align-items: center; justify-content: center;
       padding: 18px;
-      animation: fadeIn 0.2s ease;
+      animation: fadeIn 0.18s ease;
     }
 
     .modal {
@@ -1204,31 +1193,61 @@
       border: 1px solid var(--glass-border);
       box-shadow: var(--glass-specular), 0 32px 80px rgba(0, 0, 0, 0.45);
       border-radius: var(--radius-lg);
-      width: 100%; max-width: 640px; max-height: 92vh;
+      width: 100%; max-width: 660px; max-height: 92vh;
       overflow-y: auto;
-      animation: modalPop 0.26s var(--spring);
+      animation: modalPop 0.24s var(--spring);
     }
 
     @keyframes modalPop {
-      from { opacity: 0; transform: scale(0.95) translateY(10px); }
+      from { opacity: 0; transform: scale(0.96) translateY(8px); }
       to { opacity: 1; transform: scale(1) translateY(0); }
     }
 
     .modal-header {
-      padding: 18px 22px 14px;
+      padding: 16px 20px 13px;
       border-bottom: 1px solid var(--glass-border-soft);
       display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      flex-wrap: wrap;
     }
 
-    .modal-header h3 { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; }
+    .modal-header h3 { font-family: var(--font-display); font-size: 1.02rem; font-weight: 600; }
+
+    .modal-header-main {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Compact Inline Toggle Pill inside Cover Modal Header */
+    .header-toggle-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px 4px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--glass-pill);
+      border: 1px solid var(--glass-border-soft);
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .header-toggle-chip:hover {
+      background: var(--glass-pill-hover);
+      color: var(--text-primary);
+    }
 
     .modal-body {
-      padding: 18px 22px;
-      display: flex; flex-direction: column; gap: 15px;
+      padding: 18px 22px 22px;
+      display: flex; flex-direction: column; gap: 14px;
     }
 
     .modal-footer {
-      padding: 13px 22px 18px;
+      padding: 13px 22px 17px;
       border-top: 1px solid var(--glass-border-soft);
       display: flex; align-items: center; justify-content: flex-end; gap: 8px;
     }
@@ -1240,7 +1259,7 @@
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
     }
 
-    .field-hint { font-size: 0.75rem; color: var(--text-secondary); line-height: 1.5; }
+    .field-hint { font-size: 0.74rem; color: var(--text-secondary); line-height: 1.45; }
     .input-row { display: flex; gap: 8px; align-items: center; }
 
     .text-input {
@@ -1260,23 +1279,12 @@
       box-shadow: 0 0 0 3px var(--accent-soft);
     }
 
-    .toggle-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 11px 15px;
-      border-radius: 16px;
-      background: var(--glass-pill);
-      border: 1px solid var(--glass-border-soft);
-      font-size: 0.84rem;
-    }
-
     .ios-switch {
       position: relative;
       width: 44px;
       height: 25px;
       flex-shrink: 0;
+      display: inline-block;
     }
 
     .ios-switch input { opacity: 0; width: 0; height: 0; }
@@ -1285,8 +1293,8 @@
       position: absolute;
       inset: 0;
       border-radius: var(--radius-pill);
-      background: rgba(148, 163, 184, 0.35);
-      transition: background 0.25s ease;
+      background: rgba(148, 163, 184, 0.38);
+      transition: background 0.22s ease;
       cursor: pointer;
     }
 
@@ -1298,107 +1306,115 @@
       border-radius: 50%;
       background: #ffffff;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.24);
-      transition: transform 0.28s var(--spring);
+      transition: transform 0.25s var(--spring);
     }
 
     .ios-switch input:checked + .ios-switch-slider { background: var(--accent); }
     .ios-switch input:checked + .ios-switch-slider::before { transform: translateX(19px); }
 
+    /* Compact Small iOS Switch for Header */
+    .ios-switch.ios-switch-sm {
+      width: 34px;
+      height: 20px;
+    }
+
+    .ios-switch.ios-switch-sm .ios-switch-slider::before {
+      left: 2px;
+      top: 2px;
+      width: 16px;
+      height: 16px;
+    }
+
+    .ios-switch.ios-switch-sm input:checked + .ios-switch-slider::before {
+      transform: translateX(14px);
+    }
+
     /* =====================================================================
-     * INTERACTIVE HEADER IMAGE PREVIEW CANVAS (Drag + Zoom in Modal)
+     * TALL INTERACTIVE HEADER PREVIEW CANVAS (Crisp + Bottom-Edge Fade Only)
      * ===================================================================== */
     .cover-preview-stage {
       position: relative;
       width: 100%;
-      height: 265px;
+      height: 350px;
       border-radius: 20px;
       overflow: hidden;
       background: var(--bg-base);
       border: 1px solid var(--glass-border);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 12px 30px rgba(0, 0, 0, 0.14);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 14px 32px rgba(0, 0, 0, 0.14);
       cursor: grab;
       touch-action: none;
       user-select: none;
     }
 
-    .cover-preview-stage.dragging {
-      cursor: grabbing;
-    }
-
-    .cover-preview-stage.empty {
-      cursor: default;
-    }
+    .cover-preview-stage.dragging { cursor: grabbing; }
+    .cover-preview-stage.empty { cursor: default; }
 
     .cover-preview-backdrop {
       position: absolute;
       inset: 0;
       pointer-events: none;
-      -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 44%, rgba(0, 0, 0, 0.72) 68%, rgba(0, 0, 0, 0.24) 86%, transparent 100%);
-      mask-image: linear-gradient(to bottom, #000 0%, #000 44%, rgba(0, 0, 0, 0.72) 68%, rgba(0, 0, 0, 0.24) 86%, transparent 100%);
+      -webkit-mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 81%,
+        rgba(0, 0, 0, 0.85) 86%,
+        rgba(0, 0, 0, 0.48) 92%,
+        rgba(0, 0, 0, 0.14) 97%,
+        transparent 100%
+      );
+      mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 81%,
+        rgba(0, 0, 0, 0.85) 86%,
+        rgba(0, 0, 0, 0.48) 92%,
+        rgba(0, 0, 0, 0.14) 97%,
+        transparent 100%
+      );
     }
 
-    .cover-preview-nav-mock {
+    .cover-preview-hint-badge {
       position: absolute;
       top: 12px;
-      left: 14px;
-      right: 14px;
-      height: 30px;
+      right: 12px;
+      z-index: 4;
+      pointer-events: none;
+      padding: 4px 11px;
       border-radius: var(--radius-pill);
       background: var(--glass-bg-strong);
       backdrop-filter: var(--blur-md);
       -webkit-backdrop-filter: var(--blur-md);
       border: 1px solid var(--glass-border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 14px;
-      pointer-events: none;
-      z-index: 4;
-    }
-
-    .cover-preview-nav-brand {
-      font-family: var(--font-display);
-      font-size: 0.74rem;
-      font-weight: 700;
-      background: var(--accent-grad);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .cover-preview-drag-hint {
-      font-size: 0.68rem;
+      font-size: 0.7rem;
       font-weight: 600;
       color: var(--text-secondary);
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
     }
 
     .cover-preview-text-mock {
       position: absolute;
       left: 18px;
       right: 18px;
-      bottom: 14px;
+      bottom: 16px;
       z-index: 4;
       pointer-events: none;
     }
 
     .cover-preview-title {
       font-family: var(--font-display);
-      font-size: 1.15rem;
+      font-size: 1.18rem;
       font-weight: 700;
-      line-height: 1.2;
+      line-height: 1.22;
       color: var(--text-primary);
-      text-shadow: 0 2px 14px rgba(var(--bg-base-rgb), 0.75);
+      text-shadow: 0 2px 16px rgba(var(--bg-base-rgb), 0.88), 0 1px 3px rgba(var(--bg-base-rgb), 0.7);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
 
     .cover-preview-sub {
-      font-size: 0.74rem;
+      font-size: 0.75rem;
       color: var(--text-secondary);
+      text-shadow: 0 1px 12px rgba(var(--bg-base-rgb), 0.85);
       margin-top: 2px;
       white-space: nowrap;
       overflow: hidden;
@@ -1413,11 +1429,11 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 7px;
       padding: 20px;
       text-align: center;
       color: var(--text-secondary);
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       background: var(--glass-pill);
     }
 
@@ -1432,7 +1448,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      padding: 10px 14px;
+      padding: 9px 14px;
       border-radius: 16px;
       background: var(--glass-pill);
       border: 1px solid var(--glass-border-soft);
@@ -1467,7 +1483,7 @@
       border: 2px solid transparent;
       cursor: pointer;
       opacity: 0.78;
-      transition: all 0.2s var(--spring);
+      transition: all 0.18s var(--spring);
       background: var(--glass-input);
     }
 
@@ -1484,7 +1500,7 @@
       font-size: 0.74rem;
       line-height: 1.5;
       color: var(--text-primary);
-      max-height: 110px;
+      max-height: 105px;
       overflow: auto;
       word-break: break-all;
       user-select: all;
@@ -1523,21 +1539,21 @@
     .qr-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
 
     .info-callout {
-      padding: 12px 14px;
-      border-radius: 16px;
+      padding: 11px 14px;
+      border-radius: 15px;
       background: var(--accent-soft);
       border: 1px solid rgba(56, 189, 248, 0.3);
-      font-size: 0.79rem;
-      line-height: 1.55;
+      font-size: 0.78rem;
+      line-height: 1.5;
     }
 
     .warn-callout {
-      padding: 12px 14px;
-      border-radius: 16px;
+      padding: 11px 14px;
+      border-radius: 15px;
       background: rgba(245, 158, 11, 0.14);
       border: 1px solid rgba(245, 158, 11, 0.36);
       font-size: 0.78rem;
-      line-height: 1.55;
+      line-height: 1.5;
     }
 
     .download-queue-list {
@@ -1579,7 +1595,7 @@
       backdrop-filter: var(--blur-xl);
       -webkit-backdrop-filter: var(--blur-xl);
       border: 1px solid var(--glass-border);
-      box-shadow: var(--glass-specular), 0 18px 40px rgba(0, 0, 0, 0.34);
+      box-shadow: var(--glass-specular), 0 18px 40px rgba(0, 0, 0, 0.32);
       color: var(--text-primary);
       padding: 11px 15px;
       border-radius: 18px;
@@ -1587,8 +1603,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      font-size: 0.83rem;
-      animation: slideUp 0.28s var(--spring);
+      font-size: 0.82rem;
+      animation: slideUp 0.24s var(--spring);
     }
 
     .toast.success { border-left: 4px solid var(--success); }
@@ -1603,17 +1619,17 @@
     @media (max-width: 760px) {
       .topbar-wrap { top: 8px; }
       .topbar { border-radius: 22px; padding: 10px 12px; }
-      .container { padding-top: 16px; }
-      body.has-hero-backdrop .hero-wrapper { padding-top: clamp(110px, 18vh, 175px); }
+      .container { padding-top: 114px; }
+      body.topbar-autohide .container { padding-top: 24px; }
+      body.has-hero-backdrop .hero-wrapper { padding-top: clamp(190px, 30vh, 290px); }
+      body.topbar-autohide.has-hero-backdrop .hero-wrapper { padding-top: clamp(230px, 36vh, 340px); }
       .paste-input-wrap { flex-direction: column; }
       .paste-actions-col { flex-direction: row; }
-      .search-input { width: 160px; }
-      .search-input:focus { width: 200px; }
       .qr-box { flex-direction: column; text-align: center; }
       .qr-actions { justify-content: center; }
       .lb-topbar { border-radius: 20px; margin: 10px 10px 0; }
       .lb-filename { max-width: 150px; }
-      .cover-preview-stage { height: 220px; }
+      .cover-preview-stage { height: 255px; }
       .preview-banner { width: calc(100% - 24px); justify-content: space-between; }
     }
   </style>
@@ -1627,26 +1643,26 @@
     <div class="orb orb-4"></div>
   </div>
 
-  <!-- Full-Bleed Ambient Header Backdrop (Blur + Smooth Fade into Page Background) -->
+  <!-- Crisp Full-Bleed Header Backdrop (Bottom-Edge Fade 100%→0%, Reaches Toolbar) -->
   <div id="pageHeroBackdrop" class="page-hero-backdrop" aria-hidden="true">
-    <div class="hero-bg-layer sharp">
-      <img id="heroBgImgSharp" alt="" referrerpolicy="no-referrer" />
+    <div class="hero-bg-layer">
+      <img id="heroBgImg" alt="" referrerpolicy="no-referrer" />
     </div>
-    <div class="hero-bg-layer blurred">
-      <img id="heroBgImgBlur" alt="" referrerpolicy="no-referrer" />
-    </div>
-    <div class="hero-bg-veil"></div>
   </div>
+
+  <!-- Top Hover Trigger & Subtle Handle Pill (Active Only in Viewer & Preview Modes) -->
+  <div id="topbarHoverZone" class="topbar-hover-zone" aria-hidden="true"></div>
+  <button id="topbarPeekPill" class="topbar-peek-pill" type="button" aria-label="แสดงแถบเมนูด้านบน" title="เลื่อนเมาส์ขึ้นมาเพื่อแสดงแถบเมนู"></button>
 
   <!-- Floating Live Share Preview Banner (Bottom Backup Exit) -->
   <div id="previewBanner" class="preview-banner hidden" role="status">
     <span class="preview-dot"></span>
-    <span>กำลังดูพรีวิวหน้าแชร์ (กด Esc เพื่อออกได้)</span>
-    <button id="btnExitPreview" class="btn btn-exit-preview btn-sm" type="button">กลับสู่โหมดแก้ไข</button>
+    <span>กำลังดูพรีวิวหน้าแชร์ (กด Esc เพื่อออก)</span>
+    <button id="btnExitPreview" class="btn btn-exit-preview btn-sm" type="button">กลับโหมดแก้ไข</button>
   </div>
 
-  <!-- Floating Liquid Glass Header -->
-  <div class="topbar-wrap">
+  <!-- Floating Liquid Glass Island -->
+  <div id="topbarWrap" class="topbar-wrap">
     <header class="topbar">
       <div class="brand">
         <h1 class="brand-title">Drive Spot</h1>
@@ -1656,57 +1672,46 @@
       <div class="topbar-actions">
         <button id="btnExitPreviewTop" class="btn btn-exit-preview hidden" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
-          กลับสู่โหมดแก้ไข
+          กลับโหมดแก้ไข
         </button>
 
-        <button id="btnPreviewShare" class="btn btn-glass" type="button" title="ดูตัวอย่างหน้าตาจริงตอนแชร์ให้ผู้ชม">
+        <button id="btnPreviewShare" class="btn btn-glass" type="button" title="ดูตัวอย่างหน้าแชร์">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-          พรีวิวหน้าแชร์
+          พรีวิว
         </button>
 
-        <button id="btnCoverSettings" class="btn btn-glass" type="button" title="ใส่และปรับตำแหน่งภาพหัวเว็บ">
+        <button id="btnCoverSettings" class="btn btn-glass" type="button" title="ปรับแต่งภาพหัวเว็บ">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"></rect><line x1="3" y1="9" x2="21" y2="9"></line><circle cx="8.5" cy="14.5" r="1.5"></circle><path d="M21 17l-4.5-4.5L9 20"></path></svg>
           ภาพหัวเว็บ
         </button>
 
         <button id="btnDownloadBatch" class="btn btn-glass" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          โหลดชุดภาพ
+          ดาวน์โหลด
         </button>
 
         <button id="btnOpenShare" class="btn btn-primary" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
-          แชร์อัลบั้ม
+          แชร์
         </button>
 
-        <button id="btnSettings" class="btn btn-glass btn-icon" type="button" title="นำเข้าโฟลเดอร์ / สำรองข้อมูล">
+        <button id="btnSettings" class="btn btn-glass btn-icon" type="button" title="ตั้งค่า & สำรองข้อมูล">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-        </button>
-
-        <!-- Sliding Light / Dark Switch -->
-        <button id="themeToggle" class="theme-slider" type="button" role="switch" aria-checked="false" aria-label="สลับโหมดสว่างและโหมดมืด" title="สไลด์เปลี่ยนโหมดสว่าง / มืด">
-          <span class="theme-slider-thumb" aria-hidden="true"></span>
-          <span class="theme-slider-icon icon-light" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="4.5"></circle><line x1="12" y1="2" x2="12" y2="4.2"></line><line x1="12" y1="19.8" x2="12" y2="22"></line><line x1="4.9" y1="4.9" x2="6.5" y2="6.5"></line><line x1="17.5" y1="17.5" x2="19.1" y2="19.1"></line><line x1="2" y1="12" x2="4.2" y2="12"></line><line x1="19.8" y1="12" x2="22" y2="12"></line><line x1="4.9" y1="19.1" x2="6.5" y2="17.5"></line><line x1="17.5" y1="6.5" x2="19.1" y2="4.9"></line></svg>
-          </span>
-          <span class="theme-slider-icon icon-dark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-          </span>
         </button>
       </div>
     </header>
   </div>
 
   <main class="container">
-    <!-- Album Header (Sits seamlessly over the fading/blurred header backdrop) -->
+    <!-- Album Header -->
     <section id="heroWrapper" class="hero-wrapper">
       <div class="hero-content">
         <div class="album-meta">
           <!-- Edit Mode Inputs -->
           <input id="albumTitle" class="album-title-input" type="text" value="อัลบั้มภาพถ่ายของฉัน" aria-label="ชื่ออัลบั้ม" />
-          <input id="albumSubtitle" class="album-subtitle-input" type="text" value="คลิกที่ภาพเพื่อขยายดูรายละเอียด หรือกดดาวน์โหลดเพื่อรับไฟล์ต้นฉบับ 100%" aria-label="คำอธิบายอัลบั้ม" />
+          <input id="albumSubtitle" class="album-subtitle-input" type="text" value="คลิกที่ภาพเพื่อขยายหรือดาวน์โหลดต้นฉบับ" aria-label="คำอธิบายอัลบั้ม" />
 
-          <!-- Preview / Viewer Mode Static Non-Clickable Text -->
+          <!-- Preview / Viewer Mode Static Text -->
           <h2 id="albumTitleStatic" class="album-title-static hidden"></h2>
           <p id="albumSubtitleStatic" class="album-subtitle-static hidden"></p>
         </div>
@@ -1714,80 +1719,81 @@
         <div class="album-stats">
           <div class="stat-chip">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
-            ทั้งหมด <strong id="statTotal">0</strong> ภาพ
+            <strong id="statTotal">0</strong> ภาพ
           </div>
           <div id="statFavChip" class="stat-chip">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--heart)" stroke="var(--heart)" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-            ถูกใจ <strong id="statFav">0</strong> ภาพ
+            <strong id="statFav">0</strong>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Smart Paste Panel (Hidden in Viewer / Share Preview Mode) -->
+    <!-- Minimal Paste Panel (Edit Mode Only) -->
     <section id="pastePanel" class="paste-panel glass-surface">
       <div class="paste-header">
         <div class="paste-title">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
-          วางลิงก์โฟลเดอร์หรือลิงก์ภาพ Google Drive
-        </div>
-        <div class="paste-header-actions">
-          <button id="btnFolderHelper" class="btn btn-glass btn-sm" type="button">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
-            ตัวช่วยดึงทั้งโฟลเดอร์ + ชื่อตรง 100%
-          </button>
-          <button id="btnRefreshNames" class="btn btn-glass btn-sm" type="button" title="ลองดึงชื่อไฟล์จาก Google Drive อีกครั้ง">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
-            ซิงก์ชื่อไฟล์ Drive
-          </button>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+          เพิ่มภาพจาก Google Drive
         </div>
       </div>
 
       <div class="paste-input-wrap">
-        <textarea id="linkInput" class="paste-textarea" placeholder="วางลิงก์โฟลเดอร์ Drive, ลิงก์ภาพ Drive หลายๆ ลิงก์พร้อมกัน, หรือผลลัพธ์จากตัวช่วยดึงทั้งโฟลเดอร์ที่นี่..."></textarea>
+        <div class="paste-field-wrap">
+          <textarea id="linkInput" class="paste-textarea" aria-label="วางลิงก์โฟลเดอร์หรือภาพ Google Drive"></textarea>
+          <div id="pasteVisualHint" class="paste-visual-hint" aria-hidden="true">
+            <span class="paste-hint-icon" title="ลิงก์โฟลเดอร์">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+            </span>
+            <span class="paste-hint-sep">/</span>
+            <span class="paste-hint-icon" title="ลิงก์ภาพ">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            </span>
+            <span class="paste-hint-sep">/</span>
+            <span class="paste-hint-icon" title="ลิงก์ URL">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+            </span>
+          </div>
+        </div>
+
         <div class="paste-actions-col">
           <button id="btnAddLinks" class="btn btn-primary" type="button">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
-            ดึงภาพเข้าแกลเลอรี
+            นำเข้า
           </button>
           <button id="btnPasteClipboard" class="btn btn-glass" type="button">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1"></rect></svg>
-            วางจากคลิปบอร์ด
+            วางคลิปบอร์ด
           </button>
         </div>
       </div>
 
       <div id="importLoadingBar" class="loading-bar hidden">
         <div class="spinner"></div>
-        <span id="importLoadingText">กำลังดึงข้อมูลจาก Google Drive...</span>
+        <span id="importLoadingText">กำลังนำเข้าภาพ...</span>
       </div>
 
       <div class="paste-footer">
         <div class="drive-tip">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-          <span>ตั้งแชร์ใน Drive เป็น <strong>"ทุกคนที่มีลิงก์"</strong> • หากต้องการทั้งโฟลเดอร์พร้อมชื่อไฟล์ตรง 100% แนะนำกดปุ่ม <strong>"ตัวช่วยดึงทั้งโฟลเดอร์ + ชื่อตรง 100%"</strong></span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+          <span>ตั้งแชร์ใน Drive เป็น <strong>"ทุกคนที่มีลิงก์"</strong></span>
         </div>
         <div id="detectedStatus" class="detected-preview hidden"></div>
       </div>
     </section>
 
-    <!-- Toolbar -->
-    <section class="toolbar">
+    <!-- Clean Minimal Toolbar (Backdrop fades cleanly right through this row) -->
+    <section id="mainToolbar" class="toolbar">
       <div class="toolbar-left">
-        <div class="search-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-          <input id="searchInput" class="search-input" type="search" placeholder="ค้นหาชื่อไฟล์ภาพ..." />
-        </div>
-
         <div id="favFilterGroup" class="segmented" role="group" aria-label="ตัวกรองภาพ">
           <button id="filterAll" class="active" type="button">ทั้งหมด</button>
           <button id="filterFav" type="button">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
-            ถูกใจเท่านั้น
+            ถูกใจ
           </button>
         </div>
 
-        <button id="btnExportFavs" class="btn btn-glass btn-sm hidden" type="button">คัดลอกรายการที่ถูกใจ</button>
+        <button id="btnExportFavs" class="btn btn-glass btn-sm hidden" type="button">คัดลอกที่ถูกใจ</button>
       </div>
 
       <div class="toolbar-right">
@@ -1797,9 +1803,6 @@
           </button>
           <button id="layoutGrid" type="button" title="Grid">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>
-          </button>
-          <button id="layoutList" type="button" title="List">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
           </button>
         </div>
 
@@ -1829,7 +1832,7 @@
         </button>
         <button id="lbDownload" class="lb-btn primary" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          ดาวน์โหลดต้นฉบับ
+          ดาวน์โหลด
         </button>
         <button id="lbClose" class="lb-btn" type="button" title="ปิด (Esc)">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
@@ -1862,26 +1865,26 @@
   <div id="shareModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
     <div class="modal">
       <div class="modal-header">
-        <h3>แชร์อัลบั้ม (รองรับ GitHub Pages ออนไลน์)</h3>
+        <h3>แชร์อัลบั้ม</h3>
         <button class="mini-btn" type="button" data-close-modal="shareModal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
       </div>
       <div class="modal-body">
         <div id="shareLocalWarning" class="warn-callout hidden">
-          <strong>ตอนนี้กำลังรันบนเครื่อง (localhost / file):</strong> มือถือจะสแกนลิงก์บนเครื่องไม่ได้ กรุณาใส่ URL ของ GitHub Pages ด้านล่าง (เช่น <code>https://username.github.io/repo/</code>) เพื่อให้สร้างลิงก์แชร์และ QR Code ที่สแกนได้จริงทันที
+          <strong>รันอยู่บนเครื่อง:</strong> ใส่ URL ของ GitHub Pages ด้านล่างเพื่อสร้างลิงก์และ QR Code ที่สแกนจากมือถือได้จริง
         </div>
 
         <div id="baseUrlField" class="field-group">
-          <label class="field-label" for="customBaseUrl">ที่อยู่เว็บออนไลน์ของคุณ (GitHub Pages / Domain)</label>
+          <label class="field-label" for="customBaseUrl">ที่อยู่เว็บออนไลน์ (GitHub Pages / Domain)</label>
           <div class="input-row">
-            <input id="customBaseUrl" class="text-input" type="text" placeholder="เช่น https://username.github.io/drivespot/" />
-            <button id="btnApplyBaseUrl" class="btn btn-glass btn-sm" type="button">บันทึก &amp; อัปเดต QR</button>
+            <input id="customBaseUrl" class="text-input" type="text" placeholder="https://username.github.io/drivespot/" />
+            <button id="btnApplyBaseUrl" class="btn btn-glass btn-sm" type="button">อัปเดต</button>
           </div>
         </div>
 
         <div class="field-group">
-          <label class="field-label">ลิงก์สำหรับผู้ชม (แสดงหน้าแชร์ + ดาวน์โหลดต้นฉบับ)</label>
+          <label class="field-label">ลิงก์ผู้ชม</label>
           <div class="input-row">
             <input id="shareViewerUrl" class="text-input" type="text" readonly />
             <button id="btnCopyViewerUrl" class="btn btn-primary btn-sm" type="button">คัดลอก</button>
@@ -1889,7 +1892,7 @@
         </div>
 
         <div class="field-group">
-          <label class="field-label">ลิงก์สำหรับแก้ไขร่วมกัน</label>
+          <label class="field-label">ลิงก์แก้ไขร่วมกัน</label>
           <div class="input-row">
             <input id="shareEditorUrl" class="text-input" type="text" readonly />
             <button id="btnCopyEditorUrl" class="btn btn-glass btn-sm" type="button">คัดลอก</button>
@@ -1899,11 +1902,11 @@
         <div class="qr-box">
           <div id="shareQrContainer" class="qr-canvas-wrap" aria-label="QR Code"></div>
           <div class="qr-meta">
-            <strong style="font-size: 0.93rem;">QR Code สำหรับสแกนเปิดบนมือถือ</strong>
-            <p id="qrStatusText" class="field-hint">สร้าง QR Code ความคมชัดสูง สแกนเพื่อเปิดดูและดาวน์โหลดภาพต้นฉบับทันที</p>
+            <strong style="font-size: 0.92rem;">QR Code สำหรับมือถือ</strong>
+            <p id="qrStatusText" class="field-hint">สแกนเพื่อเปิดดูและดาวน์โหลดภาพต้นฉบับ</p>
             <div class="qr-actions">
-              <button id="btnShortenUrl" class="btn btn-primary btn-sm" type="button">ย่อลิงก์ให้ QR สแกนง่ายขึ้น</button>
-              <button id="btnDownloadQr" class="btn btn-glass btn-sm" type="button">บันทึกภาพ QR</button>
+              <button id="btnShortenUrl" class="btn btn-primary btn-sm" type="button">ย่อลิงก์ให้สแกนง่าย</button>
+              <button id="btnDownloadQr" class="btn btn-glass btn-sm" type="button">บันทึก QR</button>
             </div>
           </div>
         </div>
@@ -1914,69 +1917,55 @@
     </div>
   </div>
 
-  <!-- Modal 2: Interactive Header Backdrop Image Editor (Drag & Zoom Only) -->
+  <!-- Modal 2: Header Image Editor (Inline Small Toggle + Auto-Save, Close X to Save & Exit) -->
   <div id="coverModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
     <div class="modal">
       <div class="modal-header">
-        <h3>ปรับแต่งภาพหัวเว็บ</h3>
-        <button class="mini-btn" type="button" data-close-modal="coverModal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        <div class="modal-header-main">
+          <h3>ภาพหัวเว็บ</h3>
+          <label class="header-toggle-chip" for="coverEnabledToggle">
+            <span>แสดงภาพพื้นหลังหัวเว็บ</span>
+            <span class="ios-switch ios-switch-sm">
+              <input id="coverEnabledToggle" type="checkbox" />
+              <span class="ios-switch-slider"></span>
+            </span>
+          </label>
+        </div>
+        <button id="btnCloseCoverModal" class="mini-btn" type="button" title="บันทึกอัตโนมัติและปิด">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
       </div>
       <div class="modal-body">
-        <div class="toggle-row">
-          <div>
-            <strong>เปิดแสดงภาพพื้นหลังหัวเว็บ</strong>
-            <div class="field-hint">ภาพจะแสดงเป็นพื้นหลังตั้งแต่ขอบบนแล้วค่อยๆ เบลอและเฟดจางลงถึงชื่ออัลบั้ม</div>
-          </div>
-          <label class="ios-switch">
-            <input id="coverEnabledToggle" type="checkbox" />
-            <span class="ios-switch-slider"></span>
-          </label>
-        </div>
-
         <div class="field-group">
-          <label class="field-label" for="coverUrlInput">ลิงก์ภาพหัวเว็บ (Google Drive หรือ Direct URL)</label>
+          <label class="field-label" for="coverUrlInput">ลิงก์ภาพหัวเว็บ</label>
           <div class="input-row">
-            <input id="coverUrlInput" class="text-input" type="text" placeholder="วางลิงก์ภาพจาก Google Drive หรือคลิกเลือกจากภาพด้านล่าง..." />
+            <input id="coverUrlInput" class="text-input" type="text" placeholder="วางลิงก์ภาพ Google Drive หรือเลือกด้านล่าง..." />
             <button id="btnClearCoverUrl" class="btn btn-glass btn-sm" type="button">ล้าง</button>
           </div>
           <div id="coverPickerWrap" class="hidden">
-            <span class="field-hint" style="display:block; margin-bottom:4px;">เลือกจากภาพในอัลบั้ม:</span>
             <div id="coverPickerGrid" class="cover-picker-grid"></div>
           </div>
         </div>
 
-        <!-- Interactive Live Drag & Zoom Preview -->
+        <!-- Crisp Interactive Drag & Zoom Preview (Bottom-Edge Fade 100%→0%) -->
         <div class="field-group">
-          <div class="field-label">
-            <span>ตัวอย่างหัวเว็บ (ลากภาพเพื่อจัดตำแหน่ง • เลื่อนลูกกลิ้งเพื่อซูม)</span>
-          </div>
-
           <div id="coverPreviewStage" class="cover-preview-stage empty">
             <div id="coverPreviewBackdrop" class="cover-preview-backdrop hidden">
-              <div class="hero-bg-layer sharp">
-                <img id="coverPreviewImgSharp" alt="" referrerpolicy="no-referrer" />
+              <div class="hero-bg-layer">
+                <img id="coverPreviewImg" alt="" referrerpolicy="no-referrer" />
               </div>
-              <div class="hero-bg-layer blurred">
-                <img id="coverPreviewImgBlur" alt="" referrerpolicy="no-referrer" />
-              </div>
-              <div class="hero-bg-veil"></div>
             </div>
 
-            <div class="cover-preview-nav-mock">
-              <span class="cover-preview-nav-brand">Drive Spot</span>
-              <span class="cover-preview-drag-hint">ลากจัดตำแหน่ง • ซูมเข้า-ออก</span>
-            </div>
+            <div class="cover-preview-hint-badge">ลากจัดตำแหน่ง • เลื่อนเมาส์เพื่อซูม</div>
 
             <div class="cover-preview-text-mock">
               <div id="coverPreviewTitle" class="cover-preview-title">อัลบั้มภาพถ่ายของฉัน</div>
-              <div id="coverPreviewSub" class="cover-preview-sub">คำอธิบายอัลบั้ม</div>
+              <div id="coverPreviewSub" class="cover-preview-sub"></div>
             </div>
 
             <div id="coverPreviewEmpty" class="cover-preview-empty">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg>
-              <span>วางลิงก์ภาพ หรือคลิกเลือกภาพจากอัลบั้มด้านบนเพื่อจัดตำแหน่ง</span>
+              <span>วางลิงก์ภาพ หรือเลือกภาพจากอัลบั้ม</span>
             </div>
           </div>
 
@@ -1989,54 +1978,44 @@
           </div>
         </div>
       </div>
-      <div class="modal-footer">
-        <button class="btn btn-glass" type="button" data-close-modal="coverModal">ปิด</button>
-        <button id="btnSaveCoverSettings" class="btn btn-primary" type="button">บันทึกภาพหัวเว็บ</button>
-      </div>
     </div>
   </div>
 
-  <!-- Modal 3: Folder Importer (100% Real Filenames) & Backup -->
+  <!-- Modal 3: Settings & Backup -->
   <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
     <div class="modal">
       <div class="modal-header">
-        <h3>ตัวช่วยดึงทั้งโฟลเดอร์ + ชื่อตรง Drive 100% &amp; สำรองข้อมูล</h3>
+        <h3>ตั้งค่า &amp; สำรองข้อมูล</h3>
         <button class="mini-btn" type="button" data-close-modal="settingsModal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
       </div>
       <div class="modal-body">
         <div class="info-callout">
-          <strong>วิธีดึงภาพทั้งโฟลเดอร์ Google Drive พร้อมชื่อไฟล์ตรง 100% (เร็วที่สุด ไม่ต้องรอ Proxy):</strong><br />
-          1. เปิดหน้าโฟลเดอร์ Google Drive แล้วเลื่อนลงให้ครบทุกภาพ<br />
-          2. กดปุ่ม <strong>"คัดลอกโค้ดดึงภาพ"</strong> ด้านล่าง<br />
-          3. ในหน้า Google Drive กด <code>F12</code> &rarr; แท็บ <strong>Console</strong> &rarr; วางโค้ดแล้วกด <code>Enter</code> (ถ้าเบราว์เซอร์ถามให้พิมพ์ <code>allow pasting</code> ก่อน 1 ครั้ง)<br />
-          4. ระบบจะคัดลอกลิงก์ + ชื่อไฟล์จริงทุกภาพลงคลิปบอร์ดอัตโนมัติ &rarr; กลับมาวางในช่อง <strong>Drive Spot</strong> ได้เลย!
+          <strong>ดึงทั้งโฟลเดอร์พร้อมชื่อจริง 100%:</strong> เปิดหน้าโฟลเดอร์ Drive &rarr; กด <code>F12</code> แท็บ Console &rarr; วางโค้ดด้านล่างแล้วกด Enter &rarr; นำมาวางในช่องนำเข้า
         </div>
 
         <div class="field-group">
           <div class="field-label">
-            <span>โค้ดดึงภาพทั้งโฟลเดอร์พร้อมชื่อไฟล์จริงจากหน้า Drive</span>
-            <button id="btnCopyExtractSnippet" class="btn btn-primary btn-sm" type="button">คัดลอกโค้ดดึงภาพ</button>
+            <span>โค้ดดึงภาพจากหน้า Google Drive</span>
+            <button id="btnCopyExtractSnippet" class="btn btn-primary btn-sm" type="button">คัดลอกโค้ด</button>
           </div>
           <div id="folderExtractSnippet" class="code-snippet-box"></div>
         </div>
 
-        <hr style="border:none; border-top:1px solid var(--glass-border-soft);" />
-
         <div class="field-group">
-          <label class="field-label" for="driveApiKeyInput">Google Drive API Key (ทางเลือกเสริมสำหรับดึงชื่อ/โฟลเดอร์อัตโนมัติ 100%)</label>
+          <label class="field-label" for="driveApiKeyInput">Google Drive API Key (ไม่บังคับ)</label>
           <div class="input-row">
-            <input id="driveApiKeyInput" class="text-input" type="password" placeholder="ใส่ API Key (ไม่บังคับ หากใช้ตัวช่วยด้านบน)" />
+            <input id="driveApiKeyInput" class="text-input" type="password" placeholder="ใส่ API Key" />
             <button id="btnSaveApiKey" class="btn btn-glass btn-sm" type="button">บันทึก</button>
           </div>
         </div>
 
         <div class="field-group">
-          <label class="field-label">สำรองข้อมูล / ย้ายอัลบั้ม (ไฟล์ .json)</label>
+          <label class="field-label">สำรอง / นำเข้าอัลบั้ม (.json)</label>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button id="btnExportJson" class="btn btn-glass btn-sm" type="button">ส่งออกไฟล์ .json</button>
-            <button id="btnImportJson" class="btn btn-glass btn-sm" type="button">นำเข้าไฟล์ .json</button>
+            <button id="btnExportJson" class="btn btn-glass btn-sm" type="button">ส่งออก .json</button>
+            <button id="btnImportJson" class="btn btn-glass btn-sm" type="button">นำเข้า .json</button>
             <input id="jsonFileInput" type="file" accept=".json" class="hidden" />
           </div>
         </div>
@@ -2064,7 +2043,7 @@
       </div>
       <div class="modal-footer">
         <button class="btn btn-glass" type="button" data-close-modal="renameModal">ยกเลิก</button>
-        <button id="btnSaveRename" class="btn btn-primary" type="button">บันทึกชื่อ</button>
+        <button id="btnSaveRename" class="btn btn-primary" type="button">บันทึก</button>
       </div>
     </div>
   </div>
@@ -2073,18 +2052,15 @@
   <div id="downloadModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
     <div class="modal">
       <div class="modal-header">
-        <h3>ดาวน์โหลดภาพต้นฉบับ 100%</h3>
+        <h3>ดาวน์โหลดภาพต้นฉบับ</h3>
         <button class="mini-btn" type="button" data-close-modal="downloadModal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
       </div>
       <div class="modal-body">
-        <div class="info-callout">
-          ทุกไฟล์จะดาวน์โหลดตรงจาก Google Drive / แหล่งต้นทางโดยไม่ลดความละเอียด ความคมชัดอยู่ครบ 100%
-        </div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
           <button id="btnStartBatchAll" class="btn btn-primary btn-sm" type="button">ดาวน์โหลดทั้งหมด</button>
-          <button id="btnStartBatchFav" class="btn btn-glass btn-sm" type="button">ดาวน์โหลดเฉพาะที่ถูกใจ</button>
+          <button id="btnStartBatchFav" class="btn btn-glass btn-sm" type="button">เฉพาะที่ถูกใจ</button>
         </div>
         <div id="downloadQueueList" class="download-queue-list"></div>
       </div>
@@ -2098,12 +2074,13 @@
   <div id="toastStack" class="toast-stack"></div>
 
 <!-- ========== สิ้นสุดครึ่งแรก (พิมพ์ "ต่ออีกครึ่ง" เพื่อรับส่วน <script> จนจบไฟล์) ========== -->
+
     <script>
     (() => {
       'use strict';
 
       /* ======================================================================
-       * 1. FAST PARALLEL PROXY & METADATA ENGINE (Never Hangs)
+       * 1. FAST PARALLEL PROXY & METADATA ENGINE
        * ====================================================================== */
       function raceFirstValid(promises) {
         return new Promise((resolve, reject) => {
@@ -2167,7 +2144,7 @@
       }
 
       /* ======================================================================
-       * 2. CONSOLE FOLDER EXTRACTOR SNIPPET (100% Keyless + Exact Filenames)
+       * 2. CONSOLE FOLDER EXTRACTOR SNIPPET (Available inside Settings Modal)
        * ====================================================================== */
       const DRIVE_CONSOLE_SNIPPET = `(()=>{const root=document.querySelector('[role="main"]')||document;const nodes=[...root.querySelectorAll('[data-id]')];const seen=new Set();const lines=[];for(const el of nodes){const id=el.getAttribute('data-id')||'';if(!/^[a-zA-Z0-9_-]{20,60}$/.test(id)||seen.has(id))continue;if(el.getAttribute('data-target')==='folder')continue;const aria=(el.getAttribute('aria-label')||'').toLowerCase();if(aria.includes('folder')||aria.includes('โฟลเดอร์'))continue;const tipEl=el.querySelector('[data-tooltip]');let name=(tipEl&&tipEl.getAttribute('data-tooltip'))||(el.querySelector('.KL4NAf,.Q5txwe')&&el.querySelector('.KL4NAf,.Q5txwe').textContent)||el.getAttribute('aria-label')||'';name=name.replace(/\\s+(Image|รูปภาพ|JPEG|PNG|JPG|HEIC|RAW).*$/i,'').trim().split('\\n')[0].trim();if(!name||/\\.(pdf|docx?|xlsx?|pptx?|zip|rar|mp4|mov|avi|mp3)$/i.test(name))continue;seen.add(id);lines.push('https://drive.google.com/file/d/'+id+'/view | '+name);}const out=lines.join('\\n');if(!out){console.warn('ไม่พบไฟล์ภาพ ลองเลื่อนหน้า Drive ให้โหลดภาพก่อนครับ');return;}try{copy(out);}catch(e){}if(navigator.clipboard){navigator.clipboard.writeText(out).catch(()=>{});}console.log('%cคัดลอกสำเร็จ '+lines.length+' ภาพพร้อมชื่อไฟล์จริง! นำไปวางใน Drive Spot ได้เลย','color:#10b981;font-weight:bold;font-size:14px');return out;})();`;
 
@@ -2318,12 +2295,12 @@
       }
 
       /* ======================================================================
-       * 4. ZERO-DELAY IMAGE CACHE & SMART PRELOADER
+       * 4. ZERO-DELAY IMAGE CACHE & PROACTIVE PRELOADER
        * ====================================================================== */
-      const resolvedThumbCache = new Map();    // key -> working low/mid-res URL
-      const resolvedHighResCache = new Map();  // key -> working high-res URL (already decoded in memory)
-      const inFlightPreloads = new Map();      // key -> Promise<string|null>
-      const retainedImageObjs = new Map();     // key -> Image() kept alive for instant paint
+      const resolvedThumbCache = new Map();
+      const resolvedHighResCache = new Map();
+      const inFlightPreloads = new Map();
+      const retainedImageObjs = new Map();
 
       function preloadPhotoResolution(photo, highRes = true) {
         const key = photoCacheKey(photo);
@@ -2356,8 +2333,7 @@
             cache.set(key, loadedUrl);
             if (!resolvedThumbCache.has(key)) resolvedThumbCache.set(key, loadedUrl);
             retainedImageObjs.set(flightKey, img);
-            // Keep memory bounded (~60 images max)
-            if (retainedImageObjs.size > 60) {
+            if (retainedImageObjs.size > 72) {
               const firstKey = retainedImageObjs.keys().next().value;
               retainedImageObjs.delete(firstKey);
             }
@@ -2375,7 +2351,7 @@
 
       function preloadLightboxNeighbors(list, currentIndex) {
         if (!list.length) return;
-        const offsets = [1, -1, 2, -2];
+        const offsets = [1, -1, 2, -2, 3, -3];
         const seenIdx = new Set([currentIndex]);
         for (const offset of offsets) {
           const idx = (currentIndex + offset + list.length) % list.length;
@@ -2391,32 +2367,29 @@
       /* ======================================================================
        * 5. STATE & STORAGE
        * ====================================================================== */
-      const STORAGE_KEY = 'drivespot_album_v6';
-      const LEGACY_KEYS = ['drivespot_album_v5', 'drivespot_album_v4', 'drivespot_album_v3'];
-      const THEME_KEY = 'drivespot_theme_manual';
+      const STORAGE_KEY = 'drivespot_album_v7';
+      const LEGACY_KEYS = ['drivespot_album_v6', 'drivespot_album_v5', 'drivespot_album_v4', 'drivespot_album_v3'];
       const APIKEY_STORAGE = 'drivespot_gd_apikey';
       const BASEURL_STORAGE = 'drivespot_custom_baseurl';
 
       const DEFAULT_COVER = {
         enabled: false,
         url: '',
-        x: 0,      // % horizontal shift
-        y: 0,      // % vertical shift
-        scale: 1   // 1.0 - 2.8 zoom
+        x: 0,
+        y: 0,
+        scale: 1
       };
 
       const state = {
         title: 'อัลบั้มภาพถ่ายของฉัน',
-        subtitle: 'คลิกที่ภาพเพื่อขยายดูรายละเอียด หรือกดดาวน์โหลดเพื่อรับไฟล์ต้นฉบับ 100%',
-        photos: [], // { uid, source, id, name, fav, useIframe, needsMeta }
+        subtitle: 'คลิกที่ภาพเพื่อขยายหรือดาวน์โหลดต้นฉบับ',
+        photos: [],
         linkedFolderId: null,
         cover: { ...DEFAULT_COVER },
-        coverDraft: { ...DEFAULT_COVER },
         isReadOnly: false,
         isPreviewingShare: false,
         layout: 'masonry',
         filter: 'all',
-        search: '',
         lightboxIndex: -1,
         lbRenderToken: 0,
         zoom: 1,
@@ -2432,14 +2405,21 @@
         return state.isReadOnly || state.isPreviewingShare;
       }
 
+      function normalizeLayout(val) {
+        return val === 'grid' ? 'grid' : 'masonry';
+      }
+
       /* ======================================================================
        * 6. DOM REFERENCES (Matched 100% to Part 1 HTML)
        * ====================================================================== */
       const $ = (id) => document.getElementById(id);
       const els = {
         pageHeroBackdrop: $('pageHeroBackdrop'),
-        heroBgImgSharp: $('heroBgImgSharp'),
-        heroBgImgBlur: $('heroBgImgBlur'),
+        heroBgImg: $('heroBgImg'),
+
+        topbarHoverZone: $('topbarHoverZone'),
+        topbarPeekPill: $('topbarPeekPill'),
+        topbarWrap: $('topbarWrap'),
 
         previewBanner: $('previewBanner'),
         btnExitPreview: $('btnExitPreview'),
@@ -2450,7 +2430,6 @@
         btnDownloadBatch: $('btnDownloadBatch'),
         btnOpenShare: $('btnOpenShare'),
         btnSettings: $('btnSettings'),
-        themeToggle: $('themeToggle'),
 
         heroWrapper: $('heroWrapper'),
         albumTitle: $('albumTitle'),
@@ -2462,23 +2441,21 @@
         statFav: $('statFav'),
 
         pastePanel: $('pastePanel'),
-        btnFolderHelper: $('btnFolderHelper'),
-        btnRefreshNames: $('btnRefreshNames'),
         linkInput: $('linkInput'),
+        pasteVisualHint: $('pasteVisualHint'),
         btnAddLinks: $('btnAddLinks'),
         btnPasteClipboard: $('btnPasteClipboard'),
         importLoadingBar: $('importLoadingBar'),
         importLoadingText: $('importLoadingText'),
         detectedStatus: $('detectedStatus'),
 
-        searchInput: $('searchInput'),
+        mainToolbar: $('mainToolbar'),
         favFilterGroup: $('favFilterGroup'),
         filterAll: $('filterAll'),
         filterFav: $('filterFav'),
         btnExportFavs: $('btnExportFavs'),
         layoutMasonry: $('layoutMasonry'),
         layoutGrid: $('layoutGrid'),
-        layoutList: $('layoutList'),
         btnClearAlbum: $('btnClearAlbum'),
         galleryContainer: $('galleryContainer'),
 
@@ -2516,8 +2493,9 @@
         btnShortenUrl: $('btnShortenUrl'),
         btnDownloadQr: $('btnDownloadQr'),
 
-        // Interactive Cover Backdrop Modal
+        // Cover Modal (Auto-Save + Header Inline Switch)
         coverModal: $('coverModal'),
+        btnCloseCoverModal: $('btnCloseCoverModal'),
         coverEnabledToggle: $('coverEnabledToggle'),
         coverUrlInput: $('coverUrlInput'),
         btnClearCoverUrl: $('btnClearCoverUrl'),
@@ -2525,8 +2503,7 @@
         coverPickerGrid: $('coverPickerGrid'),
         coverPreviewStage: $('coverPreviewStage'),
         coverPreviewBackdrop: $('coverPreviewBackdrop'),
-        coverPreviewImgSharp: $('coverPreviewImgSharp'),
-        coverPreviewImgBlur: $('coverPreviewImgBlur'),
+        coverPreviewImg: $('coverPreviewImg'),
         coverPreviewTitle: $('coverPreviewTitle'),
         coverPreviewSub: $('coverPreviewSub'),
         coverPreviewEmpty: $('coverPreviewEmpty'),
@@ -2535,9 +2512,8 @@
         btnCoverZoomIn: $('btnCoverZoomIn'),
         coverZoomVal: $('coverZoomVal'),
         btnCoverResetPos: $('btnCoverResetPos'),
-        btnSaveCoverSettings: $('btnSaveCoverSettings'),
 
-        // Settings & Folder Helper Modal
+        // Settings Modal
         settingsModal: $('settingsModal'),
         btnCopyExtractSnippet: $('btnCopyExtractSnippet'),
         folderExtractSnippet: $('folderExtractSnippet'),
@@ -2562,7 +2538,70 @@
       };
 
       /* ======================================================================
-       * 7. UTILITIES (Toast, Clipboard, Payload Codec, Link Parser)
+       * 7. TOP ISLAND CONTROLLER
+       *    - Always visible in Edit Mode
+       *    - Auto-hides upward ONLY in Viewer & Preview Modes
+       * ====================================================================== */
+      let topbarHideTimer = null;
+      let isMouseInsideTopbar = false;
+
+      function openTopbar() {
+        if (!isViewerActive() || state.lightboxIndex !== -1) return;
+        clearTimeout(topbarHideTimer);
+        document.body.classList.add('topbar-open');
+      }
+
+      function scheduleCloseTopbar(delay = 240) {
+        if (!isViewerActive()) return;
+        clearTimeout(topbarHideTimer);
+        topbarHideTimer = setTimeout(() => {
+          if (!isMouseInsideTopbar && isViewerActive()) {
+            document.body.classList.remove('topbar-open');
+          }
+        }, delay);
+      }
+
+      function initAutoHideTopbar() {
+        window.addEventListener('mousemove', (e) => {
+          if (!isViewerActive() || state.lightboxIndex !== -1) return;
+          const isOpen = document.body.classList.contains('topbar-open');
+          if (e.clientY <= 22) {
+            openTopbar();
+          } else if (isOpen && !isMouseInsideTopbar && e.clientY > 96) {
+            scheduleCloseTopbar(200);
+          }
+        }, { passive: true });
+
+        els.topbarHoverZone.addEventListener('mouseenter', openTopbar);
+        els.topbarPeekPill.addEventListener('mouseenter', openTopbar);
+        els.topbarPeekPill.addEventListener('click', (e) => {
+          e.stopPropagation();
+          openTopbar();
+        });
+
+        els.topbarWrap.addEventListener('mouseenter', () => {
+          if (!isViewerActive()) return;
+          isMouseInsideTopbar = true;
+          openTopbar();
+        });
+
+        els.topbarWrap.addEventListener('mouseleave', () => {
+          if (!isViewerActive()) return;
+          isMouseInsideTopbar = false;
+          scheduleCloseTopbar(260);
+        });
+
+        document.addEventListener('pointerdown', (e) => {
+          if (!isViewerActive() || !document.body.classList.contains('topbar-open')) return;
+          if (!els.topbarWrap.contains(e.target) && e.target !== els.topbarPeekPill) {
+            isMouseInsideTopbar = false;
+            document.body.classList.remove('topbar-open');
+          }
+        });
+      }
+
+      /* ======================================================================
+       * 8. UTILITIES
        * ====================================================================== */
       function uid() {
         return Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
@@ -2579,6 +2618,12 @@
           .replace(/>/g, '&gt;')
           .replace(/"/g, '&quot;')
           .replace(/'/g, '&#39;');
+      }
+
+      function syncPasteHint() {
+        const hasText = els.linkInput.value.length > 0;
+        const isFocused = document.activeElement === els.linkInput;
+        els.pasteVisualHint.classList.toggle('hidden-hint', hasText || isFocused);
       }
 
       function showToast(message, type = 'info', action = null) {
@@ -2603,17 +2648,18 @@
         setTimeout(() => {
           toast.style.opacity = '0';
           toast.style.transform = 'translateY(8px)';
-          toast.style.transition = 'all 0.2s ease';
-          setTimeout(() => toast.remove(), 220);
-        }, action ? 6500 : 3800);
+          toast.style.transition = 'all 0.18s ease';
+          setTimeout(() => toast.remove(), 200);
+        }, action ? 6000 : 3200);
       }
 
       function setLoading(show, text = '') {
         els.importLoadingBar.classList.toggle('hidden', !show);
         if (text) els.importLoadingText.textContent = text;
+        syncHeroBackdropHeight();
       }
 
-      async function copyText(text, successMsg = 'คัดลอกเรียบร้อยแล้ว') {
+      async function copyText(text, successMsg = 'คัดลอกแล้ว') {
         try {
           await navigator.clipboard.writeText(text);
           showToast(successMsg, 'success');
@@ -2752,7 +2798,7 @@
               if (files.length) return { files, folders };
             }
           } catch {
-            // continue parsing as plain text
+            // continue
           }
         }
 
@@ -2811,7 +2857,7 @@
       }
 
       /* ======================================================================
-       * 8. FAST GOOGLE DRIVE FOLDER & REAL FILENAME RESOLVER
+       * 9. GOOGLE DRIVE FOLDER & REAL FILENAME RESOLVER
        * ====================================================================== */
       function decodeHtmlEntities(str) {
         const ta = document.createElement('textarea');
@@ -2954,7 +3000,7 @@
 
       async function importDriveFolder(folderId, isSharedLoad = false) {
         const apiKey = localStorage.getItem(APIKEY_STORAGE) || '';
-        setLoading(true, 'กำลังดึงภาพทั้งหมดและชื่อไฟล์จริงจากโฟลเดอร์ Google Drive...');
+        setLoading(true, 'กำลังนำเข้าภาพจากโฟลเดอร์...');
 
         try {
           let result = null;
@@ -2972,9 +3018,9 @@
 
           if (!result || !result.items.length) {
             showToast(
-              'Google Drive บล็อกการดึงโฟลเดอร์ตรง — กดใช้ "ตัวช่วยดึงทั้งโฟลเดอร์ + ชื่อตรง 100%" แทนได้เลย',
+              'ดึงโฟลเดอร์ตรงไม่สำเร็จ — ใช้โค้ดในหน้าตั้งค่า (ไอคอนฟันเฟือง) แทนได้ครับ',
               'error',
-              { label: 'เปิดตัวช่วย', onClick: () => openSettingsModal() }
+              { label: 'เปิดตั้งค่า', onClick: () => openSettingsModal() }
             );
             return 0;
           }
@@ -2992,9 +3038,9 @@
         } catch {
           setLoading(false);
           showToast(
-            'ดึงโฟลเดอร์โดยตรงไม่สำเร็จ — แนะนำใช้ "ตัวช่วยดึงทั้งโฟลเดอร์ + ชื่อตรง 100%"',
+            'ดึงโฟลเดอร์ไม่สำเร็จ — เปิดตั้งค่าเพื่อคัดลอกโค้ดดึงภาพได้ครับ',
             'error',
-            { label: 'เปิดตัวช่วย', onClick: () => openSettingsModal() }
+            { label: 'เปิดตั้งค่า', onClick: () => openSettingsModal() }
           );
           return 0;
         }
@@ -3038,28 +3084,28 @@
 
         const racers = [
           async () => {
-            const res = await fetchWithTimeout(`https://api.microlink.io/?url=${encodeURIComponent(viewUrl)}`, 4500);
+            const res = await fetchWithTimeout(`https://api.microlink.io/?url=${encodeURIComponent(viewUrl)}`, 4200);
             const json = await res.json();
             const title = sanitizeDriveTitle(json?.data?.title);
             if (title) return title;
             throw new Error('No title');
           },
           async () => {
-            const res = await fetchWithTimeout(`https://api.allorigins.win/get?url=${encodeURIComponent(viewUrl)}`, 4500);
+            const res = await fetchWithTimeout(`https://api.allorigins.win/get?url=${encodeURIComponent(viewUrl)}`, 4200);
             const data = await res.json();
             const name = extractFilenameFromDriveHtml(data?.contents || '');
             if (name) return name;
             throw new Error('No title');
           },
           async () => {
-            const res = await fetchWithTimeout(`https://corsproxy.io/?url=${encodeURIComponent(dlUrl)}`, 4500);
+            const res = await fetchWithTimeout(`https://corsproxy.io/?url=${encodeURIComponent(dlUrl)}`, 4200);
             const html = await res.text();
             const name = extractFilenameFromDriveHtml(html);
             if (name) return name;
             throw new Error('No title');
           },
           async () => {
-            const res = await fetchWithTimeout(`https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(viewUrl)}`, 4500);
+            const res = await fetchWithTimeout(`https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(viewUrl)}`, 4200);
             const html = await res.text();
             const name = extractFilenameFromDriveHtml(html);
             if (name) return name;
@@ -3074,20 +3120,11 @@
         }
       }
 
-      async function resolvePendingDriveNames(photosToResolve, forceFallbackNames = false, showFeedback = false) {
-        const queue = photosToResolve.filter((p) => {
-          if (p.source !== 'gd') return false;
-          if (p.needsMeta) return true;
-          if (forceFallbackNames && (/^Drive_[a-zA-Z0-9_-]{6,}/.test(p.name) || p.name === 'กำลังดึงชื่อไฟล์...')) {
-            return true;
-          }
-          return false;
-        });
-
-        if (!queue.length) return { updated: 0, failed: 0 };
+      async function resolvePendingDriveNames(photosToResolve) {
+        const queue = photosToResolve.filter((p) => p.source === 'gd' && p.needsMeta);
+        if (!queue.length) return;
 
         let updated = 0;
-        let failed = 0;
         let consecutiveFails = 0;
         let aborted = false;
         const concurrency = 4;
@@ -3097,15 +3134,7 @@
           while (idx < queue.length) {
             const target = queue[idx++];
             target.needsMeta = false;
-
-            if (aborted) {
-              if (target.name === 'กำลังดึงชื่อไฟล์...') {
-                target.name = `Drive_${target.id.slice(0, 8)}`;
-              }
-              failed++;
-              updatePhotoNameInDom(target);
-              continue;
-            }
+            if (aborted) continue;
 
             try {
               const realName = await fetchRealDriveFilenameFast(target.id);
@@ -3113,45 +3142,20 @@
                 target.name = realName;
                 updated++;
                 consecutiveFails = 0;
+                updatePhotoNameInDom(target);
               } else {
-                if (target.name === 'กำลังดึงชื่อไฟล์...') {
-                  target.name = `Drive_${target.id.slice(0, 8)}`;
-                }
-                failed++;
                 consecutiveFails++;
               }
             } catch {
-              if (target.name === 'กำลังดึงชื่อไฟล์...') {
-                target.name = `Drive_${target.id.slice(0, 8)}`;
-              }
-              failed++;
               consecutiveFails++;
             }
 
-            if (consecutiveFails >= 3 && updated === 0) {
-              aborted = true;
-            }
-
-            updatePhotoNameInDom(target);
+            if (consecutiveFails >= 3 && updated === 0) aborted = true;
           }
         }
 
         await Promise.all(Array.from({ length: Math.min(concurrency, queue.length) }, worker));
-        saveLocalDraft();
-
-        if (showFeedback) {
-          if (updated > 0) {
-            showToast(`ซิงก์ชื่อไฟล์ตรงกับ Drive สำเร็จ ${updated} ภาพ`, 'success');
-          } else if (failed > 0) {
-            showToast(
-              'เบราว์เซอร์ถูก Google Drive จำกัดการอ่านชื่อไฟล์ผ่านลิงก์เดี่ยว — ใช้ "ตัวช่วยดึงทั้งโฟลเดอร์ + ชื่อตรง 100%" จะได้ชื่อตรงทุกภาพทันที',
-              'info',
-              { label: 'ดูวิธีทำ', onClick: () => openSettingsModal() }
-            );
-          }
-        }
-
-        return { updated, failed };
+        if (updated > 0) saveLocalDraft();
       }
 
       function updatePhotoNameInDom(photo) {
@@ -3169,7 +3173,7 @@
       }
 
       /* ======================================================================
-       * 9. ALBUM MUTATIONS & PERSISTENCE
+       * 10. ALBUM MUTATIONS & PERSISTENCE
        * ====================================================================== */
       function saveLocalDraft() {
         if (state.isReadOnly) return;
@@ -3179,7 +3183,7 @@
             subtitle: state.subtitle,
             linkedFolderId: state.linkedFolderId,
             cover: state.cover,
-            layout: state.layout,
+            layout: normalizeLayout(state.layout),
             photos: state.photos.map(({ uid, source, id, name, fav }) => ({ uid, source, id, name, fav }))
           }));
         } catch {
@@ -3199,9 +3203,9 @@
           if (!raw) return false;
           const data = JSON.parse(raw);
           state.title = data.title || 'อัลบั้มภาพถ่ายของฉัน';
-          state.subtitle = data.subtitle || 'คลิกที่ภาพเพื่อขยายดูรายละเอียด หรือกดดาวน์โหลดเพื่อรับไฟล์ต้นฉบับ 100%';
+          state.subtitle = data.subtitle !== undefined ? data.subtitle : 'คลิกที่ภาพเพื่อขยายหรือดาวน์โหลดต้นฉบับ';
           state.linkedFolderId = data.linkedFolderId || null;
-          state.layout = data.layout || 'masonry';
+          state.layout = normalizeLayout(data.layout);
           state.cover = {
             enabled: Boolean(data.cover?.enabled),
             url: data.cover?.url || '',
@@ -3262,16 +3266,16 @@
           if (!silent) {
             showToast(
               skipped > 0
-                ? `เพิ่มภาพสำเร็จ ${added} ภาพ (ข้ามลิงก์ซ้ำ ${skipped} รายการ)`
-                : `เพิ่มภาพเข้าแกลเลอรีสำเร็จ ${added} ภาพ`,
+                ? `นำเข้าสำเร็จ ${added} ภาพ (ข้ามซ้ำ ${skipped})`
+                : `นำเข้าสำเร็จ ${added} ภาพ`,
               'success'
             );
           }
           if (newlyAdded.some((p) => p.needsMeta)) {
-            resolvePendingDriveNames(newlyAdded, false, false);
+            resolvePendingDriveNames(newlyAdded);
           }
         } else if (skipped > 0 && !silent) {
-          showToast(`ลิงก์ทั้ง ${skipped} รายการมีอยู่ในอัลบั้มแล้ว`, 'info');
+          showToast(`ลิงก์ทั้ง ${skipped} รายการมีอยู่แล้ว`, 'info');
         }
         return added;
       }
@@ -3279,19 +3283,20 @@
       async function handleAddFromInput() {
         const text = els.linkInput.value;
         if (!text.trim()) {
-          showToast('กรุณาวางลิงก์โฟลเดอร์ หรือ ลิงก์ภาพ Google Drive ก่อนครับ', 'error');
+          showToast('กรุณาวางลิงก์โฟลเดอร์หรือลิงก์ภาพก่อน', 'error');
           els.linkInput.focus();
           return;
         }
 
         const { files, folders } = inspectText(text);
         if (!files.length && !folders.length) {
-          showToast('ไม่พบรูปแบบลิงก์ภาพที่รองรับ กรุณาตรวจสอบลิงก์อีกครั้ง', 'error');
+          showToast('ไม่พบลิงก์ภาพที่รองรับ', 'error');
           return;
         }
 
         els.linkInput.value = '';
         els.detectedStatus.classList.add('hidden');
+        syncPasteHint();
 
         if (files.length) {
           state.linkedFolderId = null;
@@ -3313,20 +3318,18 @@
         document.body.appendChild(a);
         a.click();
         a.remove();
-        showToast(`กำลังดาวน์โหลดไฟล์ต้นฉบับ: ${photo.name}`, 'info');
+        showToast(`กำลังดาวน์โหลด: ${photo.name}`, 'info');
       }
 
       function getFilteredPhotos() {
-        const q = state.search.trim().toLowerCase();
-        return state.photos.filter((p) => {
-          if (state.filter === 'fav' && !p.fav) return false;
-          if (q && !p.name.toLowerCase().includes(q) && !p.id.toLowerCase().includes(q)) return false;
-          return true;
-        });
+        if (state.filter === 'fav') {
+          return state.photos.filter((p) => p.fav);
+        }
+        return state.photos;
       }
 
       /* ======================================================================
-       * 10. SMART IMAGE LOADER (Caches Working URL for Zero-Delay Lightbox)
+       * 11. SMART IMAGE LOADER
        * ====================================================================== */
       function attachSmartImage(imgEl, photo, highRes = false, onFinalFail = null) {
         const key = photoCacheKey(photo);
@@ -3335,7 +3338,9 @@
           : (resolvedThumbCache.get(key) || resolvedHighResCache.get(key));
 
         const adapter = getAdapter(photo.source);
-        const urls = cached ? [cached, ...adapter.getPreviewUrls(photo, highRes).filter((u) => u !== cached)] : adapter.getPreviewUrls(photo, highRes);
+        const urls = cached
+          ? [cached, ...adapter.getPreviewUrls(photo, highRes).filter((u) => u !== cached)]
+          : adapter.getPreviewUrls(photo, highRes);
         let tier = 0;
 
         imgEl.setAttribute('referrerpolicy', 'no-referrer');
@@ -3370,7 +3375,7 @@
       }
 
       /* ======================================================================
-       * 11. AMBIENT BLURRED/FADING HEADER BACKDROP & INTERACTIVE EDITOR
+       * 12. CRISP HEADER BACKDROP (Spans down to Toolbar + Auto-Save Editor)
        * ====================================================================== */
       function applyBackdropTransform(containerEl, cfg) {
         containerEl.style.setProperty('--bg-x', `${cfg.x}%`);
@@ -3378,36 +3383,43 @@
         containerEl.style.setProperty('--bg-scale', String(cfg.scale));
       }
 
-      function loadBackdropImages(sharpImg, blurImg, rawUrl) {
+      function loadCrispCoverImage(imgEl, rawUrl) {
         const item = parseAnyUrlToItem(rawUrl);
         if (!item) {
-          sharpImg.removeAttribute('src');
-          blurImg.removeAttribute('src');
+          imgEl.removeAttribute('src');
           return false;
         }
 
         const key = photoCacheKey(item);
         const cached = resolvedHighResCache.get(key) || resolvedThumbCache.get(key);
         if (cached) {
-          sharpImg.src = cached;
-          blurImg.src = cached;
+          imgEl.src = cached;
         } else {
-          attachSmartImage(sharpImg, item, true);
-          sharpImg.addEventListener('load', () => {
-            blurImg.src = sharpImg.currentSrc || sharpImg.src;
-          }, { once: true });
+          attachSmartImage(imgEl, item, true);
         }
 
-        // Upgrade silently if we only had thumb cached
         if (!resolvedHighResCache.has(key)) {
           preloadPhotoResolution(item, true).then((hiUrl) => {
             if (hiUrl && parseAnyUrlToItem(rawUrl)?.id === item.id) {
-              sharpImg.src = hiUrl;
-              blurImg.src = hiUrl;
+              imgEl.src = hiUrl;
             }
           });
         }
         return true;
+      }
+
+      /* Dynamically align backdrop bottom right across the Toolbar (All/Fav & Masonry/Grid) */
+      let backdropHeightRaf = 0;
+      function syncHeroBackdropHeight() {
+        cancelAnimationFrame(backdropHeightRaf);
+        backdropHeightRaf = requestAnimationFrame(() => {
+          if (!els.mainToolbar || !els.pageHeroBackdrop) return;
+          const tbRect = els.mainToolbar.getBoundingClientRect();
+          const targetBottom = Math.round(tbRect.bottom + window.scrollY + 12);
+          if (targetBottom > 180) {
+            els.pageHeroBackdrop.style.setProperty('--hero-backdrop-height', `${targetBottom}px`);
+          }
+        });
       }
 
       function renderHeroBackdrop() {
@@ -3420,21 +3432,34 @@
 
         if (showCover) {
           applyBackdropTransform(els.pageHeroBackdrop, c);
-          loadBackdropImages(els.heroBgImgSharp, els.heroBgImgBlur, c.url);
+          if (els.pageHeroBackdrop.dataset.loadedUrl !== c.url) {
+            els.pageHeroBackdrop.dataset.loadedUrl = c.url;
+            loadCrispCoverImage(els.heroBgImg, c.url);
+          }
+          syncHeroBackdropHeight();
         } else {
-          els.heroBgImgSharp.removeAttribute('src');
-          els.heroBgImgBlur.removeAttribute('src');
+          els.pageHeroBackdrop.dataset.loadedUrl = '';
+          els.heroBgImg.removeAttribute('src');
+        }
+      }
+
+      function commitCoverAutoSave(syncModal = true) {
+        if (!state.cover.url) state.cover.enabled = false;
+        saveLocalDraft();
+        renderHeroBackdrop();
+        if (syncModal && !els.coverModal.classList.contains('hidden')) {
+          updateCoverPreviewModalUI();
         }
       }
 
       function updateCoverPreviewModalUI() {
-        const d = state.coverDraft;
-        const item = d.url ? parseAnyUrlToItem(d.url) : null;
+        const c = state.cover;
+        const item = c.url ? parseAnyUrlToItem(c.url) : null;
         const hasImg = Boolean(item);
 
-        els.coverEnabledToggle.checked = Boolean(d.enabled);
-        els.coverZoomRange.value = String(Math.round(d.scale * 100));
-        els.coverZoomVal.textContent = `${Math.round(d.scale * 100)}%`;
+        els.coverEnabledToggle.checked = Boolean(c.enabled);
+        els.coverZoomRange.value = String(Math.round(c.scale * 100));
+        els.coverZoomVal.textContent = `${Math.round(c.scale * 100)}%`;
 
         els.coverPreviewTitle.textContent = state.title || 'อัลบั้มภาพถ่ายของฉัน';
         els.coverPreviewSub.textContent = state.subtitle || '';
@@ -3444,53 +3469,52 @@
         els.coverPreviewBackdrop.classList.toggle('hidden', !hasImg);
 
         if (hasImg) {
-          applyBackdropTransform(els.coverPreviewBackdrop, d);
-          if (els.coverPreviewBackdrop.dataset.loadedUrl !== d.url) {
-            els.coverPreviewBackdrop.dataset.loadedUrl = d.url;
-            loadBackdropImages(els.coverPreviewImgSharp, els.coverPreviewImgBlur, d.url);
+          applyBackdropTransform(els.coverPreviewBackdrop, c);
+          if (els.coverPreviewBackdrop.dataset.loadedUrl !== c.url) {
+            els.coverPreviewBackdrop.dataset.loadedUrl = c.url;
+            loadCrispCoverImage(els.coverPreviewImg, c.url);
           }
         } else {
           els.coverPreviewBackdrop.dataset.loadedUrl = '';
-          els.coverPreviewImgSharp.removeAttribute('src');
-          els.coverPreviewImgBlur.removeAttribute('src');
+          els.coverPreviewImg.removeAttribute('src');
         }
 
-        // Update picker active ring
         els.coverPickerGrid.querySelectorAll('.cover-pick-thumb').forEach((btn) => {
-          btn.classList.toggle('active', btn.dataset.url === d.url);
+          btn.classList.toggle('active', btn.dataset.url === c.url);
         });
       }
 
       function openCoverModal() {
-        state.coverDraft = { ...state.cover };
-        els.coverUrlInput.value = state.coverDraft.url || '';
+        els.coverUrlInput.value = state.cover.url || '';
         els.coverPreviewBackdrop.dataset.loadedUrl = '';
 
         if (state.photos.length) {
           els.coverPickerWrap.classList.remove('hidden');
           els.coverPickerGrid.innerHTML = '';
+          const frag = document.createDocumentFragment();
           state.photos.slice(0, 24).forEach((photo) => {
             const urlForCover = getAdapter(photo.source).getOpenSourceUrl(photo);
             const btn = document.createElement('button');
             btn.type = 'button';
-            btn.className = `cover-pick-thumb${state.coverDraft.url === urlForCover ? ' active' : ''}`;
+            btn.className = `cover-pick-thumb${state.cover.url === urlForCover ? ' active' : ''}`;
             btn.dataset.url = urlForCover;
-            btn.title = `ใช้ "${photo.name}" เป็นภาพหัวเว็บ`;
+            btn.title = photo.name;
             const img = document.createElement('img');
             img.alt = photo.name;
             attachSmartImage(img, photo, false);
             btn.appendChild(img);
             btn.addEventListener('click', () => {
-              state.coverDraft.url = urlForCover;
-              state.coverDraft.enabled = true;
-              state.coverDraft.x = 0;
-              state.coverDraft.y = 0;
-              state.coverDraft.scale = 1;
+              state.cover.url = urlForCover;
+              state.cover.enabled = true;
+              state.cover.x = 0;
+              state.cover.y = 0;
+              state.cover.scale = 1;
               els.coverUrlInput.value = urlForCover;
-              updateCoverPreviewModalUI();
+              commitCoverAutoSave(true);
             });
-            els.coverPickerGrid.appendChild(btn);
+            frag.appendChild(btn);
           });
+          els.coverPickerGrid.appendChild(frag);
         } else {
           els.coverPickerWrap.classList.add('hidden');
         }
@@ -3499,23 +3523,43 @@
         openModal('coverModal');
       }
 
-      function clampCoverPan(draft) {
-        const limit = Math.max(35, (draft.scale - 1) * 58 + 24);
-        draft.x = clamp(draft.x, -limit, limit);
-        draft.y = clamp(draft.y, -limit, limit);
+      function closeAndSaveCoverModal() {
+        if (els.coverModal.classList.contains('hidden')) return;
+        commitCoverAutoSave(false);
+        closeModal('coverModal');
+      }
+
+      function clampCoverPan(cfg) {
+        const limit = Math.max(38, (cfg.scale - 1) * 58 + 26);
+        cfg.x = clamp(cfg.x, -limit, limit);
+        cfg.y = clamp(cfg.y, -limit, limit);
       }
 
       /* ======================================================================
-       * 12. MAIN RENDER
+       * 13. MAIN RENDER (Fast DocumentFragment + Zero-Flicker Fav Updates)
        * ====================================================================== */
+      function updateStatsUI() {
+        const favCount = state.photos.filter((p) => p.fav).length;
+        els.statTotal.textContent = state.photos.length;
+        els.statFav.textContent = favCount;
+        if (favCount > 0) {
+          els.btnExportFavs.classList.remove('hidden');
+          els.btnExportFavs.textContent = `คัดลอกที่ถูกใจ (${favCount})`;
+        } else {
+          els.btnExportFavs.classList.add('hidden');
+        }
+      }
+
       function updateLayoutButtons() {
-        els.layoutMasonry.classList.toggle('active', state.layout === 'masonry');
-        els.layoutGrid.classList.toggle('active', state.layout === 'grid');
-        els.layoutList.classList.toggle('active', state.layout === 'list');
+        const layout = normalizeLayout(state.layout);
+        els.layoutMasonry.classList.toggle('active', layout === 'masonry');
+        els.layoutGrid.classList.toggle('active', layout === 'grid');
       }
 
       function enterSharePreview() {
         state.isPreviewingShare = true;
+        isMouseInsideTopbar = false;
+        document.body.classList.remove('topbar-open');
         render();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
@@ -3523,11 +3567,19 @@
       function exitSharePreview() {
         if (!state.isPreviewingShare) return;
         state.isPreviewingShare = false;
+        isMouseInsideTopbar = false;
+        document.body.classList.remove('topbar-open');
         render();
       }
 
       function updateModeUI() {
         const viewer = isViewerActive();
+
+        // Top Island: Always shown in Edit Mode; Auto-hide ONLY in Viewer & Preview
+        document.body.classList.toggle('topbar-autohide', viewer);
+        if (!viewer) {
+          document.body.classList.remove('topbar-open');
+        }
 
         els.albumTitle.value = state.title;
         els.albumSubtitle.value = state.subtitle;
@@ -3549,7 +3601,7 @@
         els.btnSettings.classList.toggle('hidden', viewer);
 
         if (state.isPreviewingShare) {
-          els.modePill.textContent = 'พรีวิวหน้าแชร์';
+          els.modePill.textContent = 'พรีวิว';
           els.modePill.className = 'mode-pill viewer';
         } else if (state.isReadOnly) {
           els.modePill.textContent = 'โหมดผู้ชม';
@@ -3564,19 +3616,9 @@
         updateLayoutButtons();
         updateModeUI();
         renderHeroBackdrop();
+        updateStatsUI();
 
         const viewer = isViewerActive();
-        const favCount = state.photos.filter((p) => p.fav).length;
-        els.statTotal.textContent = state.photos.length;
-        els.statFav.textContent = favCount;
-
-        if (favCount > 0) {
-          els.btnExportFavs.classList.remove('hidden');
-          els.btnExportFavs.textContent = `คัดลอกรายการที่ถูกใจ (${favCount})`;
-        } else {
-          els.btnExportFavs.classList.add('hidden');
-        }
-
         const filtered = getFilteredPhotos();
         els.galleryContainer.innerHTML = '';
 
@@ -3591,32 +3633,32 @@
                 </svg>
               </div>
               <h3>วางลิงก์ Google Drive เพื่อเริ่มสร้างแกลเลอรี</h3>
-              <p>วางลิงก์ภาพเดี่ยว ลิงก์โฟลเดอร์ หรือใช้ "ตัวช่วยดึงทั้งโฟลเดอร์ + ชื่อตรง 100%" เพื่อดึงภาพพร้อมชื่อไฟล์จริงครบทุกภาพ</p>
+              <p>รองรับทั้งลิงก์โฟลเดอร์และลิงก์ภาพเดี่ยว</p>
               <div class="empty-actions">
-                ${!viewer ? '<button id="btnEmptyFolderHelper" class="btn btn-primary" type="button">ตัวช่วยดึงทั้งโฟลเดอร์ + ชื่อตรง 100%</button>' : ''}
                 ${!viewer ? '<button id="btnLoadDemo" class="btn btn-glass" type="button">โหลดตัวอย่างเดโม</button>' : ''}
               </div>
             </div>
           `;
           const demoBtn = $('btnLoadDemo');
           if (demoBtn) demoBtn.addEventListener('click', loadDemoPhotos);
-          const helperBtn = $('btnEmptyFolderHelper');
-          if (helperBtn) helperBtn.addEventListener('click', openSettingsModal);
+          syncHeroBackdropHeight();
           return;
         }
 
         if (!filtered.length) {
           els.galleryContainer.innerHTML = `
             <div class="empty-state glass-surface">
-              <h3>ไม่พบภาพตามเงื่อนไขที่กรองไว้</h3>
-              <p>ลองล้างคำค้นหาหรือสลับกลับมาแสดง "ทั้งหมด"</p>
+              <h3>ยังไม่มีภาพที่กดถูกใจ</h3>
+              <p>กดปุ่มหัวใจที่ภาพเพื่อเก็บไว้ในรายการนี้</p>
             </div>
           `;
+          syncHeroBackdropHeight();
           return;
         }
 
         const wrapper = document.createElement('div');
-        wrapper.className = `gallery-${state.layout}`;
+        wrapper.className = `gallery-${normalizeLayout(state.layout)}`;
+        const frag = document.createDocumentFragment();
 
         filtered.forEach((photo) => {
           const adapter = getAdapter(photo.source);
@@ -3656,9 +3698,9 @@
                   <line x1="12" y1="16" x2="12.01" y2="16"></line>
                 </svg>
                 <div class="photo-error-title">โหลดพรีวิวไม่สำเร็จ</div>
-                <div class="photo-error-desc">ตรวจสอบว่าเปิดแชร์เป็น "ทุกคนที่มีลิงก์" แล้ว หรือไฟล์นี้อาจเป็น RAW/HEIC</div>
+                <div class="photo-error-desc">ตรวจสอบการแชร์เป็น "ทุกคนที่มีลิงก์"</div>
                 <div class="photo-error-actions">
-                  ${iframeUrl ? '<button class="btn btn-primary btn-sm" data-action="iframe" type="button">เปิดผ่าน Drive Preview</button>' : ''}
+                  ${iframeUrl ? '<button class="btn btn-primary btn-sm" data-action="iframe" type="button">Drive Preview</button>' : ''}
                   <button class="btn btn-glass btn-sm" data-action="retry" type="button">ลองใหม่</button>
                 </div>
               `;
@@ -3678,7 +3720,6 @@
             media.appendChild(skeleton);
             media.appendChild(img);
 
-            // Warm up Hi-Res on hover so even the first click opens at 0ms full crispness
             media.addEventListener('pointerenter', () => {
               preloadPhotoResolution(photo, true);
             }, { passive: true });
@@ -3704,13 +3745,13 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               </button>
               ${!viewer ? `
-                <button class="mini-btn" data-action="setcover" type="button" title="ตั้งเป็นภาพพื้นหลังหัวเว็บ">
+                <button class="mini-btn" data-action="setcover" type="button" title="ตั้งเป็นภาพหัวเว็บ">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"></rect><line x1="3" y1="9" x2="21" y2="9"></line></svg>
                 </button>
                 <button class="mini-btn" data-action="rename" type="button" title="แก้ไขชื่อภาพ">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg>
                 </button>
-                <button class="mini-btn del-btn" data-action="delete" type="button" title="ลบภาพนี้">
+                <button class="mini-btn del-btn" data-action="delete" type="button" title="ลบภาพ">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path></svg>
                 </button>
               ` : ''}
@@ -3719,22 +3760,35 @@
 
           footer.addEventListener('click', (e) => {
             const btn = e.target.closest('[data-action]');
-            if (btn) handleCardAction(btn.dataset.action, photo);
+            if (btn) handleCardAction(btn.dataset.action, photo, card);
           });
 
           card.appendChild(media);
           card.appendChild(footer);
-          wrapper.appendChild(card);
+          frag.appendChild(card);
         });
 
+        wrapper.appendChild(frag);
         els.galleryContainer.appendChild(wrapper);
+        syncHeroBackdropHeight();
       }
 
-      function handleCardAction(action, photo) {
+      function handleCardAction(action, photo, cardEl = null) {
         if (action === 'fav') {
           photo.fav = !photo.fav;
           saveLocalDraft();
-          render();
+          if (state.filter === 'all' && cardEl) {
+            cardEl.classList.toggle('is-fav', photo.fav);
+            const favBtn = cardEl.querySelector('[data-action="fav"]');
+            if (favBtn) {
+              favBtn.classList.toggle('fav-active', photo.fav);
+              const svg = favBtn.querySelector('svg');
+              if (svg) svg.setAttribute('fill', photo.fav ? 'currentColor' : 'none');
+            }
+            updateStatsUI();
+          } else {
+            render();
+          }
           if (state.lightboxIndex !== -1) updateLightboxUI();
         } else if (action === 'download') {
           triggerLosslessDownload(photo);
@@ -3747,12 +3801,12 @@
           saveLocalDraft();
           renderHeroBackdrop();
           window.scrollTo({ top: 0, behavior: 'smooth' });
-          showToast(`ตั้ง "${photo.name}" เป็นภาพพื้นหลังหัวเว็บแล้ว`, 'success');
+          showToast(`ตั้ง "${photo.name}" เป็นภาพหัวเว็บแล้ว`, 'success');
         } else if (action === 'rename') {
           state.renameUid = photo.uid;
           els.renameInput.value = photo.name;
           openModal('renameModal');
-          setTimeout(() => els.renameInput.focus(), 50);
+          setTimeout(() => els.renameInput.focus(), 40);
         } else if (action === 'delete') {
           const idx = state.photos.findIndex((p) => p.uid === photo.uid);
           if (idx === -1) return;
@@ -3761,7 +3815,7 @@
           state.lastDeleted = { item: removed, index: idx };
           saveLocalDraft();
           render();
-          showToast(`ลบ "${removed.name}" ออกจากแกลเลอรีแล้ว`, 'info', {
+          showToast(`ลบ "${removed.name}" แล้ว`, 'info', {
             label: 'เลิกทำ',
             onClick: () => {
               if (!state.lastDeleted) return;
@@ -3775,12 +3829,13 @@
       }
 
       /* ======================================================================
-       * 13. ZERO-DELAY LIGHTBOX (Instant Paint + Silent Hi-Res Swap + Preload)
+       * 14. ZERO-DELAY LIGHTBOX (0ms Paint + Background Hi-Res + Preload)
        * ====================================================================== */
       function openLightbox(photoUid) {
         const list = getFilteredPhotos();
         const idx = list.findIndex((p) => p.uid === photoUid);
         if (idx === -1) return;
+        document.body.classList.remove('topbar-open');
         state.lightboxIndex = idx;
         state.lbIframeMode = Boolean(list[idx].useIframe);
         resetZoom();
@@ -3806,12 +3861,13 @@
       }
 
       function applyTransform() {
-        els.lbImg.style.transform = `translate(${state.panX}px, ${state.panY}px) scale(${state.zoom})`;
+        els.lbImg.style.transform = `translate3d(${state.panX}px, ${state.panY}px, 0) scale(${state.zoom})`;
         els.lbZoomReset.textContent = `${Math.round(state.zoom * 100)}%`;
       }
 
       function renderFilmstrip(list) {
         els.lbFilmstrip.innerHTML = '';
+        const frag = document.createDocumentFragment();
         list.forEach((photo, idx) => {
           const thumb = document.createElement('div');
           thumb.className = `lb-thumb${idx === state.lightboxIndex ? ' active' : ''}`;
@@ -3825,8 +3881,9 @@
             resetZoom();
             updateLightboxUI();
           });
-          els.lbFilmstrip.appendChild(thumb);
+          frag.appendChild(thumb);
         });
+        els.lbFilmstrip.appendChild(frag);
       }
 
       function updateLightboxUI() {
@@ -3860,7 +3917,6 @@
           const hiCached = resolvedHighResCache.get(key);
           const thumbCached = resolvedThumbCache.get(key);
 
-          // STEP 1: 0ms Instant Swap using already-decoded cache (never blank/waiting)
           if (hiCached) {
             els.lbImg.onload = null;
             els.lbImg.onerror = null;
@@ -3869,14 +3925,12 @@
             els.lbImg.onload = null;
             els.lbImg.onerror = null;
             els.lbImg.src = thumbCached;
-            // STEP 2: Silently upgrade to full Hi-Res in background without flicker
             preloadPhotoResolution(photo, true).then((hiUrl) => {
               if (token === state.lbRenderToken && hiUrl && !state.lbIframeMode) {
                 els.lbImg.src = hiUrl;
               }
             });
           } else {
-            // Fallback if opened before card finished loading
             const fastUrls = adapter.getPreviewUrls(photo, false);
             els.lbImg.src = fastUrls[0];
             preloadPhotoResolution(photo, true).then((hiUrl) => {
@@ -3891,7 +3945,6 @@
           }
         }
 
-        // STEP 3: Aggressively preload Left & Right neighbors so next clicks are 0ms
         preloadLightboxNeighbors(list, state.lightboxIndex);
 
         els.lbFilmstrip.querySelectorAll('.lb-thumb').forEach((el, i) => {
@@ -3911,7 +3964,7 @@
       }
 
       /* ======================================================================
-       * 14. SHARE MODAL (GitHub Pages Ready + Scannable SVG QR + Shortener)
+       * 15. SHARE MODAL (QR Code + Shortener) & MODALS
        * ====================================================================== */
       function openModal(id) { $(id).classList.remove('hidden'); }
       function closeModal(id) { $(id).classList.add('hidden'); }
@@ -3951,11 +4004,11 @@
             qr.make();
             els.shareQrContainer.innerHTML = qr.createSvgTag({ scalable: true, margin: 2 });
             if (isLocalOnlyUrl(targetUrl)) {
-              els.qrStatusText.textContent = 'ยังเป็นลิงก์บนเครื่อง กรุณาใส่ URL ของ GitHub Pages ด้านบนก่อนสแกนด้วยมือถือ';
+              els.qrStatusText.textContent = 'ใส่ URL ของ GitHub Pages ด้านบนก่อนสแกนด้วยมือถือ';
             } else if (targetUrl.length > 320) {
-              els.qrStatusText.textContent = 'QR Code พร้อมสแกนแล้ว (แนะนำกด "ย่อลิงก์" เพื่อให้จุด QR ใหญ่และสแกนติดไวที่สุด)';
+              els.qrStatusText.textContent = 'กด "ย่อลิงก์ให้สแกนง่าย" เพื่อให้จุด QR ใหญ่ขึ้น';
             } else {
-              els.qrStatusText.textContent = 'QR Code ความคมชัดสูง สแกนเปิดดูบนมือถือได้ทันที';
+              els.qrStatusText.textContent = 'สแกนเพื่อเปิดดูและดาวน์โหลดภาพต้นฉบับ';
             }
             return;
           } catch {
@@ -3971,7 +4024,7 @@
         els.shareQrContainer.appendChild(qrImg);
 
         if (targetUrl.length > 2900) {
-          els.qrStatusText.textContent = 'ลิงก์ยาวเกินความจุ QR Code กรุณากดปุ่ม "ย่อลิงก์ให้ QR สแกนง่ายขึ้น" เพื่อย่อเป็นลิงก์สั้น';
+          els.qrStatusText.textContent = 'ลิงก์ยาวเกินความจุ QR กรุณากดปุ่มย่อลิงก์';
         }
       }
 
@@ -3996,7 +4049,7 @@
 
       async function openShareModal() {
         if (!state.photos.length) {
-          showToast('เพิ่มภาพอย่างน้อย 1 ภาพก่อนแชร์อัลบั้มครับ', 'error');
+          showToast('เพิ่มภาพอย่างน้อย 1 ภาพก่อนแชร์', 'error');
           return;
         }
         await buildShareUrls();
@@ -4008,14 +4061,14 @@
         if (!longUrl) return;
 
         if (isLocalOnlyUrl(longUrl)) {
-          showToast('กรุณาใส่ URL ของ GitHub Pages (https://...) ในช่องด้านบนก่อนย่อลิงก์ครับ', 'error');
+          showToast('ใส่ URL ออนไลน์ (https://...) ด้านบนก่อนย่อลิงก์', 'error');
           els.customBaseUrl.focus();
           return;
         }
 
         const origText = els.btnShortenUrl.textContent;
         els.btnShortenUrl.disabled = true;
-        els.btnShortenUrl.textContent = 'กำลังย่อลิงก์...';
+        els.btnShortenUrl.textContent = 'กำลังย่อ...';
 
         try {
           const shortEndpoints = [
@@ -4037,10 +4090,10 @@
 
           els.shareViewerUrl.value = shortUrl;
           renderCrispQrCode(shortUrl);
-          els.qrStatusText.textContent = `ย่อลิงก์สำเร็จ (${shortUrl}) — QR Code ตอนนี้สแกนติดง่ายมาก!`;
-          showToast('ย่อลิงก์และอัปเดต QR Code เรียบร้อยแล้ว', 'success');
+          els.qrStatusText.textContent = `ย่อลิงก์แล้ว (${shortUrl})`;
+          showToast('ย่อลิงก์และอัปเดต QR แล้ว', 'success');
         } catch {
-          showToast('บริการย่อลิงก์ไม่ตอบสนองชั่วคราว กรุณาลองใหม่อีกครั้ง', 'error');
+          showToast('บริการย่อลิงก์ไม่ตอบสนองชั่วคราว', 'error');
         } finally {
           els.btnShortenUrl.disabled = false;
           els.btnShortenUrl.textContent = origText;
@@ -4050,7 +4103,7 @@
       function downloadQrAsPng() {
         const svgEl = els.shareQrContainer.querySelector('svg');
         if (!svgEl) {
-          showToast('ไม่พบข้อมูล SVG QR สำหรับบันทึก', 'error');
+          showToast('ไม่พบข้อมูล QR สำหรับบันทึก', 'error');
           return;
         }
         const svgData = new XMLSerializer().serializeToString(svgEl);
@@ -4074,7 +4127,7 @@
           a.href = canvas.toDataURL('image/png');
           a.download = `QR_${(state.title || 'DriveSpot').replace(/[^\wก-๙-]+/g, '_')}.png`;
           a.click();
-          showToast('บันทึกภาพ QR Code (.png) เรียบร้อยแล้ว', 'success');
+          showToast('บันทึกภาพ QR (.png) แล้ว', 'success');
         };
         img.src = url;
       }
@@ -4090,6 +4143,7 @@
 
       function renderDownloadQueue(items) {
         els.downloadQueueList.innerHTML = '';
+        const frag = document.createDocumentFragment();
         items.forEach((p, i) => {
           const row = document.createElement('div');
           row.className = 'download-queue-item';
@@ -4097,11 +4151,12 @@
           const btn = document.createElement('button');
           btn.className = 'btn btn-glass btn-sm';
           btn.type = 'button';
-          btn.textContent = 'โหลดต้นฉบับ';
+          btn.textContent = 'ดาวน์โหลด';
           btn.addEventListener('click', () => triggerLosslessDownload(p));
           row.appendChild(btn);
-          els.downloadQueueList.appendChild(row);
+          frag.appendChild(row);
         });
+        els.downloadQueueList.appendChild(frag);
       }
 
       function startSequentialDownloads(items) {
@@ -4109,7 +4164,7 @@
           showToast('ไม่พบภาพในกลุ่มที่เลือก', 'info');
           return;
         }
-        showToast(`กำลังเปิดดาวน์โหลดไฟล์ต้นฉบับ ${items.length} ภาพ (หากเบราว์เซอร์บล็อกป๊อปอัป กรุณากดอนุญาต)`, 'info');
+        showToast(`กำลังดาวน์โหลด ${items.length} ภาพ`, 'info');
         items.forEach((photo, index) => {
           setTimeout(() => {
             const a = document.createElement('a');
@@ -4119,7 +4174,7 @@
             document.body.appendChild(a);
             a.click();
             a.remove();
-          }, index * 650);
+          }, index * 600);
         });
       }
 
@@ -4142,56 +4197,36 @@
 
       function loadDemoPhotos() {
         state.linkedFolderId = null;
-        const heroUrl = createDemoSvgDataUrl('COMMENCEMENT 2026', 'ภาพหมู่คณะตัวอย่าง • พื้นหลังหัวเว็บเบลอเฟดจาง', '#0284c7', '#312e81');
+        const heroUrl = createDemoSvgDataUrl('COMMENCEMENT 2026', 'ตัวอย่างภาพหัวเว็บคมชัดเต็มพื้นที่', '#0284c7', '#312e81');
         state.cover = { enabled: true, url: heroUrl, x: 0, y: 0, scale: 1 };
         addParsedItems([
           { source: 'url', id: heroUrl, name: 'IMG_0964.JPG', needsMeta: false },
-          { source: 'url', id: createDemoSvgDataUrl('DEPTH OF FIELD', 'IMG_0965.JPG — Studio Demo', '#0d9488', '#0f172a'), name: 'IMG_0965.JPG', needsMeta: false },
-          { source: 'url', id: createDemoSvgDataUrl('LIQUID GLASS', 'IMG_0966.JPG — Studio Demo', '#7c3aed', '#1e1b4b'), name: 'IMG_0966.JPG', needsMeta: false },
-          { source: 'url', id: createDemoSvgDataUrl('ORIGINAL 100%', 'IMG_0967.JPG — Studio Demo', '#e11d48', '#18181b'), name: 'IMG_0967.JPG', needsMeta: false }
+          { source: 'url', id: createDemoSvgDataUrl('DEPTH OF FIELD', 'IMG_0965.JPG', '#0d9488', '#0f172a'), name: 'IMG_0965.JPG', needsMeta: false },
+          { source: 'url', id: createDemoSvgDataUrl('LIQUID GLASS', 'IMG_0966.JPG', '#7c3aed', '#1e1b4b'), name: 'IMG_0966.JPG', needsMeta: false },
+          { source: 'url', id: createDemoSvgDataUrl('ORIGINAL 100%', 'IMG_0967.JPG', '#e11d48', '#18181b'), name: 'IMG_0967.JPG', needsMeta: false }
         ]);
       }
 
       /* ======================================================================
-       * 15. SYSTEM-AWARE THEME (Default Light, Follows OS, Sliding Switch)
+       * 16. AUTOMATIC SYSTEM THEME
        * ====================================================================== */
-      function getSystemTheme() {
-        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-          return 'dark';
-        }
-        return 'light';
-      }
-
-      function applyTheme(theme, persistManual = false) {
-        const resolved = theme === 'dark' ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', resolved);
-        els.themeToggle.setAttribute('aria-checked', resolved === 'dark' ? 'true' : 'false');
-        if (persistManual) {
-          localStorage.setItem(THEME_KEY, resolved);
-        }
-      }
-
       function initTheme() {
-        const manual = localStorage.getItem(THEME_KEY);
-        applyTheme(manual || getSystemTheme(), false);
-
+        const apply = (dark) => {
+          document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        };
         if (window.matchMedia) {
           const mq = window.matchMedia('(prefers-color-scheme: dark)');
-          const onSystemChange = (e) => {
-            if (!localStorage.getItem(THEME_KEY)) {
-              applyTheme(e.matches ? 'dark' : 'light', false);
-            }
-          };
-          if (typeof mq.addEventListener === 'function') {
-            mq.addEventListener('change', onSystemChange);
-          } else if (typeof mq.addListener === 'function') {
-            mq.addListener(onSystemChange);
-          }
+          apply(mq.matches);
+          const onChange = (e) => apply(e.matches);
+          if (typeof mq.addEventListener === 'function') mq.addEventListener('change', onChange);
+          else if (typeof mq.addListener === 'function') mq.addListener(onChange);
+        } else {
+          apply(false);
         }
       }
 
       /* ======================================================================
-       * 16. HASH ROUTER
+       * 17. HASH ROUTER
        * ====================================================================== */
       async function handleHashRoute() {
         const hash = window.location.hash || '';
@@ -4228,70 +4263,79 @@
       }
 
       /* ======================================================================
-       * 17. EVENT LISTENERS
+       * 18. EVENT LISTENERS
        * ====================================================================== */
       function bindEvents() {
-        // Sliding Light / Dark Toggle
-        els.themeToggle.addEventListener('click', () => {
-          const current = document.documentElement.getAttribute('data-theme');
-          applyTheme(current === 'dark' ? 'light' : 'dark', true);
-        });
+        // Keep backdrop bottom edge synced to toolbar on resize / layout shifts
+        window.addEventListener('resize', syncHeroBackdropHeight, { passive: true });
+        if (typeof ResizeObserver !== 'undefined') {
+          const ro = new ResizeObserver(syncHeroBackdropHeight);
+          ro.observe(els.heroWrapper);
+          ro.observe(els.pastePanel);
+          ro.observe(els.mainToolbar);
+        }
 
         // Live Share Preview Toggle
         els.btnPreviewShare.addEventListener('click', enterSharePreview);
         els.btnExitPreview.addEventListener('click', exitSharePreview);
         els.btnExitPreviewTop.addEventListener('click', exitSharePreview);
 
-        // Interactive Cover Backdrop Editor Modal
+        // Cover Modal (Auto-Save on Every Action + Close X Saves & Closes)
         els.btnCoverSettings.addEventListener('click', openCoverModal);
+        els.btnCloseCoverModal.addEventListener('click', closeAndSaveCoverModal);
 
         els.coverEnabledToggle.addEventListener('change', () => {
-          state.coverDraft.enabled = els.coverEnabledToggle.checked;
-          updateCoverPreviewModalUI();
+          state.cover.enabled = els.coverEnabledToggle.checked;
+          if (state.cover.enabled && !state.cover.url && state.photos.length) {
+            const firstUrl = getAdapter(state.photos[0].source).getOpenSourceUrl(state.photos[0]);
+            state.cover.url = firstUrl;
+            els.coverUrlInput.value = firstUrl;
+          }
+          commitCoverAutoSave(true);
         });
 
         els.coverUrlInput.addEventListener('input', () => {
           const val = els.coverUrlInput.value.trim();
-          state.coverDraft.url = val;
-          if (val) state.coverDraft.enabled = true;
-          state.coverDraft.x = 0;
-          state.coverDraft.y = 0;
-          state.coverDraft.scale = 1;
-          updateCoverPreviewModalUI();
+          state.cover.url = val;
+          state.cover.enabled = Boolean(val);
+          state.cover.x = 0;
+          state.cover.y = 0;
+          state.cover.scale = 1;
+          commitCoverAutoSave(true);
         });
 
         els.btnClearCoverUrl.addEventListener('click', () => {
           els.coverUrlInput.value = '';
-          state.coverDraft = { ...DEFAULT_COVER };
-          updateCoverPreviewModalUI();
+          state.cover = { ...DEFAULT_COVER };
+          commitCoverAutoSave(true);
         });
 
         els.coverZoomRange.addEventListener('input', () => {
-          state.coverDraft.scale = clamp(Number(els.coverZoomRange.value) / 100, 1, 2.8);
-          clampCoverPan(state.coverDraft);
-          updateCoverPreviewModalUI();
+          state.cover.scale = clamp(Number(els.coverZoomRange.value) / 100, 1, 2.8);
+          clampCoverPan(state.cover);
+          commitCoverAutoSave(true);
         });
 
         els.btnCoverZoomIn.addEventListener('click', () => {
-          state.coverDraft.scale = clamp(+(state.coverDraft.scale + 0.15).toFixed(2), 1, 2.8);
-          clampCoverPan(state.coverDraft);
-          updateCoverPreviewModalUI();
+          state.cover.scale = clamp(+(state.cover.scale + 0.15).toFixed(2), 1, 2.8);
+          clampCoverPan(state.cover);
+          commitCoverAutoSave(true);
         });
 
         els.btnCoverZoomOut.addEventListener('click', () => {
-          state.coverDraft.scale = clamp(+(state.coverDraft.scale - 0.15).toFixed(2), 1, 2.8);
-          clampCoverPan(state.coverDraft);
-          updateCoverPreviewModalUI();
+          state.cover.scale = clamp(+(state.cover.scale - 0.15).toFixed(2), 1, 2.8);
+          clampCoverPan(state.cover);
+          commitCoverAutoSave(true);
         });
 
         els.btnCoverResetPos.addEventListener('click', () => {
-          state.coverDraft.x = 0;
-          state.coverDraft.y = 0;
-          state.coverDraft.scale = 1;
-          updateCoverPreviewModalUI();
+          state.cover.x = 0;
+          state.cover.y = 0;
+          state.cover.scale = 1;
+          commitCoverAutoSave(true);
         });
 
-        // Direct Mouse/Touch Drag & Wheel Zoom on Cover Preview Stage
+        // Interactive Drag & Wheel Zoom inside Cover Preview Stage (Live Auto-Save)
         let coverDragging = false;
         let coverStartX = 0;
         let coverStartY = 0;
@@ -4299,12 +4343,12 @@
         let coverOrigY = 0;
 
         els.coverPreviewStage.addEventListener('pointerdown', (e) => {
-          if (!state.coverDraft.url) return;
+          if (!state.cover.url) return;
           coverDragging = true;
           coverStartX = e.clientX;
           coverStartY = e.clientY;
-          coverOrigX = state.coverDraft.x;
-          coverOrigY = state.coverDraft.y;
+          coverOrigX = state.cover.x;
+          coverOrigY = state.cover.y;
           els.coverPreviewStage.classList.add('dragging');
           els.coverPreviewStage.setPointerCapture(e.pointerId);
         });
@@ -4314,39 +4358,34 @@
           const rect = els.coverPreviewStage.getBoundingClientRect();
           const dxPct = ((e.clientX - coverStartX) / Math.max(rect.width, 1)) * 100;
           const dyPct = ((e.clientY - coverStartY) / Math.max(rect.height, 1)) * 100;
-          state.coverDraft.x = coverOrigX + dxPct;
-          state.coverDraft.y = coverOrigY + dyPct;
-          clampCoverPan(state.coverDraft);
-          applyBackdropTransform(els.coverPreviewBackdrop, state.coverDraft);
+          state.cover.x = coverOrigX + dxPct;
+          state.cover.y = coverOrigY + dyPct;
+          clampCoverPan(state.cover);
+          applyBackdropTransform(els.coverPreviewBackdrop, state.cover);
+          if (state.cover.enabled) {
+            applyBackdropTransform(els.pageHeroBackdrop, state.cover);
+          }
         });
 
         const stopCoverDrag = () => {
           if (!coverDragging) return;
           coverDragging = false;
           els.coverPreviewStage.classList.remove('dragging');
+          saveLocalDraft();
         };
         els.coverPreviewStage.addEventListener('pointerup', stopCoverDrag);
         els.coverPreviewStage.addEventListener('pointercancel', stopCoverDrag);
 
         els.coverPreviewStage.addEventListener('wheel', (e) => {
-          if (!state.coverDraft.url) return;
+          if (!state.cover.url) return;
           e.preventDefault();
           const delta = e.deltaY < 0 ? 0.1 : -0.1;
-          state.coverDraft.scale = clamp(+(state.coverDraft.scale + delta).toFixed(2), 1, 2.8);
-          clampCoverPan(state.coverDraft);
-          updateCoverPreviewModalUI();
+          state.cover.scale = clamp(+(state.cover.scale + delta).toFixed(2), 1, 2.8);
+          clampCoverPan(state.cover);
+          commitCoverAutoSave(true);
         }, { passive: false });
 
-        els.btnSaveCoverSettings.addEventListener('click', () => {
-          state.cover = { ...state.coverDraft };
-          if (!state.cover.url) state.cover.enabled = false;
-          saveLocalDraft();
-          renderHeroBackdrop();
-          closeModal('coverModal');
-          showToast('บันทึกภาพพื้นหลังหัวเว็บเรียบร้อยแล้ว', 'success');
-        });
-
-        // Album Title & Subtitle (Edit Mode Only)
+        // Album Title & Subtitle
         els.albumTitle.addEventListener('input', (e) => {
           state.title = e.target.value;
           saveLocalDraft();
@@ -4356,25 +4395,16 @@
           saveLocalDraft();
         });
 
-        // Paste Panel Controls
-        els.btnFolderHelper.addEventListener('click', openSettingsModal);
-
-        els.btnRefreshNames.addEventListener('click', async () => {
-          if (!state.photos.length) {
-            showToast('ยังไม่มีภาพในแกลเลอรี', 'info');
-            return;
-          }
-          setLoading(true, 'กำลังซิงก์ชื่อไฟล์จริงจาก Google Drive (สูงสุด 4.5 วิ/ชุด)...');
-          await resolvePendingDriveNames(state.photos, true, true);
-          setLoading(false);
-        });
-
+        // Paste Panel Input & Visual Icon Overlay
+        els.linkInput.addEventListener('focus', syncPasteHint);
+        els.linkInput.addEventListener('blur', syncPasteHint);
         els.linkInput.addEventListener('input', () => {
+          syncPasteHint();
           const { files, folders } = inspectText(els.linkInput.value);
           if (files.length || folders.length) {
             const parts = [];
-            if (folders.length) parts.push(`โฟลเดอร์ Drive ${folders.length}`);
-            if (files.length) parts.push(`ภาพ ${files.length} รายการ`);
+            if (folders.length) parts.push(`โฟลเดอร์ ${folders.length}`);
+            if (files.length) parts.push(`${files.length} ภาพ`);
             els.detectedStatus.textContent = `✓ พบ ${parts.join(' • ')}`;
             els.detectedStatus.classList.remove('hidden');
           } else {
@@ -4395,14 +4425,14 @@
           try {
             const text = await navigator.clipboard.readText();
             if (!text.trim()) {
-              showToast('คลิปบอร์ดว่างอยู่ครับ', 'info');
+              showToast('คลิปบอร์ดว่างอยู่', 'info');
               return;
             }
             els.linkInput.value = els.linkInput.value ? `${els.linkInput.value}\n${text}` : text;
             els.linkInput.dispatchEvent(new Event('input'));
             await handleAddFromInput();
           } catch {
-            showToast('กรุณากด Ctrl+V ในช่องข้อความเพื่อวางลิงก์ครับ', 'info');
+            showToast('กด Ctrl+V ในช่องเพื่อวางลิงก์', 'info');
             els.linkInput.focus();
           }
         });
@@ -4424,16 +4454,12 @@
           const text = e.dataTransfer.getData('text/uri-list') || e.dataTransfer.getData('text/plain');
           if (text) {
             els.linkInput.value = text;
+            syncPasteHint();
             handleAddFromInput();
           }
         });
 
-        // Search & Filter
-        els.searchInput.addEventListener('input', (e) => {
-          state.search = e.target.value;
-          render();
-        });
-
+        // Filter (All / Fav)
         els.filterAll.addEventListener('click', () => {
           state.filter = 'all';
           els.filterAll.classList.add('active');
@@ -4451,18 +4477,17 @@
         els.btnExportFavs.addEventListener('click', () => {
           const favs = state.photos.filter((p) => p.fav);
           const lines = favs.map((p, i) => `${i + 1}. ${p.name}`);
-          copyText(`รายการภาพที่เลือก (${favs.length} ภาพ)\n` + lines.join('\n'), `คัดลอกรายการที่ถูกใจ ${favs.length} ภาพแล้ว`);
+          copyText(`รายการภาพที่ถูกใจ (${favs.length} ภาพ)\n` + lines.join('\n'), `คัดลอกรายการที่ถูกใจ ${favs.length} ภาพแล้ว`);
         });
 
-        // Layout switcher
+        // Layout switcher (Masonry & Grid only)
         const setLayout = (mode) => {
-          state.layout = mode;
+          state.layout = normalizeLayout(mode);
           saveLocalDraft();
           render();
         };
         els.layoutMasonry.addEventListener('click', () => setLayout('masonry'));
         els.layoutGrid.addEventListener('click', () => setLayout('grid'));
-        els.layoutList.addEventListener('click', () => setLayout('list'));
 
         // Clear Album
         els.btnClearAlbum.addEventListener('click', () => {
@@ -4474,7 +4499,7 @@
           saveLocalDraft();
           render();
           showToast(`ล้างภาพทั้งหมด (${backup.length} ภาพ) แล้ว`, 'info', {
-            label: 'กู้คืนทั้งหมด',
+            label: 'กู้คืน',
             onClick: () => {
               state.photos = backup;
               state.linkedFolderId = backupFolder;
@@ -4486,8 +4511,8 @@
 
         // Share Modal
         els.btnOpenShare.addEventListener('click', openShareModal);
-        els.btnCopyViewerUrl.addEventListener('click', () => copyText(els.shareViewerUrl.value, 'คัดลอกลิงก์สำหรับผู้ชมแล้ว'));
-        els.btnCopyEditorUrl.addEventListener('click', () => copyText(els.shareEditorUrl.value, 'คัดลอกลิงก์สำหรับแก้ไขแล้ว'));
+        els.btnCopyViewerUrl.addEventListener('click', () => copyText(els.shareViewerUrl.value, 'คัดลอกลิงก์ผู้ชมแล้ว'));
+        els.btnCopyEditorUrl.addEventListener('click', () => copyText(els.shareEditorUrl.value, 'คัดลอกลิงก์แก้ไขแล้ว'));
         els.btnShortenUrl.addEventListener('click', shortenCurrentShareUrl);
         els.btnDownloadQr.addEventListener('click', downloadQrAsPng);
 
@@ -4496,7 +4521,7 @@
           if (val && /^https?:\/\//i.test(val)) {
             localStorage.setItem(BASEURL_STORAGE, val);
             await buildShareUrls(val);
-            showToast('บันทึกที่อยู่เว็บและอัปเดต QR Code เรียบร้อยแล้ว', 'success');
+            showToast('อัปเดตลิงก์และ QR แล้ว', 'success');
           } else {
             localStorage.removeItem(BASEURL_STORAGE);
             await buildShareUrls(window.location.href.split('#')[0]);
@@ -4504,17 +4529,17 @@
           }
         });
 
-        // Settings & Folder Helper Modal
+        // Settings Modal
         els.btnSettings.addEventListener('click', openSettingsModal);
         els.btnCopyExtractSnippet.addEventListener('click', () => {
-          copyText(DRIVE_CONSOLE_SNIPPET, 'คัดลอกโค้ดดึงภาพทั้งโฟลเดอร์แล้ว! นำไปวางใน Console หน้า Google Drive ได้เลย');
+          copyText(DRIVE_CONSOLE_SNIPPET, 'คัดลอกโค้ดดึงภาพแล้ว');
         });
 
         els.btnSaveApiKey.addEventListener('click', () => {
           const val = els.driveApiKeyInput.value.trim();
           if (val) {
             localStorage.setItem(APIKEY_STORAGE, val);
-            showToast('บันทึก API Key เรียบร้อยแล้ว', 'success');
+            showToast('บันทึก API Key แล้ว', 'success');
           } else {
             localStorage.removeItem(APIKEY_STORAGE);
             showToast('ล้าง API Key แล้ว', 'info');
@@ -4527,7 +4552,7 @@
             subtitle: state.subtitle,
             linkedFolderId: state.linkedFolderId,
             cover: state.cover,
-            layout: state.layout,
+            layout: normalizeLayout(state.layout),
             photos: state.photos.map(({ source, id, name, fav }) => ({ source, id, name, fav }))
           }, null, 2)], { type: 'application/json' });
           const url = URL.createObjectURL(blob);
@@ -4536,7 +4561,7 @@
           a.download = `${(state.title || 'drivespot-album').replace(/[^\wก-๙-]+/g, '_')}.json`;
           a.click();
           URL.revokeObjectURL(url);
-          showToast('ส่งออกไฟล์อัลบั้ม .json แล้ว', 'success');
+          showToast('ส่งออกไฟล์ .json แล้ว', 'success');
         });
 
         els.btnImportJson.addEventListener('click', () => els.jsonFileInput.click());
@@ -4548,7 +4573,7 @@
             if (parsed.title) state.title = parsed.title;
             if (parsed.subtitle !== undefined) state.subtitle = parsed.subtitle;
             state.linkedFolderId = parsed.linkedFolderId || null;
-            if (parsed.layout) state.layout = parsed.layout;
+            state.layout = normalizeLayout(parsed.layout);
             if (parsed.cover) {
               state.cover = {
                 enabled: Boolean(parsed.cover.enabled),
@@ -4572,7 +4597,7 @@
             saveLocalDraft();
             render();
             closeModal('settingsModal');
-            showToast(`นำเข้าอัลบั้ม "${state.title}" เรียบร้อยแล้ว`, 'success');
+            showToast(`นำเข้า "${state.title}" แล้ว`, 'success');
           } catch {
             showToast('ไฟล์ JSON ไม่ถูกต้อง', 'error');
           }
@@ -4586,8 +4611,8 @@
             target.name = els.renameInput.value.trim();
             state.linkedFolderId = null;
             saveLocalDraft();
-            render();
-            showToast('เปลี่ยนชื่อภาพเรียบร้อยแล้ว', 'success');
+            updatePhotoNameInDom(target);
+            showToast('บันทึกชื่อภาพแล้ว', 'success');
           }
           closeModal('renameModal');
         });
@@ -4610,7 +4635,12 @@
         });
         document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
           backdrop.addEventListener('click', (e) => {
-            if (e.target === backdrop) backdrop.classList.add('hidden');
+            if (e.target !== backdrop) return;
+            if (backdrop.id === 'coverModal') {
+              closeAndSaveCoverModal();
+            } else {
+              backdrop.classList.add('hidden');
+            }
           });
         });
 
@@ -4639,10 +4669,8 @@
           const list = getFilteredPhotos();
           const photo = list[state.lightboxIndex];
           if (!photo) return;
-          photo.fav = !photo.fav;
-          saveLocalDraft();
-          render();
-          updateLightboxUI();
+          const cardEl = document.querySelector(`.photo-card[data-uid="${photo.uid}"]`);
+          handleCardAction('fav', photo, cardEl);
         });
 
         els.lbDownload.addEventListener('click', () => {
@@ -4689,7 +4717,7 @@
           els.lbImgWrap.classList.remove('dragging');
         });
 
-        // Global Keyboard Shortcuts
+        // Keyboard Shortcuts
         window.addEventListener('keydown', (e) => {
           if (state.lightboxIndex !== -1) {
             if (e.key === 'Escape') closeLightbox();
@@ -4703,7 +4731,9 @@
           }
 
           if (e.key === 'Escape') {
-            if (hasOpenModal()) {
+            if (!els.coverModal.classList.contains('hidden')) {
+              closeAndSaveCoverModal();
+            } else if (hasOpenModal()) {
               document.querySelectorAll('.modal-backdrop').forEach((m) => m.classList.add('hidden'));
             } else if (state.isPreviewingShare) {
               exitSharePreview();
@@ -4715,11 +4745,13 @@
       }
 
       /* ======================================================================
-       * 18. INIT
+       * 19. INIT
        * ====================================================================== */
       els.folderExtractSnippet.textContent = DRIVE_CONSOLE_SNIPPET;
       initTheme();
+      initAutoHideTopbar();
       bindEvents();
+      syncPasteHint();
       handleHashRoute();
     })();
   </script>
