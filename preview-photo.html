@@ -169,8 +169,8 @@
     }
 
     /* =====================================================================
-     * CRISP FULL-BLEED HEADER BACKDROP (No Blur — Bottom-Edge Fade 100%→0%)
-     * Dynamically spans down to the Toolbar (All/Fav & Masonry/Grid)
+     * CRISP FULL-BLEED HEADER BACKDROP (1:1 Framing + Bottom-Edge Fade Only)
+     * Uses object-position + matching transform-origin for zero-gap framing
      * ===================================================================== */
     .page-hero-backdrop {
       position: absolute;
@@ -217,10 +217,10 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center center;
+      object-position: var(--bg-pos-x, 50%) var(--bg-pos-y, 50%);
       display: block;
-      transform: translate3d(var(--bg-x, 0%), var(--bg-y, 0%), 0) scale(var(--bg-scale, 1));
-      transform-origin: center center;
+      transform: scale(var(--bg-scale, 1));
+      transform-origin: var(--bg-pos-x, 50%) var(--bg-pos-y, 50%);
       will-change: transform;
     }
 
@@ -531,7 +531,6 @@
       min-width: 260px;
     }
 
-    /* Editable Inputs (Edit Mode Only) */
     .album-title-input {
       font-family: var(--font-display);
       font-size: clamp(1.65rem, 3vw, 2.55rem);
@@ -586,7 +585,6 @@
       border-color: var(--glass-border);
     }
 
-    /* Static Non-Clickable Text (Preview & Viewer Mode) */
     .album-title-static {
       font-family: var(--font-display);
       font-size: clamp(1.65rem, 3vw, 2.55rem);
@@ -636,7 +634,7 @@
     .stat-chip strong { color: var(--text-primary); font-weight: 700; }
 
     /* ================================================================
-     * MINIMAL SMART PASTE PANEL (Icon-First + 2 Clean Action Buttons)
+     * MINIMAL SMART PASTE PANEL
      * ================================================================ */
     .paste-panel {
       border-radius: var(--radius-lg);
@@ -730,16 +728,8 @@
       color: var(--text-secondary);
     }
 
-    .paste-hint-icon svg {
-      width: 17px;
-      height: 17px;
-    }
-
-    .paste-hint-sep {
-      font-size: 0.8rem;
-      opacity: 0.55;
-      font-weight: 600;
-    }
+    .paste-hint-icon svg { width: 17px; height: 17px; }
+    .paste-hint-sep { font-size: 0.8rem; opacity: 0.55; font-weight: 600; }
 
     .paste-actions-col {
       display: flex;
@@ -799,7 +789,7 @@
 
     @keyframes spin { to { transform: rotate(360deg); } }
 
-    /* Minimal Clean Toolbar (All/Fav & Masonry/Grid) */
+    /* Clean Minimal Toolbar (All/Fav, Sort, Masonry/Grid) */
     .toolbar {
       position: relative;
       display: flex;
@@ -850,7 +840,7 @@
       font-weight: 600;
     }
 
-    /* Gallery Layouts (Masonry & Grid Only) */
+    /* Gallery Layouts */
     .gallery-container { min-height: 260px; }
 
     .gallery-masonry {
@@ -959,7 +949,6 @@
     .photo-iframe-wrap { width: 100%; height: 250px; background: #000; }
     .photo-iframe-wrap iframe { width: 100%; height: 100%; border: none; }
 
-    /* Minimal Card Footer */
     .photo-footer {
       padding: 9px 12px;
       border-top: 1px solid var(--glass-border-soft);
@@ -1034,7 +1023,7 @@
     .empty-state p { max-width: 420px; font-size: 0.85rem; color: var(--text-secondary); }
     .empty-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 4px; }
 
-    /* Lightbox (Zero-Delay Instant Swap) */
+    /* Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -1198,6 +1187,14 @@
       animation: modalPop 0.24s var(--spring);
     }
 
+    .modal.modal-cover {
+      max-width: 860px;
+    }
+
+    .modal.modal-compact {
+      max-width: 460px;
+    }
+
     @keyframes modalPop {
       from { opacity: 0; transform: scale(0.96) translateY(8px); }
       to { opacity: 1; transform: scale(1) translateY(0); }
@@ -1219,7 +1216,6 @@
       flex-wrap: wrap;
     }
 
-    /* Compact Inline Toggle Pill inside Cover Modal Header */
     .header-toggle-chip {
       display: inline-flex;
       align-items: center;
@@ -1312,7 +1308,6 @@
     .ios-switch input:checked + .ios-switch-slider { background: var(--accent); }
     .ios-switch input:checked + .ios-switch-slider::before { transform: translateX(19px); }
 
-    /* Compact Small iOS Switch for Header */
     .ios-switch.ios-switch-sm {
       width: 34px;
       height: 20px;
@@ -1330,12 +1325,17 @@
     }
 
     /* =====================================================================
-     * TALL INTERACTIVE HEADER PREVIEW CANVAS (Crisp + Bottom-Edge Fade Only)
+     * 1:1 ASPECT-LOCKED HEADER PREVIEW CANVAS (Exact Match to Real Preview)
      * ===================================================================== */
+    .cover-preview-stage-wrap {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
     .cover-preview-stage {
       position: relative;
       width: 100%;
-      height: 350px;
       border-radius: 20px;
       overflow: hidden;
       background: var(--bg-base);
@@ -1394,14 +1394,14 @@
       position: absolute;
       left: 18px;
       right: 18px;
-      bottom: 16px;
+      bottom: 24px;
       z-index: 4;
       pointer-events: none;
     }
 
     .cover-preview-title {
       font-family: var(--font-display);
-      font-size: 1.18rem;
+      font-size: 1.1rem;
       font-weight: 700;
       line-height: 1.22;
       color: var(--text-primary);
@@ -1412,7 +1412,7 @@
     }
 
     .cover-preview-sub {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: var(--text-secondary);
       text-shadow: 0 1px 12px rgba(var(--bg-base-rgb), 0.85);
       margin-top: 2px;
@@ -1526,6 +1526,9 @@
       flex-shrink: 0;
       display: flex; align-items: center; justify-content: center;
       box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+      color: #0f172a;
+      text-align: center;
+      font-size: 0.74rem;
     }
 
     .qr-canvas-wrap svg,
@@ -1556,27 +1559,39 @@
       line-height: 1.5;
     }
 
-    .download-queue-list {
-      max-height: 250px;
-      overflow-y: auto;
+    /* Clean Download Action Stack (No Individual File List) */
+    .download-action-stack {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-    }
-
-    .download-queue-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
       gap: 10px;
-      padding: 8px 13px;
-      background: var(--glass-pill);
-      border: 1px solid var(--glass-border-soft);
-      border-radius: var(--radius-sm);
-      font-size: 0.81rem;
     }
 
-    .download-queue-item span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .download-action-btn {
+      width: 100%;
+      padding: 13px 18px;
+      font-size: 0.88rem;
+      justify-content: space-between;
+      border-radius: 18px;
+    }
+
+    .download-action-btn-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .download-count-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-glass .download-count-badge {
+      background: var(--glass-pill-hover);
+      color: var(--text-primary);
+    }
 
     /* Toasts */
     .toast-stack {
@@ -1629,7 +1644,6 @@
       .qr-actions { justify-content: center; }
       .lb-topbar { border-radius: 20px; margin: 10px 10px 0; }
       .lb-filename { max-width: 150px; }
-      .cover-preview-stage { height: 255px; }
       .preview-banner { width: calc(100% - 24px); justify-content: space-between; }
     }
   </style>
@@ -1650,15 +1664,15 @@
     </div>
   </div>
 
-  <!-- Top Hover Trigger & Subtle Handle Pill (Active Only in Viewer & Preview Modes) -->
+  <!-- Top Hover Trigger & Subtle Handle Pill (Active Only in Viewer & Preview) -->
   <div id="topbarHoverZone" class="topbar-hover-zone" aria-hidden="true"></div>
   <button id="topbarPeekPill" class="topbar-peek-pill" type="button" aria-label="แสดงแถบเมนูด้านบน" title="เลื่อนเมาส์ขึ้นมาเพื่อแสดงแถบเมนู"></button>
 
-  <!-- Floating Live Share Preview Banner (Bottom Backup Exit) -->
+  <!-- Floating Live Share Preview Banner -->
   <div id="previewBanner" class="preview-banner hidden" role="status">
     <span class="preview-dot"></span>
     <span>กำลังดูพรีวิวหน้าแชร์ (กด Esc เพื่อออก)</span>
-    <button id="btnExitPreview" class="btn btn-exit-preview btn-sm" type="button">กลับโหมดแก้ไข</button>
+    <button id="btnExitPreview" class="btn btn-exit-preview btn-sm" type="button">กลับไปแก้ไข</button>
   </div>
 
   <!-- Floating Liquid Glass Island -->
@@ -1666,13 +1680,13 @@
     <header class="topbar">
       <div class="brand">
         <h1 class="brand-title">Drive Spot</h1>
-        <span id="modePill" class="mode-pill">โหมดแก้ไข</span>
+        <span id="modePill" class="mode-pill">แก้ไข</span>
       </div>
 
       <div class="topbar-actions">
         <button id="btnExitPreviewTop" class="btn btn-exit-preview hidden" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
-          กลับโหมดแก้ไข
+          กลับไปแก้ไข
         </button>
 
         <button id="btnPreviewShare" class="btn btn-glass" type="button" title="ดูตัวอย่างหน้าแชร์">
@@ -1707,11 +1721,9 @@
     <section id="heroWrapper" class="hero-wrapper">
       <div class="hero-content">
         <div class="album-meta">
-          <!-- Edit Mode Inputs -->
           <input id="albumTitle" class="album-title-input" type="text" value="อัลบั้มภาพถ่ายของฉัน" aria-label="ชื่ออัลบั้ม" />
           <input id="albumSubtitle" class="album-subtitle-input" type="text" value="คลิกที่ภาพเพื่อขยายหรือดาวน์โหลดต้นฉบับ" aria-label="คำอธิบายอัลบั้ม" />
 
-          <!-- Preview / Viewer Mode Static Text -->
           <h2 id="albumTitleStatic" class="album-title-static hidden"></h2>
           <p id="albumSubtitleStatic" class="album-subtitle-static hidden"></p>
         </div>
@@ -1729,7 +1741,7 @@
       </div>
     </section>
 
-    <!-- Minimal Paste Panel (Edit Mode Only) -->
+    <!-- Minimal Paste Panel (Edit Only) -->
     <section id="pastePanel" class="paste-panel glass-surface">
       <div class="paste-header">
         <div class="paste-title">
@@ -1782,7 +1794,7 @@
       </div>
     </section>
 
-    <!-- Clean Minimal Toolbar (Backdrop fades cleanly right through this row) -->
+    <!-- Clean Minimal Toolbar -->
     <section id="mainToolbar" class="toolbar">
       <div class="toolbar-left">
         <div id="favFilterGroup" class="segmented" role="group" aria-label="ตัวกรองภาพ">
@@ -1797,6 +1809,11 @@
       </div>
 
       <div class="toolbar-right">
+        <button id="btnSortToggle" class="btn btn-glass btn-sm" type="button" title="สลับการจัดเรียงตามวันที่-เวลา หรือชื่อไฟล์">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="15" y2="6"></line><line x1="3" y1="12" x2="11" y2="12"></line><line x1="3" y1="18" x2="7" y2="18"></line><polyline points="16 15 19 18 22 15"></polyline><line x1="19" y1="6" x2="19" y2="18"></line></svg>
+          <span id="sortLabel">เรียง: ชื่อ</span>
+        </button>
+
         <div class="segmented" role="group" aria-label="รูปแบบการแสดงผล">
           <button id="layoutMasonry" class="active" type="button" title="Masonry">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg>
@@ -1861,18 +1878,18 @@
     <div id="lbFilmstrip" class="lb-filmstrip"></div>
   </div>
 
-  <!-- Modal 1: Share Modal -->
+  <!-- Modal 1: Share Modal (No Footer Close Button; Viewer/Shared shows ONLY Viewer Link) -->
   <div id="shareModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
-    <div class="modal">
+    <div id="shareModalCard" class="modal">
       <div class="modal-header">
         <h3>แชร์อัลบั้ม</h3>
-        <button class="mini-btn" type="button" data-close-modal="shareModal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        <button class="mini-btn" type="button" data-close-modal="shareModal" title="ปิด">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
       </div>
       <div class="modal-body">
         <div id="shareLocalWarning" class="warn-callout hidden">
-          <strong>รันอยู่บนเครื่อง:</strong> ใส่ URL ของ GitHub Pages ด้านล่างเพื่อสร้างลิงก์และ QR Code ที่สแกนจากมือถือได้จริง
+          <strong>รันอยู่บนเครื่อง:</strong> ใส่ URL ของ GitHub Pages ด้านล่างเพื่อสร้างลิงก์ผู้ชมและ QR Code ที่สแกนจากมือถือได้จริง
         </div>
 
         <div id="baseUrlField" class="field-group">
@@ -1883,7 +1900,7 @@
           </div>
         </div>
 
-        <div class="field-group">
+        <div id="viewerUrlField" class="field-group">
           <label class="field-label">ลิงก์ผู้ชม</label>
           <div class="input-row">
             <input id="shareViewerUrl" class="text-input" type="text" readonly />
@@ -1891,7 +1908,7 @@
           </div>
         </div>
 
-        <div class="field-group">
+        <div id="editorUrlField" class="field-group">
           <label class="field-label">ลิงก์แก้ไขร่วมกัน</label>
           <div class="input-row">
             <input id="shareEditorUrl" class="text-input" type="text" readonly />
@@ -1899,11 +1916,11 @@
           </div>
         </div>
 
-        <div class="qr-box">
-          <div id="shareQrContainer" class="qr-canvas-wrap" aria-label="QR Code"></div>
+        <div id="shareQrBox" class="qr-box">
+          <div id="shareQrContainer" class="qr-canvas-wrap" aria-label="QR Code สำหรับผู้ชม"></div>
           <div class="qr-meta">
-            <strong style="font-size: 0.92rem;">QR Code สำหรับมือถือ</strong>
-            <p id="qrStatusText" class="field-hint">สแกนเพื่อเปิดดูและดาวน์โหลดภาพต้นฉบับ</p>
+            <strong style="font-size: 0.92rem;">QR Code สำหรับผู้ชมเท่านั้น</strong>
+            <p id="qrStatusText" class="field-hint">สแกนเพื่อเปิดดูและดาวน์โหลดภาพต้นฉบับ (ลิงก์ผู้ชม)</p>
             <div class="qr-actions">
               <button id="btnShortenUrl" class="btn btn-primary btn-sm" type="button">ย่อลิงก์ให้สแกนง่าย</button>
               <button id="btnDownloadQr" class="btn btn-glass btn-sm" type="button">บันทึก QR</button>
@@ -1911,15 +1928,12 @@
           </div>
         </div>
       </div>
-      <div class="modal-footer">
-        <button class="btn btn-glass" type="button" data-close-modal="shareModal">ปิด</button>
-      </div>
     </div>
   </div>
 
-  <!-- Modal 2: Header Image Editor (Inline Small Toggle + Auto-Save, Close X to Save & Exit) -->
+  <!-- Modal 2: Header Image Editor (1:1 Aspect Ratio Match + Inline Small Switch + Auto-Save) -->
   <div id="coverModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
-    <div class="modal">
+    <div class="modal modal-cover">
       <div class="modal-header">
         <div class="modal-header-main">
           <h3>ภาพหัวเว็บ</h3>
@@ -1947,25 +1961,27 @@
           </div>
         </div>
 
-        <!-- Crisp Interactive Drag & Zoom Preview (Bottom-Edge Fade 100%→0%) -->
+        <!-- 1:1 Aspect-Locked Interactive Preview Stage -->
         <div class="field-group">
-          <div id="coverPreviewStage" class="cover-preview-stage empty">
-            <div id="coverPreviewBackdrop" class="cover-preview-backdrop hidden">
-              <div class="hero-bg-layer">
-                <img id="coverPreviewImg" alt="" referrerpolicy="no-referrer" />
+          <div id="coverPreviewStageWrap" class="cover-preview-stage-wrap">
+            <div id="coverPreviewStage" class="cover-preview-stage empty">
+              <div id="coverPreviewBackdrop" class="cover-preview-backdrop hidden">
+                <div class="hero-bg-layer">
+                  <img id="coverPreviewImg" alt="" referrerpolicy="no-referrer" />
+                </div>
               </div>
-            </div>
 
-            <div class="cover-preview-hint-badge">ลากจัดตำแหน่ง • เลื่อนเมาส์เพื่อซูม</div>
+              <div class="cover-preview-hint-badge">สัดส่วนตรงหน้าพรีวิว 1:1 • ลากจัดเฟรม • เลื่อนเมาส์เพื่อซูม</div>
 
-            <div class="cover-preview-text-mock">
-              <div id="coverPreviewTitle" class="cover-preview-title">อัลบั้มภาพถ่ายของฉัน</div>
-              <div id="coverPreviewSub" class="cover-preview-sub"></div>
-            </div>
+              <div class="cover-preview-text-mock">
+                <div id="coverPreviewTitle" class="cover-preview-title">อัลบั้มภาพถ่ายของฉัน</div>
+                <div id="coverPreviewSub" class="cover-preview-sub"></div>
+              </div>
 
-            <div id="coverPreviewEmpty" class="cover-preview-empty">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg>
-              <span>วางลิงก์ภาพ หรือเลือกภาพจากอัลบั้ม</span>
+              <div id="coverPreviewEmpty" class="cover-preview-empty">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="M21 15l-5-5L5 21"></path></svg>
+                <span>วางลิงก์ภาพ หรือเลือกภาพจากอัลบั้ม</span>
+              </div>
             </div>
           </div>
 
@@ -2004,7 +2020,7 @@
         </div>
 
         <div class="field-group">
-          <label class="field-label" for="driveApiKeyInput">Google Drive API Key (ไม่บังคับ)</label>
+          <label class="field-label" for="driveApiKeyInput">Google Drive API Key (ไม่บังคับ — ดึงวันที่ถ่ายจาก EXIF ได้)</label>
           <div class="input-row">
             <input id="driveApiKeyInput" class="text-input" type="password" placeholder="ใส่ API Key" />
             <button id="btnSaveApiKey" class="btn btn-glass btn-sm" type="button">บันทึก</button>
@@ -2020,15 +2036,12 @@
           </div>
         </div>
       </div>
-      <div class="modal-footer">
-        <button class="btn btn-glass" type="button" data-close-modal="settingsModal">ปิด</button>
-      </div>
     </div>
   </div>
 
   <!-- Modal 4: Rename Photo -->
   <div id="renameModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
-    <div class="modal" style="max-width:420px;">
+    <div class="modal modal-compact" style="max-width:420px;">
       <div class="modal-header">
         <h3>แก้ไขชื่อภาพ</h3>
         <button class="mini-btn" type="button" data-close-modal="renameModal">
@@ -2048,24 +2061,33 @@
     </div>
   </div>
 
-  <!-- Modal 5: Batch Download -->
+  <!-- Modal 5: Clean Batch Download Modal (All + Favorites Buttons Only, Close X Only) -->
   <div id="downloadModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
-    <div class="modal">
+    <div class="modal modal-compact" style="max-width:420px;">
       <div class="modal-header">
         <h3>ดาวน์โหลดภาพต้นฉบับ</h3>
-        <button class="mini-btn" type="button" data-close-modal="downloadModal">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        <button class="mini-btn" type="button" data-close-modal="downloadModal" title="ปิด">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
       </div>
       <div class="modal-body">
-        <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button id="btnStartBatchAll" class="btn btn-primary btn-sm" type="button">ดาวน์โหลดทั้งหมด</button>
-          <button id="btnStartBatchFav" class="btn btn-glass btn-sm" type="button">เฉพาะที่ถูกใจ</button>
+        <div class="download-action-stack">
+          <button id="btnStartBatchAll" class="btn btn-primary download-action-btn" type="button">
+            <span class="download-action-btn-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              ดาวน์โหลดภาพทั้งหมด
+            </span>
+            <span id="dlAllCount" class="download-count-badge">0 ภาพ</span>
+          </button>
+
+          <button id="btnStartBatchFav" class="btn btn-glass download-action-btn" type="button">
+            <span class="download-action-btn-left">
+              <svg viewBox="0 0 24 24" fill="var(--heart)" stroke="var(--heart)" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              เฉพาะภาพที่ถูกใจ
+            </span>
+            <span id="dlFavCount" class="download-count-badge">0 ภาพ</span>
+          </button>
         </div>
-        <div id="downloadQueueList" class="download-queue-list"></div>
-      </div>
-      <div class="modal-footer">
-        <button class="btn btn-glass" type="button" data-close-modal="downloadModal">ปิด</button>
       </div>
     </div>
   </div>
@@ -2144,12 +2166,71 @@
       }
 
       /* ======================================================================
-       * 2. CONSOLE FOLDER EXTRACTOR SNIPPET (Available inside Settings Modal)
+       * 2. DATE / TIME EXTRACTION & NATURAL SORT ENGINE
+       * ====================================================================== */
+      const naturalCollator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+
+      function buildValidTimestamp(y, m, d, hh = 0, mm = 0, ss = 0) {
+        const yr = Number(y), mo = Number(m), da = Number(d);
+        const h = Number(hh), mi = Number(mm), s = Number(ss);
+        if (yr < 1990 || yr > 2100 || mo < 1 || mo > 12 || da < 1 || da > 31) return null;
+        if (h < 0 || h > 23 || mi < 0 || mi > 59 || s < 0 || s > 59) return null;
+        const dt = new Date(yr, mo - 1, da, h, mi, s);
+        if (dt.getFullYear() !== yr || dt.getMonth() !== mo - 1 || dt.getDate() !== da) return null;
+        return dt.getTime();
+      }
+
+      function parseExifOrIsoDate(raw) {
+        if (!raw) return null;
+        if (typeof raw === 'number' && Number.isFinite(raw) && raw > 631152000000) return raw;
+        const str = String(raw).trim();
+        if (!str) return null;
+
+        // EXIF format: "2026:05:14 14:22:08"
+        const exif = str.match(/^(\d{4})[:/-](\d{2})[:/-](\d{2})(?:[T\s]+(\d{2})[:.](\d{2})(?:[:.](\d{2}))?)?/);
+        if (exif) {
+          return buildValidTimestamp(exif[1], exif[2], exif[3], exif[4] || 0, exif[5] || 0, exif[6] || 0);
+        }
+
+        const parsed = Date.parse(str);
+        return Number.isFinite(parsed) && parsed > 631152000000 ? parsed : null;
+      }
+
+      function extractTimestampFromName(name) {
+        if (!name) return null;
+        const str = String(name);
+
+        // Pattern 1: YYYY-MM-DD HH.MM.SS / YYYY_MM_DD-HH_MM_SS / Screenshot 2026-05-14 at 14.22.08
+        let m = str.match(/(?:^|\D)((?:19|20)\d{2})[-_.](\d{2})[-_.](\d{2})(?:[T\s_-]+(?:at\s+)?)(\d{2})[:._-](\d{2})(?:[:._-](\d{2}))?(?:\D|$)/i);
+        if (m) {
+          const ts = buildValidTimestamp(m[1], m[2], m[3], m[4], m[5], m[6] || 0);
+          if (ts) return ts;
+        }
+
+        // Pattern 2: Compact camera/phone format IMG_20260514_142208 / PXL_20260514_142208123
+        m = str.match(/(?:^|\D)((?:19|20)\d{2})(\d{2})(\d{2})[_ -]?(\d{2})(\d{2})(\d{2})(?:\D|$)/);
+        if (m) {
+          const ts = buildValidTimestamp(m[1], m[2], m[3], m[4], m[5], m[6]);
+          if (ts) return ts;
+        }
+
+        // Pattern 3: Date only YYYY-MM-DD or YYYY_MM_DD
+        m = str.match(/(?:^|\D)((?:19|20)\d{2})[-_.](\d{2})[-_.](\d{2})(?:\D|$)/);
+        if (m) {
+          const ts = buildValidTimestamp(m[1], m[2], m[3]);
+          if (ts) return ts;
+        }
+
+        return null;
+      }
+
+      /* ======================================================================
+       * 3. CONSOLE FOLDER EXTRACTOR SNIPPET (Inside Settings Modal)
        * ====================================================================== */
       const DRIVE_CONSOLE_SNIPPET = `(()=>{const root=document.querySelector('[role="main"]')||document;const nodes=[...root.querySelectorAll('[data-id]')];const seen=new Set();const lines=[];for(const el of nodes){const id=el.getAttribute('data-id')||'';if(!/^[a-zA-Z0-9_-]{20,60}$/.test(id)||seen.has(id))continue;if(el.getAttribute('data-target')==='folder')continue;const aria=(el.getAttribute('aria-label')||'').toLowerCase();if(aria.includes('folder')||aria.includes('โฟลเดอร์'))continue;const tipEl=el.querySelector('[data-tooltip]');let name=(tipEl&&tipEl.getAttribute('data-tooltip'))||(el.querySelector('.KL4NAf,.Q5txwe')&&el.querySelector('.KL4NAf,.Q5txwe').textContent)||el.getAttribute('aria-label')||'';name=name.replace(/\\s+(Image|รูปภาพ|JPEG|PNG|JPG|HEIC|RAW).*$/i,'').trim().split('\\n')[0].trim();if(!name||/\\.(pdf|docx?|xlsx?|pptx?|zip|rar|mp4|mov|avi|mp3)$/i.test(name))continue;seen.add(id);lines.push('https://drive.google.com/file/d/'+id+'/view | '+name);}const out=lines.join('\\n');if(!out){console.warn('ไม่พบไฟล์ภาพ ลองเลื่อนหน้า Drive ให้โหลดภาพก่อนครับ');return;}try{copy(out);}catch(e){}if(navigator.clipboard){navigator.clipboard.writeText(out).catch(()=>{});}console.log('%cคัดลอกสำเร็จ '+lines.length+' ภาพพร้อมชื่อไฟล์จริง! นำไปวางใน Drive Spot ได้เลย','color:#10b981;font-weight:bold;font-size:14px');return out;})();`;
 
       /* ======================================================================
-       * 3. SOURCE ADAPTERS (Google Drive / Dropbox / Direct URL)
+       * 4. SOURCE ADAPTERS (Google Drive / Dropbox / Direct URL)
        * ====================================================================== */
       const IMAGE_EXT_RE = /\.(jpe?g|png|webp|gif|heic|heif|avif|bmp|tiff?|svg|cr2|cr3|nef|arw|dng|raf|orf|rw2)$/i;
       const NON_IMAGE_EXT_RE = /\.(pdf|docx?|xlsx?|pptx?|zip|rar|7z|mp4|mov|avi|mkv|mp3|wav|txt|csv|json|exe|dmg|apk)$/i;
@@ -2174,10 +2255,12 @@
               const m = url.match(regex);
               if (m && m[1]) {
                 const cleanName = customName.trim();
+                const finalName = cleanName || `Drive_${m[1].slice(0, 8)}`;
                 return {
                   source: 'gd',
                   id: m[1],
-                  name: cleanName || `Drive_${m[1].slice(0, 8)}`,
+                  name: finalName,
+                  takenAt: extractTimestampFromName(finalName),
                   needsMeta: !cleanName,
                   rawUrl: url
                 };
@@ -2216,10 +2299,12 @@
             if (!/dropbox\.com\//i.test(url)) return null;
             const clean = url.trim();
             const nameMatch = clean.split('?')[0].split('/').pop();
+            const finalName = customName.trim() || decodeURIComponent(nameMatch || 'Dropbox Photo');
             return {
               source: 'db',
               id: clean,
-              name: customName.trim() || decodeURIComponent(nameMatch || 'Dropbox Photo'),
+              name: finalName,
+              takenAt: extractTimestampFromName(finalName),
               needsMeta: false,
               rawUrl: clean
             };
@@ -2255,17 +2340,27 @@
           parse(url, customName = '') {
             const trimmed = url.trim();
             if (/^data:image\//i.test(trimmed)) {
-              return { source: 'url', id: trimmed, name: customName.trim() || 'Image', needsMeta: false, rawUrl: trimmed };
+              const finalName = customName.trim() || 'Image';
+              return {
+                source: 'url',
+                id: trimmed,
+                name: finalName,
+                takenAt: extractTimestampFromName(finalName),
+                needsMeta: false,
+                rawUrl: trimmed
+              };
             }
             if (!/^https?:\/\//i.test(trimmed)) return null;
             if (/drive\.google\.com|dropbox\.com/i.test(trimmed)) return null;
             try {
               const parsed = new URL(trimmed);
               const seg = parsed.pathname.split('/').filter(Boolean).pop() || 'Image';
+              const finalName = customName.trim() || decodeURIComponent(seg.slice(0, 75));
               return {
                 source: 'url',
                 id: trimmed,
-                name: customName.trim() || decodeURIComponent(seg.slice(0, 75)),
+                name: finalName,
+                takenAt: extractTimestampFromName(finalName),
                 needsMeta: false,
                 rawUrl: trimmed
               };
@@ -2295,7 +2390,7 @@
       }
 
       /* ======================================================================
-       * 4. ZERO-DELAY IMAGE CACHE & PROACTIVE PRELOADER
+       * 5. ZERO-DELAY IMAGE CACHE & PROACTIVE PRELOADER
        * ====================================================================== */
       const resolvedThumbCache = new Map();
       const resolvedHighResCache = new Map();
@@ -2365,18 +2460,18 @@
       }
 
       /* ======================================================================
-       * 5. STATE & STORAGE
+       * 6. STATE & STORAGE
        * ====================================================================== */
-      const STORAGE_KEY = 'drivespot_album_v7';
-      const LEGACY_KEYS = ['drivespot_album_v6', 'drivespot_album_v5', 'drivespot_album_v4', 'drivespot_album_v3'];
+      const STORAGE_KEY = 'drivespot_album_v8';
+      const LEGACY_KEYS = ['drivespot_album_v7', 'drivespot_album_v6', 'drivespot_album_v5', 'drivespot_album_v4', 'drivespot_album_v3'];
       const APIKEY_STORAGE = 'drivespot_gd_apikey';
       const BASEURL_STORAGE = 'drivespot_custom_baseurl';
 
       const DEFAULT_COVER = {
         enabled: false,
         url: '',
-        x: 0,
-        y: 0,
+        posX: 50,
+        posY: 50,
         scale: 1
       };
 
@@ -2390,6 +2485,7 @@
         isPreviewingShare: false,
         layout: 'masonry',
         filter: 'all',
+        sortMode: 'auto', // 'auto' (date if available else name) | 'date' | 'name'
         lightboxIndex: -1,
         lbRenderToken: 0,
         zoom: 1,
@@ -2409,8 +2505,45 @@
         return val === 'grid' ? 'grid' : 'masonry';
       }
 
+      function normalizeSortMode(val) {
+        return (val === 'date' || val === 'name') ? val : 'auto';
+      }
+
+      function normalizeCoverObject(raw) {
+        if (!raw || typeof raw !== 'object') return { ...DEFAULT_COVER };
+        const scale = typeof raw.scale === 'number'
+          ? clamp(raw.scale, 1, 2.8)
+          : (typeof raw.s === 'number' ? clamp(raw.s, 1, 2.8) : 1);
+
+        let posX = 50;
+        let posY = 50;
+        if (typeof raw.posX === 'number') {
+          posX = clamp(raw.posX, 0, 100);
+        } else if (typeof raw.px === 'number') {
+          posX = clamp(raw.px, 0, 100);
+        } else if (typeof raw.x === 'number') {
+          posX = clamp(50 - raw.x, 0, 100);
+        }
+
+        if (typeof raw.posY === 'number') {
+          posY = clamp(raw.posY, 0, 100);
+        } else if (typeof raw.py === 'number') {
+          posY = clamp(raw.py, 0, 100);
+        } else if (typeof raw.y === 'number') {
+          posY = clamp(50 - raw.y, 0, 100);
+        }
+
+        return {
+          enabled: Boolean(raw.enabled ?? raw.e),
+          url: String(raw.url ?? raw.u ?? ''),
+          posX,
+          posY,
+          scale
+        };
+      }
+
       /* ======================================================================
-       * 6. DOM REFERENCES (Matched 100% to Part 1 HTML)
+       * 7. DOM REFERENCES (Matched 100% to Part 1 HTML)
        * ====================================================================== */
       const $ = (id) => document.getElementById(id);
       const els = {
@@ -2454,6 +2587,8 @@
         filterAll: $('filterAll'),
         filterFav: $('filterFav'),
         btnExportFavs: $('btnExportFavs'),
+        btnSortToggle: $('btnSortToggle'),
+        sortLabel: $('sortLabel'),
         layoutMasonry: $('layoutMasonry'),
         layoutGrid: $('layoutGrid'),
         btnClearAlbum: $('btnClearAlbum'),
@@ -2480,20 +2615,24 @@
 
         // Share Modal
         shareModal: $('shareModal'),
+        shareModalCard: $('shareModalCard'),
         shareLocalWarning: $('shareLocalWarning'),
         baseUrlField: $('baseUrlField'),
         customBaseUrl: $('customBaseUrl'),
         btnApplyBaseUrl: $('btnApplyBaseUrl'),
+        viewerUrlField: $('viewerUrlField'),
         shareViewerUrl: $('shareViewerUrl'),
-        shareEditorUrl: $('shareEditorUrl'),
         btnCopyViewerUrl: $('btnCopyViewerUrl'),
+        editorUrlField: $('editorUrlField'),
+        shareEditorUrl: $('shareEditorUrl'),
         btnCopyEditorUrl: $('btnCopyEditorUrl'),
+        shareQrBox: $('shareQrBox'),
         shareQrContainer: $('shareQrContainer'),
         qrStatusText: $('qrStatusText'),
         btnShortenUrl: $('btnShortenUrl'),
         btnDownloadQr: $('btnDownloadQr'),
 
-        // Cover Modal (Auto-Save + Header Inline Switch)
+        // Cover Modal
         coverModal: $('coverModal'),
         btnCloseCoverModal: $('btnCloseCoverModal'),
         coverEnabledToggle: $('coverEnabledToggle'),
@@ -2501,6 +2640,7 @@
         btnClearCoverUrl: $('btnClearCoverUrl'),
         coverPickerWrap: $('coverPickerWrap'),
         coverPickerGrid: $('coverPickerGrid'),
+        coverPreviewStageWrap: $('coverPreviewStageWrap'),
         coverPreviewStage: $('coverPreviewStage'),
         coverPreviewBackdrop: $('coverPreviewBackdrop'),
         coverPreviewImg: $('coverPreviewImg'),
@@ -2531,16 +2671,17 @@
         // Download Modal
         downloadModal: $('downloadModal'),
         btnStartBatchAll: $('btnStartBatchAll'),
+        dlAllCount: $('dlAllCount'),
         btnStartBatchFav: $('btnStartBatchFav'),
-        downloadQueueList: $('downloadQueueList'),
+        dlFavCount: $('dlFavCount'),
 
         toastStack: $('toastStack')
       };
 
       /* ======================================================================
-       * 7. TOP ISLAND CONTROLLER
-       *    - Always visible in Edit Mode
-       *    - Auto-hides upward ONLY in Viewer & Preview Modes
+       * 8. TOP ISLAND CONTROLLER
+       *    - Always visible in Edit
+       *    - Auto-hides upward ONLY in Viewer & Preview
        * ====================================================================== */
       let topbarHideTimer = null;
       let isMouseInsideTopbar = false;
@@ -2601,7 +2742,7 @@
       }
 
       /* ======================================================================
-       * 8. UTILITIES
+       * 9. UTILITIES & PAYLOAD CODEC
        * ====================================================================== */
       function uid() {
         return Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
@@ -2699,18 +2840,24 @@
           d: state.subtitle
         };
 
+        if (state.sortMode !== 'auto') compact.sm = state.sortMode;
+
         if (state.linkedFolderId) {
           compact.f = state.linkedFolderId;
         } else {
-          compact.p = state.photos.map((p) => [p.source, p.id, p.name]);
+          compact.p = state.photos.map((p) => {
+            const row = [p.source, p.id, p.name];
+            if (Number.isFinite(p.takenAt)) row.push(Math.floor(p.takenAt / 1000));
+            return row;
+          });
         }
 
         if (state.cover.enabled && state.cover.url) {
           compact.c = {
             e: 1,
             u: state.cover.url,
-            x: Number(state.cover.x.toFixed(1)),
-            y: Number(state.cover.y.toFixed(1)),
+            px: Number(state.cover.posX.toFixed(1)),
+            py: Number(state.cover.posY.toFixed(1)),
             s: Number(state.cover.scale.toFixed(2))
           };
         }
@@ -2748,29 +2895,29 @@
         }
 
         const parsed = JSON.parse(jsonText);
-        const cover = parsed.c ? {
-          enabled: Boolean(parsed.c.e),
-          url: parsed.c.u || '',
-          x: typeof parsed.c.x === 'number' ? parsed.c.x : 0,
-          y: typeof parsed.c.y === 'number' ? parsed.c.y : 0,
-          scale: typeof parsed.c.s === 'number' ? clamp(parsed.c.s, 1, 2.8) : 1
-        } : { ...DEFAULT_COVER };
+        const cover = normalizeCoverObject(parsed.c);
 
         return {
           folderId: parsed.f || null,
           title: parsed.t || 'อัลบั้มที่แชร์',
           subtitle: parsed.d || '',
+          sortMode: normalizeSortMode(parsed.sm),
           cover,
           photos: Array.isArray(parsed.p)
-            ? parsed.p.map((row) => ({
-                uid: uid(),
-                source: row[0] || 'gd',
-                id: row[1] || '',
-                name: row[2] || 'Photo',
-                fav: false,
-                useIframe: false,
-                needsMeta: false
-              })).filter((x) => x.id)
+            ? parsed.p.map((row) => {
+                const name = row[2] || 'Photo';
+                const ts = typeof row[3] === 'number' ? row[3] * 1000 : extractTimestampFromName(name);
+                return {
+                  uid: uid(),
+                  source: row[0] || 'gd',
+                  id: row[1] || '',
+                  name,
+                  takenAt: ts,
+                  fav: false,
+                  useIframe: false,
+                  needsMeta: false
+                };
+              }).filter((x) => x.id)
             : []
         };
       }
@@ -2787,10 +2934,12 @@
             if (Array.isArray(arr)) {
               for (const row of arr) {
                 if (row && row.id) {
+                  const name = row.name ? String(row.name) : `Drive_${String(row.id).slice(0, 8)}`;
                   files.push({
                     source: row.source || 'gd',
                     id: String(row.id),
-                    name: row.name ? String(row.name) : `Drive_${String(row.id).slice(0, 8)}`,
+                    name,
+                    takenAt: parseExifOrIsoDate(row.takenAt) || extractTimestampFromName(name),
                     needsMeta: !row.name
                   });
                 }
@@ -2846,6 +2995,7 @@
                   source: 'gd',
                   id: tok,
                   name: `Drive_${tok.slice(0, 8)}`,
+                  takenAt: null,
                   needsMeta: true
                 });
               }
@@ -2857,7 +3007,7 @@
       }
 
       /* ======================================================================
-       * 9. GOOGLE DRIVE FOLDER & REAL FILENAME RESOLVER
+       * 10. GOOGLE DRIVE FOLDER, REAL FILENAME & DATE/TIME RESOLVER
        * ====================================================================== */
       function decodeHtmlEntities(str) {
         const ta = document.createElement('textarea');
@@ -2906,16 +3056,21 @@
           if (!fileId || seen.has(fileId)) return;
 
           const name = (entry.querySelector('.flip-entry-title')?.textContent || '').trim();
+          const modText = (entry.querySelector('.flip-entry-last-modified')?.textContent || '').trim();
           const iconSrc = entry.querySelector('.flip-entry-list-icon img')?.getAttribute('src') || '';
           const isImage = /\/type\/image\//i.test(iconSrc) || IMAGE_EXT_RE.test(name);
           const isBlocked = NON_IMAGE_EXT_RE.test(name) || /\/type\/(video|audio|application\/pdf|application\/vnd\.google-apps\.folder)/i.test(iconSrc);
           if (!isImage && isBlocked) return;
 
+          const finalName = name || `Drive_${fileId.slice(0, 8)}`;
+          const takenAt = extractTimestampFromName(finalName) || parseExifOrIsoDate(modText);
+
           seen.add(fileId);
           results.push({
             source: 'gd',
             id: fileId,
-            name: name || `Drive_${fileId.slice(0, 8)}`,
+            name: finalName,
+            takenAt,
             needsMeta: !name
           });
         });
@@ -2925,13 +3080,14 @@
           let match;
           while ((match = jsonRegex.exec(html)) !== null) {
             const fileId = match[1];
-            const fileName = match[2];
+            const fileName = decodeHtmlEntities(match[2]);
             if (seen.has(fileId)) continue;
             seen.add(fileId);
             results.push({
               source: 'gd',
               id: fileId,
-              name: decodeHtmlEntities(fileName),
+              name: fileName,
+              takenAt: extractTimestampFromName(fileName),
               needsMeta: false
             });
           }
@@ -2943,11 +3099,13 @@
             if (!m || seen.has(m[1])) return;
             const textName = (a.textContent || '').trim();
             if (NON_IMAGE_EXT_RE.test(textName)) return;
+            const finalName = textName || `Drive_${m[1].slice(0, 8)}`;
             seen.add(m[1]);
             results.push({
               source: 'gd',
               id: m[1],
-              name: textName || `Drive_${m[1].slice(0, 8)}`,
+              name: finalName,
+              takenAt: extractTimestampFromName(finalName),
               needsMeta: !textName
             });
           });
@@ -2980,14 +3138,22 @@
 
         do {
           const q = encodeURIComponent(`'${folderId}' in parents and trashed = false and mimeType contains 'image/'`);
-          const url = `https://www.googleapis.com/drive/v3/files?q=${q}&fields=nextPageToken,files(id,name,mimeType)&pageSize=100&key=${encodeURIComponent(apiKey)}${pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ''}`;
+          const fields = encodeURIComponent('nextPageToken,files(id,name,mimeType,createdTime,modifiedTime,imageMediaMetadata(time))');
+          const url = `https://www.googleapis.com/drive/v3/files?q=${q}&fields=${fields}&pageSize=100&key=${encodeURIComponent(apiKey)}${pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ''}`;
           const res = await fetchWithTimeout(url, 6000);
           const data = await res.json();
           (data.files || []).forEach((f) => {
+            const name = f.name || `Drive_${f.id.slice(0, 8)}`;
+            const takenAt =
+              parseExifOrIsoDate(f.imageMediaMetadata?.time) ||
+              extractTimestampFromName(name) ||
+              parseExifOrIsoDate(f.modifiedTime) ||
+              parseExifOrIsoDate(f.createdTime);
             items.push({
               source: 'gd',
               id: f.id,
-              name: f.name || `Drive_${f.id.slice(0, 8)}`,
+              name,
+              takenAt,
               needsMeta: false
             });
           });
@@ -3064,16 +3230,24 @@
         return null;
       }
 
-      async function fetchRealDriveFilenameFast(fileId) {
+      async function fetchRealDriveMetaFast(fileId) {
         const apiKey = localStorage.getItem(APIKEY_STORAGE) || '';
         if (apiKey) {
           try {
+            const fields = encodeURIComponent('name,createdTime,modifiedTime,imageMediaMetadata(time)');
             const res = await fetchWithTimeout(
-              `https://www.googleapis.com/drive/v3/files/${encodeURIComponent(fileId)}?fields=name&key=${encodeURIComponent(apiKey)}`,
+              `https://www.googleapis.com/drive/v3/files/${encodeURIComponent(fileId)}?fields=${fields}&key=${encodeURIComponent(apiKey)}`,
               4000
             );
             const data = await res.json();
-            if (data && data.name) return data.name;
+            if (data && data.name) {
+              const takenAt =
+                parseExifOrIsoDate(data.imageMediaMetadata?.time) ||
+                extractTimestampFromName(data.name) ||
+                parseExifOrIsoDate(data.modifiedTime) ||
+                parseExifOrIsoDate(data.createdTime);
+              return { name: data.name, takenAt };
+            }
           } catch {
             // fallback
           }
@@ -3087,28 +3261,28 @@
             const res = await fetchWithTimeout(`https://api.microlink.io/?url=${encodeURIComponent(viewUrl)}`, 4200);
             const json = await res.json();
             const title = sanitizeDriveTitle(json?.data?.title);
-            if (title) return title;
+            if (title) return { name: title, takenAt: extractTimestampFromName(title) };
             throw new Error('No title');
           },
           async () => {
             const res = await fetchWithTimeout(`https://api.allorigins.win/get?url=${encodeURIComponent(viewUrl)}`, 4200);
             const data = await res.json();
             const name = extractFilenameFromDriveHtml(data?.contents || '');
-            if (name) return name;
+            if (name) return { name, takenAt: extractTimestampFromName(name) };
             throw new Error('No title');
           },
           async () => {
             const res = await fetchWithTimeout(`https://corsproxy.io/?url=${encodeURIComponent(dlUrl)}`, 4200);
             const html = await res.text();
             const name = extractFilenameFromDriveHtml(html);
-            if (name) return name;
+            if (name) return { name, takenAt: extractTimestampFromName(name) };
             throw new Error('No title');
           },
           async () => {
             const res = await fetchWithTimeout(`https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(viewUrl)}`, 4200);
             const html = await res.text();
             const name = extractFilenameFromDriveHtml(html);
-            if (name) return name;
+            if (name) return { name, takenAt: extractTimestampFromName(name) };
             throw new Error('No title');
           }
         ];
@@ -3137,9 +3311,10 @@
             if (aborted) continue;
 
             try {
-              const realName = await fetchRealDriveFilenameFast(target.id);
-              if (realName) {
-                target.name = realName;
+              const meta = await fetchRealDriveMetaFast(target.id);
+              if (meta && meta.name) {
+                target.name = meta.name;
+                if (meta.takenAt && !target.takenAt) target.takenAt = meta.takenAt;
                 updated++;
                 consecutiveFails = 0;
                 updatePhotoNameInDom(target);
@@ -3155,7 +3330,10 @@
         }
 
         await Promise.all(Array.from({ length: Math.min(concurrency, queue.length) }, worker));
-        if (updated > 0) saveLocalDraft();
+        if (updated > 0) {
+          saveLocalDraft();
+          render(); // Re-sort with resolved real names & dates
+        }
       }
 
       function updatePhotoNameInDom(photo) {
@@ -3173,7 +3351,7 @@
       }
 
       /* ======================================================================
-       * 10. ALBUM MUTATIONS & PERSISTENCE
+       * 11. ALBUM MUTATIONS, SORTING & PERSISTENCE
        * ====================================================================== */
       function saveLocalDraft() {
         if (state.isReadOnly) return;
@@ -3184,7 +3362,10 @@
             linkedFolderId: state.linkedFolderId,
             cover: state.cover,
             layout: normalizeLayout(state.layout),
-            photos: state.photos.map(({ uid, source, id, name, fav }) => ({ uid, source, id, name, fav }))
+            sortMode: normalizeSortMode(state.sortMode),
+            photos: state.photos.map(({ uid, source, id, name, takenAt, fav }) => ({
+              uid, source, id, name, takenAt: takenAt || null, fav
+            }))
           }));
         } catch {
           // ignore quota error
@@ -3206,13 +3387,8 @@
           state.subtitle = data.subtitle !== undefined ? data.subtitle : 'คลิกที่ภาพเพื่อขยายหรือดาวน์โหลดต้นฉบับ';
           state.linkedFolderId = data.linkedFolderId || null;
           state.layout = normalizeLayout(data.layout);
-          state.cover = {
-            enabled: Boolean(data.cover?.enabled),
-            url: data.cover?.url || '',
-            x: typeof data.cover?.x === 'number' ? data.cover.x : 0,
-            y: typeof data.cover?.y === 'number' ? data.cover.y : 0,
-            scale: typeof data.cover?.scale === 'number' ? clamp(data.cover.scale, 1, 2.8) : 1
-          };
+          state.sortMode = normalizeSortMode(data.sortMode);
+          state.cover = normalizeCoverObject(data.cover);
           state.photos = Array.isArray(data.photos)
             ? data.photos.map((p) => {
                 const safeName = (!p.name || p.name === 'กำลังดึงชื่อไฟล์...')
@@ -3222,6 +3398,7 @@
                   ...p,
                   uid: p.uid || uid(),
                   name: safeName,
+                  takenAt: parseExifOrIsoDate(p.takenAt) || extractTimestampFromName(safeName),
                   useIframe: false,
                   needsMeta: false
                 };
@@ -3251,6 +3428,7 @@
             source: item.source,
             id: item.id,
             name: item.name,
+            takenAt: parseExifOrIsoDate(item.takenAt) || extractTimestampFromName(item.name),
             fav: false,
             useIframe: false,
             needsMeta: Boolean(item.needsMeta)
@@ -3321,15 +3499,46 @@
         showToast(`กำลังดาวน์โหลด: ${photo.name}`, 'info');
       }
 
+      function hasAnyPhotoDates() {
+        return state.photos.some((p) => Number.isFinite(p.takenAt));
+      }
+
+      function getEffectiveSortMode() {
+        const hasDates = hasAnyPhotoDates();
+        if (state.sortMode === 'name') return 'name';
+        if (state.sortMode === 'date') return hasDates ? 'date' : 'name';
+        // 'auto': sort by date/time automatically if available, otherwise natural filename
+        return hasDates ? 'date' : 'name';
+      }
+
+      function updateSortUI() {
+        const eff = getEffectiveSortMode();
+        els.sortLabel.textContent = eff === 'date' ? 'เรียง: วันที่-เวลา' : 'เรียง: ชื่อ';
+      }
+
       function getFilteredPhotos() {
-        if (state.filter === 'fav') {
-          return state.photos.filter((p) => p.fav);
-        }
-        return state.photos;
+        const baseList = state.filter === 'fav'
+          ? state.photos.filter((p) => p.fav)
+          : [...state.photos];
+
+        const effSort = getEffectiveSortMode();
+        baseList.sort((a, b) => {
+          if (effSort === 'date') {
+            const hasA = Number.isFinite(a.takenAt);
+            const hasB = Number.isFinite(b.takenAt);
+            if (hasA && hasB && a.takenAt !== b.takenAt) {
+              return a.takenAt - b.takenAt;
+            }
+            if (hasA !== hasB) return hasA ? -1 : 1;
+          }
+          return naturalCollator.compare(a.name || '', b.name || '');
+        });
+
+        return baseList;
       }
 
       /* ======================================================================
-       * 11. SMART IMAGE LOADER
+       * 12. SMART IMAGE LOADER
        * ====================================================================== */
       function attachSmartImage(imgEl, photo, highRes = false, onFinalFail = null) {
         const key = photoCacheKey(photo);
@@ -3375,11 +3584,11 @@
       }
 
       /* ======================================================================
-       * 12. CRISP HEADER BACKDROP (Spans down to Toolbar + Auto-Save Editor)
+       * 13. 1:1 ASPECT-LOCKED HEADER BACKDROP (Modal === Real Preview)
        * ====================================================================== */
       function applyBackdropTransform(containerEl, cfg) {
-        containerEl.style.setProperty('--bg-x', `${cfg.x}%`);
-        containerEl.style.setProperty('--bg-y', `${cfg.y}%`);
+        containerEl.style.setProperty('--bg-pos-x', `${cfg.posX}%`);
+        containerEl.style.setProperty('--bg-pos-y', `${cfg.posY}%`);
         containerEl.style.setProperty('--bg-scale', String(cfg.scale));
       }
 
@@ -3408,7 +3617,38 @@
         return true;
       }
 
-      /* Dynamically align backdrop bottom right across the Toolbar (All/Fav & Masonry/Grid) */
+      /* Exact pixel height of the header backdrop in Preview / Viewer mode */
+      function getPreviewBackdropHeight() {
+        const vw = document.documentElement.clientWidth || window.innerWidth;
+        const vh = window.innerHeight || 800;
+        const isMobile = vw <= 760;
+
+        const containerPadTop = isMobile ? 24 : 30;
+        const heroPadTop = isMobile
+          ? clamp(vh * 0.36, 230, 340)
+          : clamp(vh * 0.48, 320, 500);
+        const heroContentEl = els.heroWrapper.querySelector('.hero-content');
+        const heroContentH = heroContentEl ? Math.max(heroContentEl.offsetHeight, 68) : 84;
+        const toolbarH = els.mainToolbar ? Math.max(els.mainToolbar.offsetHeight, 40) : 42;
+
+        // containerPadTop + heroPadTop + heroPadBottom(8) + heroContentH + heroMarginBottom(24) + toolbarH + 12
+        return Math.round(containerPadTop + heroPadTop + 8 + heroContentH + 24 + toolbarH + 12);
+      }
+
+      /* Match Cover Modal preview frame to exact 1:1 aspect ratio of Preview page */
+      function syncCoverPreviewAspect() {
+        if (!els.coverPreviewStage) return;
+        const vw = document.documentElement.clientWidth || window.innerWidth;
+        const previewH = getPreviewBackdropHeight();
+        const ratio = vw / Math.max(previewH, 240);
+
+        els.coverPreviewStage.style.aspectRatio = `${vw} / ${previewH}`;
+
+        const maxStageH = Math.min(window.innerHeight * 0.48, 430);
+        const maxStageW = Math.round(maxStageH * ratio);
+        els.coverPreviewStage.style.maxWidth = `${maxStageW}px`;
+      }
+
       let backdropHeightRaf = 0;
       function syncHeroBackdropHeight() {
         cancelAnimationFrame(backdropHeightRaf);
@@ -3418,6 +3658,9 @@
           const targetBottom = Math.round(tbRect.bottom + window.scrollY + 12);
           if (targetBottom > 180) {
             els.pageHeroBackdrop.style.setProperty('--hero-backdrop-height', `${targetBottom}px`);
+          }
+          if (!els.coverModal.classList.contains('hidden')) {
+            syncCoverPreviewAspect();
           }
         });
       }
@@ -3457,6 +3700,8 @@
         const item = c.url ? parseAnyUrlToItem(c.url) : null;
         const hasImg = Boolean(item);
 
+        syncCoverPreviewAspect();
+
         els.coverEnabledToggle.checked = Boolean(c.enabled);
         els.coverZoomRange.value = String(Math.round(c.scale * 100));
         els.coverZoomVal.textContent = `${Math.round(c.scale * 100)}%`;
@@ -3492,7 +3737,7 @@
           els.coverPickerWrap.classList.remove('hidden');
           els.coverPickerGrid.innerHTML = '';
           const frag = document.createDocumentFragment();
-          state.photos.slice(0, 24).forEach((photo) => {
+          getFilteredPhotos().slice(0, 24).forEach((photo) => {
             const urlForCover = getAdapter(photo.source).getOpenSourceUrl(photo);
             const btn = document.createElement('button');
             btn.type = 'button';
@@ -3506,8 +3751,8 @@
             btn.addEventListener('click', () => {
               state.cover.url = urlForCover;
               state.cover.enabled = true;
-              state.cover.x = 0;
-              state.cover.y = 0;
+              state.cover.posX = 50;
+              state.cover.posY = 50;
               state.cover.scale = 1;
               els.coverUrlInput.value = urlForCover;
               commitCoverAutoSave(true);
@@ -3519,8 +3764,8 @@
           els.coverPickerWrap.classList.add('hidden');
         }
 
-        updateCoverPreviewModalUI();
         openModal('coverModal');
+        updateCoverPreviewModalUI();
       }
 
       function closeAndSaveCoverModal() {
@@ -3529,14 +3774,8 @@
         closeModal('coverModal');
       }
 
-      function clampCoverPan(cfg) {
-        const limit = Math.max(38, (cfg.scale - 1) * 58 + 26);
-        cfg.x = clamp(cfg.x, -limit, limit);
-        cfg.y = clamp(cfg.y, -limit, limit);
-      }
-
       /* ======================================================================
-       * 13. MAIN RENDER (Fast DocumentFragment + Zero-Flicker Fav Updates)
+       * 14. MAIN RENDER
        * ====================================================================== */
       function updateStatsUI() {
         const favCount = state.photos.filter((p) => p.fav).length;
@@ -3575,7 +3814,6 @@
       function updateModeUI() {
         const viewer = isViewerActive();
 
-        // Top Island: Always shown in Edit Mode; Auto-hide ONLY in Viewer & Preview
         document.body.classList.toggle('topbar-autohide', viewer);
         if (!viewer) {
           document.body.classList.remove('topbar-open');
@@ -3600,20 +3838,22 @@
         els.btnCoverSettings.classList.toggle('hidden', viewer);
         els.btnSettings.classList.toggle('hidden', viewer);
 
+        // Clean concise pill labels without the word "โหมด"
         if (state.isPreviewingShare) {
           els.modePill.textContent = 'พรีวิว';
           els.modePill.className = 'mode-pill viewer';
         } else if (state.isReadOnly) {
-          els.modePill.textContent = 'โหมดผู้ชม';
+          els.modePill.textContent = 'ผู้ชม';
           els.modePill.className = 'mode-pill viewer';
         } else {
-          els.modePill.textContent = 'โหมดแก้ไข';
+          els.modePill.textContent = 'แก้ไข';
           els.modePill.className = 'mode-pill';
         }
       }
 
       function render() {
         updateLayoutButtons();
+        updateSortUI();
         updateModeUI();
         renderHeroBackdrop();
         updateStatsUI();
@@ -3795,8 +4035,8 @@
         } else if (action === 'setcover') {
           state.cover.enabled = true;
           state.cover.url = getAdapter(photo.source).getOpenSourceUrl(photo);
-          state.cover.x = 0;
-          state.cover.y = 0;
+          state.cover.posX = 50;
+          state.cover.posY = 50;
           state.cover.scale = 1;
           saveLocalDraft();
           renderHeroBackdrop();
@@ -3829,7 +4069,7 @@
       }
 
       /* ======================================================================
-       * 14. ZERO-DELAY LIGHTBOX (0ms Paint + Background Hi-Res + Preload)
+       * 15. ZERO-DELAY LIGHTBOX
        * ====================================================================== */
       function openLightbox(photoUid) {
         const list = getFilteredPhotos();
@@ -3964,7 +4204,7 @@
       }
 
       /* ======================================================================
-       * 15. SHARE MODAL (QR Code + Shortener) & MODALS
+       * 16. SHARE MODAL (Viewer-Only QR + Clean Viewer-Only Share when Shared)
        * ====================================================================== */
       function openModal(id) { $(id).classList.remove('hidden'); }
       function closeModal(id) { $(id).classList.add('hidden'); }
@@ -3993,48 +4233,95 @@
         }
       }
 
-      function renderCrispQrCode(targetUrl) {
-        state.currentQrUrl = targetUrl;
+      /* QR Code STRICTLY encodes the Viewer link (#v= or shortened viewer link), NEVER bare GitHub root */
+      function renderCrispQrCode(viewerTargetUrl, allowAutoShorten = true) {
+        state.currentQrUrl = viewerTargetUrl;
         els.shareQrContainer.innerHTML = '';
 
-        if (typeof window.qrcode === 'function' && targetUrl.length <= 2900) {
+        if (isLocalOnlyUrl(viewerTargetUrl)) {
+          els.shareQrContainer.innerHTML = '<span>ใส่ URL ออนไลน์ด้านบนเพื่อสร้าง QR สำหรับผู้ชม</span>';
+          els.qrStatusText.textContent = 'ใส่ URL ของ GitHub Pages ด้านบนก่อนสร้าง QR Code';
+          return;
+        }
+
+        // If viewer URL is too long for direct QR capacity, auto-shorten it (never strip #v=!)
+        if (viewerTargetUrl.length > 2600) {
+          if (allowAutoShorten) {
+            els.shareQrContainer.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;gap:8px;"><div class="spinner"></div><span>กำลังย่อลิงก์ผู้ชม...</span></div>';
+            els.qrStatusText.textContent = 'ลิงก์ผู้ชมยาว ระบบกำลังย่อลิงก์เพื่อสร้าง QR ให้โดยอัตโนมัติ...';
+            shortenCurrentShareUrl(true);
+          } else {
+            els.shareQrContainer.innerHTML = '<span>ลิงก์ผู้ชมยาวเกินความจุ QR กรุณากด "ย่อลิงก์ให้สแกนง่าย"</span>';
+            els.qrStatusText.textContent = 'กดปุ่ม "ย่อลิงก์ให้สแกนง่าย" เพื่อสร้าง QR ลิงก์ผู้ชม';
+          }
+          return;
+        }
+
+        if (typeof window.qrcode === 'function') {
           try {
             const qr = window.qrcode(0, 'L');
-            qr.addData(targetUrl, 'Byte');
+            qr.addData(viewerTargetUrl, 'Byte');
             qr.make();
             els.shareQrContainer.innerHTML = qr.createSvgTag({ scalable: true, margin: 2 });
-            if (isLocalOnlyUrl(targetUrl)) {
-              els.qrStatusText.textContent = 'ใส่ URL ของ GitHub Pages ด้านบนก่อนสแกนด้วยมือถือ';
-            } else if (targetUrl.length > 320) {
-              els.qrStatusText.textContent = 'กด "ย่อลิงก์ให้สแกนง่าย" เพื่อให้จุด QR ใหญ่ขึ้น';
+            if (viewerTargetUrl.length > 360) {
+              els.qrStatusText.textContent = 'QR ลิงก์ผู้ชมพร้อมใช้ (กด "ย่อลิงก์ให้สแกนง่าย" เพื่อให้จุด QR ใหญ่ขึ้น)';
             } else {
-              els.qrStatusText.textContent = 'สแกนเพื่อเปิดดูและดาวน์โหลดภาพต้นฉบับ';
+              els.qrStatusText.textContent = 'สแกนเพื่อเปิดหน้าผู้ชมเท่านั้น (ดูและดาวน์โหลดต้นฉบับ)';
             }
             return;
           } catch {
-            // fallback
+            // Fall through to auto-shorten if local QR library hits capacity
+            if (allowAutoShorten) {
+              shortenCurrentShareUrl(true);
+              return;
+            }
           }
         }
 
-        const qrImg = document.createElement('img');
-        qrImg.alt = 'QR Code';
-        qrImg.setAttribute('referrerpolicy', 'no-referrer');
-        const safeData = targetUrl.length <= 1800 ? targetUrl : targetUrl.split('#')[0];
-        qrImg.src = `https://quickchart.io/qr?size=340&ecLevel=L&margin=2&text=${encodeURIComponent(safeData)}`;
-        els.shareQrContainer.appendChild(qrImg);
-
-        if (targetUrl.length > 2900) {
-          els.qrStatusText.textContent = 'ลิงก์ยาวเกินความจุ QR กรุณากดปุ่มย่อลิงก์';
+        if (viewerTargetUrl.length <= 1600) {
+          const qrImg = document.createElement('img');
+          qrImg.alt = 'QR Code สำหรับผู้ชม';
+          qrImg.setAttribute('referrerpolicy', 'no-referrer');
+          qrImg.src = `https://quickchart.io/qr?size=340&ecLevel=L&margin=2&text=${encodeURIComponent(viewerTargetUrl)}`;
+          els.shareQrContainer.appendChild(qrImg);
+          els.qrStatusText.textContent = 'สแกนเพื่อเปิดหน้าผู้ชมเท่านั้น (ดูและดาวน์โหลดต้นฉบับ)';
+        } else if (allowAutoShorten) {
+          shortenCurrentShareUrl(true);
+        } else {
+          els.shareQrContainer.innerHTML = '<span>กดปุ่ม "ย่อลิงก์ให้สแกนง่าย" เพื่อสร้าง QR ผู้ชม</span>';
         }
       }
 
       async function buildShareUrls(overrideBase = null) {
+        const viewerOnly = isViewerActive();
+
+        // Shared Viewer / Preview Mode: show ONLY Viewer Link (no QR, no Editor Link, no Base URL)
+        els.shareModalCard.classList.toggle('modal-compact', viewerOnly);
+        els.baseUrlField.classList.toggle('hidden', viewerOnly);
+        els.editorUrlField.classList.toggle('hidden', viewerOnly);
+        els.shareQrBox.classList.toggle('hidden', viewerOnly);
+
+        if (viewerOnly) {
+          els.shareLocalWarning.classList.add('hidden');
+          if (state.isReadOnly && window.location.hash.startsWith('#v=')) {
+            els.shareViewerUrl.value = window.location.href;
+          } else {
+            const token = await encodeAlbumPayload();
+            const savedBase = localStorage.getItem(BASEURL_STORAGE) || '';
+            const currentBase = window.location.href.split('#')[0];
+            const base = (!isLocalOnlyUrl(currentBase) ? currentBase : (savedBase || currentBase)).replace(/#.*$/, '');
+            els.shareViewerUrl.value = `${base}#v=${token}`;
+          }
+          return;
+        }
+
+        // Edit Mode: full sharing controls with Viewer-only QR Code
         const token = await encodeAlbumPayload();
         const savedBase = localStorage.getItem(BASEURL_STORAGE) || '';
         const currentBase = window.location.href.split('#')[0];
         const currentIsOnline = !isLocalOnlyUrl(currentBase);
 
-        const base = (overrideBase || (currentIsOnline ? currentBase : (savedBase || currentBase))).replace(/#.*$/, '');
+        const base = (overrideBase || (currentIsOnline ? currentBase : (savedBase || currentBase))).replace(/#.*$/, '').trim();
         const viewerUrl = `${base}#v=${token}`;
         const editorUrl = `${base}#e=${token}`;
 
@@ -4044,7 +4331,7 @@
 
         const isLocal = isLocalOnlyUrl(base);
         els.shareLocalWarning.classList.toggle('hidden', !isLocal);
-        renderCrispQrCode(viewerUrl);
+        renderCrispQrCode(viewerUrl, true);
       }
 
       async function openShareModal() {
@@ -4056,13 +4343,15 @@
         openModal('shareModal');
       }
 
-      async function shortenCurrentShareUrl() {
+      async function shortenCurrentShareUrl(silentAuto = false) {
         const longUrl = els.shareViewerUrl.value.trim();
         if (!longUrl) return;
 
         if (isLocalOnlyUrl(longUrl)) {
-          showToast('ใส่ URL ออนไลน์ (https://...) ด้านบนก่อนย่อลิงก์', 'error');
-          els.customBaseUrl.focus();
+          if (!silentAuto) {
+            showToast('ใส่ URL ออนไลน์ (https://...) ด้านบนก่อนย่อลิงก์', 'error');
+            els.customBaseUrl.focus();
+          }
           return;
         }
 
@@ -4079,7 +4368,7 @@
 
           const shortUrl = await raceFirstValid(
             shortEndpoints.map(async (ep) => {
-              const res = await fetchTextViaProxyFast(ep, 6500);
+              const res = await fetchTextViaProxyFast(ep, 7000);
               const candidate = res.trim();
               if (/^https?:\/\/\S+$/i.test(candidate) && candidate.length < longUrl.length) {
                 return candidate;
@@ -4089,11 +4378,15 @@
           );
 
           els.shareViewerUrl.value = shortUrl;
-          renderCrispQrCode(shortUrl);
-          els.qrStatusText.textContent = `ย่อลิงก์แล้ว (${shortUrl})`;
-          showToast('ย่อลิงก์และอัปเดต QR แล้ว', 'success');
+          renderCrispQrCode(shortUrl, false);
+          els.qrStatusText.textContent = `QR ลิงก์ผู้ชมแบบย่อพร้อมสแกน (${shortUrl})`;
+          if (!silentAuto) showToast('ย่อลิงก์ผู้ชมและอัปเดต QR แล้ว', 'success');
         } catch {
-          showToast('บริการย่อลิงก์ไม่ตอบสนองชั่วคราว', 'error');
+          if (silentAuto) {
+            renderCrispQrCode(longUrl, false);
+          } else {
+            showToast('บริการย่อลิงก์ไม่ตอบสนองชั่วคราว ลองกดอีกครั้งได้ครับ', 'error');
+          }
         } finally {
           els.btnShortenUrl.disabled = false;
           els.btnShortenUrl.textContent = origText;
@@ -4103,7 +4396,7 @@
       function downloadQrAsPng() {
         const svgEl = els.shareQrContainer.querySelector('svg');
         if (!svgEl) {
-          showToast('ไม่พบข้อมูล QR สำหรับบันทึก', 'error');
+          showToast('ยังไม่มี QR Code สำหรับบันทึก', 'error');
           return;
         }
         const svgData = new XMLSerializer().serializeToString(svgEl);
@@ -4132,49 +4425,38 @@
         img.src = url;
       }
 
+      /* ======================================================================
+       * 17. CLEAN DOWNLOAD MODAL (All Photos / Favorites Only — No List)
+       * ====================================================================== */
       function openBatchDownloadModal() {
         if (!state.photos.length) {
           showToast('ยังไม่มีภาพให้ดาวน์โหลด', 'info');
           return;
         }
-        renderDownloadQueue(state.photos);
+        const favCount = state.photos.filter((p) => p.fav).length;
+        els.dlAllCount.textContent = `${state.photos.length} ภาพ`;
+        els.dlFavCount.textContent = `${favCount} ภาพ`;
         openModal('downloadModal');
-      }
-
-      function renderDownloadQueue(items) {
-        els.downloadQueueList.innerHTML = '';
-        const frag = document.createDocumentFragment();
-        items.forEach((p, i) => {
-          const row = document.createElement('div');
-          row.className = 'download-queue-item';
-          row.innerHTML = `<span>${i + 1}. ${escapeHtml(p.name)}</span>`;
-          const btn = document.createElement('button');
-          btn.className = 'btn btn-glass btn-sm';
-          btn.type = 'button';
-          btn.textContent = 'ดาวน์โหลด';
-          btn.addEventListener('click', () => triggerLosslessDownload(p));
-          row.appendChild(btn);
-          frag.appendChild(row);
-        });
-        els.downloadQueueList.appendChild(frag);
       }
 
       function startSequentialDownloads(items) {
         if (!items.length) {
-          showToast('ไม่พบภาพในกลุ่มที่เลือก', 'info');
+          showToast('ยังไม่มีภาพในรายการที่เลือก', 'info');
           return;
         }
-        showToast(`กำลังดาวน์โหลด ${items.length} ภาพ`, 'info');
+        closeModal('downloadModal');
+        showToast(`กำลังเริ่มดาวน์โหลด ${items.length} ภาพ`, 'success');
         items.forEach((photo, index) => {
           setTimeout(() => {
             const a = document.createElement('a');
             a.href = getAdapter(photo.source).getDownloadUrl(photo);
             a.target = '_blank';
             a.rel = 'noopener noreferrer';
+            if (photo.source === 'url') a.download = photo.name || 'image';
             document.body.appendChild(a);
             a.click();
             a.remove();
-          }, index * 600);
+          }, index * 550);
         });
       }
 
@@ -4197,18 +4479,18 @@
 
       function loadDemoPhotos() {
         state.linkedFolderId = null;
-        const heroUrl = createDemoSvgDataUrl('COMMENCEMENT 2026', 'ตัวอย่างภาพหัวเว็บคมชัดเต็มพื้นที่', '#0284c7', '#312e81');
-        state.cover = { enabled: true, url: heroUrl, x: 0, y: 0, scale: 1 };
+        const heroUrl = createDemoSvgDataUrl('COMMENCEMENT 2026', 'ตัวอย่างภาพหัวเว็บสัดส่วน 1:1', '#0284c7', '#312e81');
+        state.cover = { enabled: true, url: heroUrl, posX: 50, posY: 50, scale: 1 };
         addParsedItems([
-          { source: 'url', id: heroUrl, name: 'IMG_0964.JPG', needsMeta: false },
-          { source: 'url', id: createDemoSvgDataUrl('DEPTH OF FIELD', 'IMG_0965.JPG', '#0d9488', '#0f172a'), name: 'IMG_0965.JPG', needsMeta: false },
-          { source: 'url', id: createDemoSvgDataUrl('LIQUID GLASS', 'IMG_0966.JPG', '#7c3aed', '#1e1b4b'), name: 'IMG_0966.JPG', needsMeta: false },
-          { source: 'url', id: createDemoSvgDataUrl('ORIGINAL 100%', 'IMG_0967.JPG', '#e11d48', '#18181b'), name: 'IMG_0967.JPG', needsMeta: false }
+          { source: 'url', id: heroUrl, name: 'IMG_20261229_091500.JPG', needsMeta: false },
+          { source: 'url', id: createDemoSvgDataUrl('DEPTH OF FIELD', 'IMG_20261229_092015.JPG', '#0d9488', '#0f172a'), name: 'IMG_20261229_092015.JPG', needsMeta: false },
+          { source: 'url', id: createDemoSvgDataUrl('LIQUID GLASS', 'IMG_20261229_093410.JPG', '#7c3aed', '#1e1b4b'), name: 'IMG_20261229_093410.JPG', needsMeta: false },
+          { source: 'url', id: createDemoSvgDataUrl('ORIGINAL 100%', 'IMG_20261229_094500.JPG', '#e11d48', '#18181b'), name: 'IMG_20261229_094500.JPG', needsMeta: false }
         ]);
       }
 
       /* ======================================================================
-       * 16. AUTOMATIC SYSTEM THEME
+       * 18. AUTOMATIC SYSTEM THEME
        * ====================================================================== */
       function initTheme() {
         const apply = (dark) => {
@@ -4226,7 +4508,7 @@
       }
 
       /* ======================================================================
-       * 17. HASH ROUTER
+       * 19. HASH ROUTER
        * ====================================================================== */
       async function handleHashRoute() {
         const hash = window.location.hash || '';
@@ -4237,6 +4519,7 @@
             const decoded = await decodeAlbumPayload(token);
             state.title = decoded.title;
             state.subtitle = decoded.subtitle;
+            state.sortMode = decoded.sortMode || 'auto';
             state.cover = decoded.cover;
             state.isReadOnly = isView;
             state.isPreviewingShare = false;
@@ -4263,11 +4546,16 @@
       }
 
       /* ======================================================================
-       * 18. EVENT LISTENERS
+       * 20. EVENT LISTENERS
        * ====================================================================== */
       function bindEvents() {
-        // Keep backdrop bottom edge synced to toolbar on resize / layout shifts
-        window.addEventListener('resize', syncHeroBackdropHeight, { passive: true });
+        window.addEventListener('resize', () => {
+          syncHeroBackdropHeight();
+          if (!els.coverModal.classList.contains('hidden')) {
+            syncCoverPreviewAspect();
+          }
+        }, { passive: true });
+
         if (typeof ResizeObserver !== 'undefined') {
           const ro = new ResizeObserver(syncHeroBackdropHeight);
           ro.observe(els.heroWrapper);
@@ -4280,14 +4568,15 @@
         els.btnExitPreview.addEventListener('click', exitSharePreview);
         els.btnExitPreviewTop.addEventListener('click', exitSharePreview);
 
-        // Cover Modal (Auto-Save on Every Action + Close X Saves & Closes)
+        // Cover Modal (Auto-Save + 1:1 Framing)
         els.btnCoverSettings.addEventListener('click', openCoverModal);
         els.btnCloseCoverModal.addEventListener('click', closeAndSaveCoverModal);
 
         els.coverEnabledToggle.addEventListener('change', () => {
           state.cover.enabled = els.coverEnabledToggle.checked;
           if (state.cover.enabled && !state.cover.url && state.photos.length) {
-            const firstUrl = getAdapter(state.photos[0].source).getOpenSourceUrl(state.photos[0]);
+            const firstPhoto = getFilteredPhotos()[0] || state.photos[0];
+            const firstUrl = getAdapter(firstPhoto.source).getOpenSourceUrl(firstPhoto);
             state.cover.url = firstUrl;
             els.coverUrlInput.value = firstUrl;
           }
@@ -4298,8 +4587,8 @@
           const val = els.coverUrlInput.value.trim();
           state.cover.url = val;
           state.cover.enabled = Boolean(val);
-          state.cover.x = 0;
-          state.cover.y = 0;
+          state.cover.posX = 50;
+          state.cover.posY = 50;
           state.cover.scale = 1;
           commitCoverAutoSave(true);
         });
@@ -4312,43 +4601,40 @@
 
         els.coverZoomRange.addEventListener('input', () => {
           state.cover.scale = clamp(Number(els.coverZoomRange.value) / 100, 1, 2.8);
-          clampCoverPan(state.cover);
           commitCoverAutoSave(true);
         });
 
         els.btnCoverZoomIn.addEventListener('click', () => {
           state.cover.scale = clamp(+(state.cover.scale + 0.15).toFixed(2), 1, 2.8);
-          clampCoverPan(state.cover);
           commitCoverAutoSave(true);
         });
 
         els.btnCoverZoomOut.addEventListener('click', () => {
           state.cover.scale = clamp(+(state.cover.scale - 0.15).toFixed(2), 1, 2.8);
-          clampCoverPan(state.cover);
           commitCoverAutoSave(true);
         });
 
         els.btnCoverResetPos.addEventListener('click', () => {
-          state.cover.x = 0;
-          state.cover.y = 0;
+          state.cover.posX = 50;
+          state.cover.posY = 50;
           state.cover.scale = 1;
           commitCoverAutoSave(true);
         });
 
-        // Interactive Drag & Wheel Zoom inside Cover Preview Stage (Live Auto-Save)
+        // 1:1 Direct Object-Position & Origin Drag inside Cover Preview Stage
         let coverDragging = false;
         let coverStartX = 0;
         let coverStartY = 0;
-        let coverOrigX = 0;
-        let coverOrigY = 0;
+        let coverOrigPosX = 50;
+        let coverOrigPosY = 50;
 
         els.coverPreviewStage.addEventListener('pointerdown', (e) => {
           if (!state.cover.url) return;
           coverDragging = true;
           coverStartX = e.clientX;
           coverStartY = e.clientY;
-          coverOrigX = state.cover.x;
-          coverOrigY = state.cover.y;
+          coverOrigPosX = state.cover.posX;
+          coverOrigPosY = state.cover.posY;
           els.coverPreviewStage.classList.add('dragging');
           els.coverPreviewStage.setPointerCapture(e.pointerId);
         });
@@ -4358,9 +4644,8 @@
           const rect = els.coverPreviewStage.getBoundingClientRect();
           const dxPct = ((e.clientX - coverStartX) / Math.max(rect.width, 1)) * 100;
           const dyPct = ((e.clientY - coverStartY) / Math.max(rect.height, 1)) * 100;
-          state.cover.x = coverOrigX + dxPct;
-          state.cover.y = coverOrigY + dyPct;
-          clampCoverPan(state.cover);
+          state.cover.posX = clamp(coverOrigPosX - dxPct, 0, 100);
+          state.cover.posY = clamp(coverOrigPosY - dyPct, 0, 100);
           applyBackdropTransform(els.coverPreviewBackdrop, state.cover);
           if (state.cover.enabled) {
             applyBackdropTransform(els.pageHeroBackdrop, state.cover);
@@ -4381,7 +4666,6 @@
           e.preventDefault();
           const delta = e.deltaY < 0 ? 0.1 : -0.1;
           state.cover.scale = clamp(+(state.cover.scale + delta).toFixed(2), 1, 2.8);
-          clampCoverPan(state.cover);
           commitCoverAutoSave(true);
         }, { passive: false });
 
@@ -4475,12 +4759,32 @@
         });
 
         els.btnExportFavs.addEventListener('click', () => {
-          const favs = state.photos.filter((p) => p.fav);
+          const favs = getFilteredPhotos().filter((p) => p.fav);
           const lines = favs.map((p, i) => `${i + 1}. ${p.name}`);
           copyText(`รายการภาพที่ถูกใจ (${favs.length} ภาพ)\n` + lines.join('\n'), `คัดลอกรายการที่ถูกใจ ${favs.length} ภาพแล้ว`);
         });
 
-        // Layout switcher (Masonry & Grid only)
+        // Sort toggle (Date-Time vs Natural Name)
+        els.btnSortToggle.addEventListener('click', () => {
+          const currentEff = getEffectiveSortMode();
+          if (currentEff === 'name') {
+            if (hasAnyPhotoDates()) {
+              state.sortMode = 'date';
+              saveLocalDraft();
+              render();
+              showToast('เรียงตามวันที่และเวลาแล้ว', 'info');
+            } else {
+              showToast('ไม่พบข้อมูลวันที่ในภาพ ระบบจึงเรียงตามชื่อไฟล์', 'info');
+            }
+          } else {
+            state.sortMode = 'name';
+            saveLocalDraft();
+            render();
+            showToast('เรียงตามชื่อไฟล์แล้ว', 'info');
+          }
+        });
+
+        // Layout switcher (Masonry & Grid)
         const setLayout = (mode) => {
           state.layout = normalizeLayout(mode);
           saveLocalDraft();
@@ -4513,7 +4817,7 @@
         els.btnOpenShare.addEventListener('click', openShareModal);
         els.btnCopyViewerUrl.addEventListener('click', () => copyText(els.shareViewerUrl.value, 'คัดลอกลิงก์ผู้ชมแล้ว'));
         els.btnCopyEditorUrl.addEventListener('click', () => copyText(els.shareEditorUrl.value, 'คัดลอกลิงก์แก้ไขแล้ว'));
-        els.btnShortenUrl.addEventListener('click', shortenCurrentShareUrl);
+        els.btnShortenUrl.addEventListener('click', () => shortenCurrentShareUrl(false));
         els.btnDownloadQr.addEventListener('click', downloadQrAsPng);
 
         els.btnApplyBaseUrl.addEventListener('click', async () => {
@@ -4521,7 +4825,7 @@
           if (val && /^https?:\/\//i.test(val)) {
             localStorage.setItem(BASEURL_STORAGE, val);
             await buildShareUrls(val);
-            showToast('อัปเดตลิงก์และ QR แล้ว', 'success');
+            showToast('อัปเดตลิงก์ผู้ชมและ QR แล้ว', 'success');
           } else {
             localStorage.removeItem(BASEURL_STORAGE);
             await buildShareUrls(window.location.href.split('#')[0]);
@@ -4553,7 +4857,10 @@
             linkedFolderId: state.linkedFolderId,
             cover: state.cover,
             layout: normalizeLayout(state.layout),
-            photos: state.photos.map(({ source, id, name, fav }) => ({ source, id, name, fav }))
+            sortMode: normalizeSortMode(state.sortMode),
+            photos: state.photos.map(({ source, id, name, takenAt, fav }) => ({
+              source, id, name, takenAt: takenAt || null, fav
+            }))
           }, null, 2)], { type: 'application/json' });
           const url = URL.createObjectURL(blob);
           const a = document.createElement('a');
@@ -4574,25 +4881,22 @@
             if (parsed.subtitle !== undefined) state.subtitle = parsed.subtitle;
             state.linkedFolderId = parsed.linkedFolderId || null;
             state.layout = normalizeLayout(parsed.layout);
-            if (parsed.cover) {
-              state.cover = {
-                enabled: Boolean(parsed.cover.enabled),
-                url: parsed.cover.url || '',
-                x: typeof parsed.cover.x === 'number' ? parsed.cover.x : 0,
-                y: typeof parsed.cover.y === 'number' ? parsed.cover.y : 0,
-                scale: typeof parsed.cover.scale === 'number' ? clamp(parsed.cover.scale, 1, 2.8) : 1
-              };
-            }
+            state.sortMode = normalizeSortMode(parsed.sortMode);
+            if (parsed.cover) state.cover = normalizeCoverObject(parsed.cover);
             if (Array.isArray(parsed.photos)) {
-              state.photos = parsed.photos.map((p) => ({
-                uid: uid(),
-                source: p.source || 'gd',
-                id: p.id,
-                name: p.name || 'Photo',
-                fav: Boolean(p.fav),
-                useIframe: false,
-                needsMeta: false
-              })).filter((p) => p.id);
+              state.photos = parsed.photos.map((p) => {
+                const name = p.name || 'Photo';
+                return {
+                  uid: uid(),
+                  source: p.source || 'gd',
+                  id: p.id,
+                  name,
+                  takenAt: parseExifOrIsoDate(p.takenAt) || extractTimestampFromName(name),
+                  fav: Boolean(p.fav),
+                  useIframe: false,
+                  needsMeta: false
+                };
+              }).filter((p) => p.id);
             }
             saveLocalDraft();
             render();
@@ -4609,9 +4913,11 @@
           const target = state.photos.find((p) => p.uid === state.renameUid);
           if (target && els.renameInput.value.trim()) {
             target.name = els.renameInput.value.trim();
+            const parsedTs = extractTimestampFromName(target.name);
+            if (parsedTs) target.takenAt = parsedTs;
             state.linkedFolderId = null;
             saveLocalDraft();
-            updatePhotoNameInDom(target);
+            render();
             showToast('บันทึกชื่อภาพแล้ว', 'success');
           }
           closeModal('renameModal');
@@ -4620,16 +4926,22 @@
           if (e.key === 'Enter') els.btnSaveRename.click();
         });
 
-        // Batch Download Modal
+        // Clean Batch Download Modal (All / Favorites Direct Download)
         els.btnDownloadBatch.addEventListener('click', openBatchDownloadModal);
-        els.btnStartBatchAll.addEventListener('click', () => startSequentialDownloads(state.photos));
+        els.btnStartBatchAll.addEventListener('click', () => {
+          const orderedAll = [...state.photos].sort((a, b) => naturalCollator.compare(a.name || '', b.name || ''));
+          startSequentialDownloads(orderedAll);
+        });
         els.btnStartBatchFav.addEventListener('click', () => {
           const favs = state.photos.filter((p) => p.fav);
-          renderDownloadQueue(favs.length ? favs : state.photos);
+          if (!favs.length) {
+            showToast('ยังไม่มีภาพที่กดถูกใจ', 'info');
+            return;
+          }
           startSequentialDownloads(favs);
         });
 
-        // Modal closes
+        // Modal closes (Top-right X & Backdrop Click)
         document.querySelectorAll('[data-close-modal]').forEach((btn) => {
           btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
         });
@@ -4745,7 +5057,7 @@
       }
 
       /* ======================================================================
-       * 19. INIT
+       * 21. INIT
        * ====================================================================== */
       els.folderExtractSnippet.textContent = DRIVE_CONSOLE_SNIPPET;
       initTheme();
